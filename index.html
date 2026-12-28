@@ -175,14 +175,58 @@
   .quick-name { font-size: 12.5px; font-weight: 800; line-height: 1.2; }
   .quick-count { font-size: 10.5px; color: var(--muted); font-weight: 600; }
 
-  /* ---------- Chips ---------- */
-  .chips { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 2px; min-width: 0; }
+  /* ---------- Chips (one-word category tabs) ---------- */
+  .chips { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 2px; min-width: 0; scrollbar-width: none; }
+  .chips::-webkit-scrollbar { display: none; }
   .chip {
-    min-height: 38px; padding: 0 14px; border-radius: 999px; border: 1.5px solid var(--line);
+    min-height: 40px; padding: 0 13px; border-radius: 999px; border: 1.5px solid var(--line);
     background: var(--surface); color: var(--muted); font-family: var(--font); font-size: 13px;
-    font-weight: 600; white-space: nowrap; cursor: pointer; flex-shrink: 0;
+    font-weight: 700; white-space: nowrap; cursor: pointer; flex-shrink: 0;
+    display: inline-flex; align-items: center; justify-content: center; gap: 5px;
   }
   .chip.active { border-color: var(--deep); background: var(--deep); color: #fff; }
+  .chip .cnt {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-width: 18px; height: 18px; padding: 0 5px; border-radius: 999px;
+    font-size: 10.5px; font-weight: 800; line-height: 1; letter-spacing: 0;
+    background: var(--accent-soft); color: var(--accent);
+  }
+  .chip.active .cnt { background: rgba(255, 255, 255, 0.2); color: #fff; }
+  .chip .cnt.soon {
+    background: #fff1c9; color: #8a5a00; font-size: 9px; letter-spacing: 0.4px;
+    text-transform: uppercase; padding: 0 6px;
+  }
+  .chip.active .cnt.soon { background: var(--gold-bright); color: #33260a; }
+  @media (max-width: 420px) {
+    .chip { min-height: 38px; padding: 0 11px; font-size: 12px; gap: 4px; }
+    .chip .cnt { min-width: 16px; height: 16px; font-size: 9.5px; padding: 0 4px; }
+  }
+  .subchips { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .chip.free-toggle {
+    min-height: 32px; padding: 0 12px; font-size: 12px; font-weight: 700;
+    border-style: dashed; background: transparent; color: var(--muted);
+  }
+  .chip.free-toggle .cnt { height: 16px; min-width: 16px; font-size: 9.5px; background: var(--teal-soft); color: var(--teal); }
+  .chip.free-toggle.active { border-style: solid; border-color: var(--teal); background: var(--teal); color: #fff; }
+  .chip.free-toggle.active .cnt { background: rgba(255, 255, 255, 0.22); color: #fff; }
+
+  /* ---------- Coming-soon card (empty category) ---------- */
+  .soon {
+    display: flex; flex-direction: column; align-items: center; text-align: center; gap: 10px;
+    padding: 26px 18px; border-radius: 16px; border: 1.5px dashed #e59a47;
+    background: linear-gradient(135deg, #fffaf3 0%, #fff1e0 100%);
+  }
+  .soon-kicker {
+    font-size: 10.5px; font-weight: 800; letter-spacing: 0.8px; text-transform: uppercase; color: var(--gold);
+  }
+  .soon h3 { margin: 0; font-size: 18px; color: var(--ink); letter-spacing: -0.2px; }
+  .soon p { margin: 0; font-size: 13.5px; line-height: 1.55; color: var(--muted); max-width: 430px; }
+  .soon-btn {
+    display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 20px;
+    border-radius: 12px; background: var(--accent); color: #fff; text-decoration: none;
+    font-size: 14px; font-weight: 800; margin-top: 2px;
+  }
+  .soon-note { font-size: 11px; line-height: 1.5; color: var(--muted); max-width: 430px; }
 
   /* ---------- Result bar ---------- */
   .result-bar {
@@ -239,7 +283,16 @@
   }
   .save-btn.saved { background: var(--accent); color: #fff; }
   .spot-body { padding: 12px 15px 14px; display: flex; flex-direction: column; gap: 8px; }
-  .spot-cat { font-size: 11px; font-weight: 800; color: var(--accent); letter-spacing: 0.1px; }
+  .spot-cat { font-size: 11px; font-weight: 800; color: var(--accent); letter-spacing: 0.1px; display: flex; align-items: center; flex-wrap: wrap; gap: 5px; }
+  .cat-badge {
+    display: inline-flex; align-items: center; padding: 2px 7px; border-radius: 999px;
+    font-size: 9.5px; font-weight: 800; letter-spacing: 0.6px; line-height: 1.45; text-transform: uppercase;
+  }
+  .cat-badge.food { background: var(--accent-soft); color: #c2410c; }
+  .cat-badge.spots { background: var(--teal-soft); color: var(--teal); }
+  .cat-badge.rules { background: #fde8e6; color: #c5221a; }
+  .cat-badge.hotels { background: #fff1c9; color: #8a5a00; }
+  .cat-badge.activities { background: #ede9fe; color: #5b21b6; }
   .spot-title { margin: 0; font-size: 17.5px; font-weight: 800; line-height: 1.25; color: var(--ink); }
   .spot-meta { font-size: 12.5px; color: var(--muted); line-height: 1.45; }
   .tip-box {
@@ -435,17 +488,21 @@
     </div>
 
     <div class="chips" id="catChips" aria-label="Filter by category">
-      <button class="chip active" data-tag="all" type="button">All</button>
-      <button class="chip" data-tag="eats" type="button">Local Eats</button>
-      <button class="chip" data-tag="sights" type="button">Sights & Activities</button>
-      <button class="chip" data-tag="free" type="button">Free & Budget</button>
-      <button class="chip" data-tag="rules" type="button">2026 Rules</button>
+      <button class="chip active" data-cat="all" data-count="14" type="button">All<span class="cnt">14</span></button>
+      <button class="chip" data-cat="food" data-count="7" type="button">Food<span class="cnt">7</span></button>
+      <button class="chip" data-cat="spots" data-count="5" type="button">Spots<span class="cnt">5</span></button>
+      <button class="chip" data-cat="hotels" data-count="0" type="button">Hotels<span class="cnt soon">Soon</span></button>
+      <button class="chip" data-cat="activities" data-count="0" type="button">Activities<span class="cnt soon">Soon</span></button>
+      <button class="chip" data-cat="rules" data-count="2" type="button">Rules<span class="cnt">2</span></button>
+    </div>
+    <div class="subchips">
+      <button class="chip free-toggle" id="freeToggle" type="button" aria-pressed="false">Free / Budget only<span class="cnt">5</span></button>
     </div>
 
     <div class="result-bar" id="resultBar" aria-live="polite"></div>
 
     <div class="spot-list" id="spotList">
-      <article class="spot-card" data-id="hagakure-udon" data-title="Hagakure Udon" data-city="Fukuoka, JP" data-tags="eats" data-search="hagakure udon fukuoka, jp japan local eats ep. 01 google 4.4 · ~2,919 reviews · mon–sat 11:00–15:00, 17:00–21:00 famous for super soft hand-kneaded hakata noodles + crispy burdock tempura. insider tip: closed sundays and cash only — bring yen! cash only udon noodles tempura fukuoka lunch burdock">
+      <article class="spot-card" data-id="hagakure-udon" data-title="Hagakure Udon" data-city="Fukuoka, JP" data-cat="food" data-tags="eats" data-search="hagakure udon fukuoka, jp japan local eats ep. 01 google 4.4 · ~2,919 reviews · mon–sat 11:00–15:00, 17:00–21:00 famous for super soft hand-kneaded hakata noodles + crispy burdock tempura. insider tip: closed sundays and cash only — bring yen! cash only udon noodles tempura fukuoka lunch burdock">
         <div class="spot-media">
           <img src="assets/spots/fukuoka-hagakure-udon-bowl.jpg" alt="Hagakure Udon bowl with noodles and crispy burdock tempura in Fukuoka" width="720" height="450" loading="lazy" decoding="async">
           <span class="spot-badge info">Cash only</span>
@@ -454,7 +511,7 @@
           <span class="spot-ep">Ep. 01</span>
         </div>
         <div class="spot-body">
-          <div class="spot-cat">Ep. 01 · Fukuoka, JP · Local Eats</div>
+          <div class="spot-cat"><span class="cat-badge food">FOOD</span> Ep. 01 · Fukuoka, JP</div>
           <h2 class="spot-title">Hagakure Udon</h2>
           <div class="spot-meta">Google 4.4 · ~2,919 reviews · Mon–Sat 11:00–15:00, 17:00–21:00</div>
           <div class="tip-box">Famous for super soft hand-kneaded Hakata noodles + crispy burdock tempura. Insider tip: closed Sundays and cash only — bring yen!</div>
@@ -465,7 +522,7 @@
           <div class="spot-foot"><span class="verify-tag">✓ Verified 2026-12-26</span></div>
         </div>
       </article>
-      <article class="spot-card" data-id="hakata-issou" data-title="Hakata Issou Honten" data-city="Fukuoka, JP" data-tags="eats" data-search="hakata issou honten fukuoka, jp japan local eats ep. 01 google 4.0 · ~7,431 reviews · daily 11:00–24:00 called “tonkotsu cappuccino” for its velvety micro-foam pork broth. can close early if sold out — go post-lunch or late evening! open till midnight ramen tonkotsu pork broth noodles hakata">
+      <article class="spot-card" data-id="hakata-issou" data-title="Hakata Issou Honten" data-city="Fukuoka, JP" data-cat="food" data-tags="eats" data-search="hakata issou honten fukuoka, jp japan local eats ep. 01 google 4.0 · ~7,431 reviews · daily 11:00–24:00 called “tonkotsu cappuccino” for its velvety micro-foam pork broth. can close early if sold out — go post-lunch or late evening! open till midnight ramen tonkotsu pork broth noodles hakata">
         <div class="spot-media">
           <img src="assets/spots/fukuoka-hakata-issou-ramen.jpg" alt="Tonkotsu ramen bowl with micro-foam broth at Hakata Issou Honten" width="720" height="450" loading="lazy" decoding="async">
           <span class="spot-badge info">Open till midnight</span>
@@ -474,7 +531,7 @@
           <span class="spot-ep">Ep. 01</span>
         </div>
         <div class="spot-body">
-          <div class="spot-cat">Ep. 01 · Fukuoka, JP · Local Eats</div>
+          <div class="spot-cat"><span class="cat-badge food">FOOD</span> Ep. 01 · Fukuoka, JP</div>
           <h2 class="spot-title">Hakata Issou Honten</h2>
           <div class="spot-meta">Google 4.0 · ~7,431 reviews · Daily 11:00–24:00</div>
           <div class="tip-box">Called “Tonkotsu Cappuccino” for its velvety micro-foam pork broth. Can close early if sold out — go post-lunch or late evening!</div>
@@ -485,7 +542,7 @@
           <div class="spot-foot"><span class="verify-tag">✓ Verified 2026-12-26</span></div>
         </div>
       </article>
-      <article class="spot-card" data-id="yamanaka-akasaka" data-title="Yamanaka Akasaka" data-city="Fukuoka, JP" data-tags="eats" data-search="yamanaka akasaka fukuoka, jp japan local eats ep. 01 google 4.3 · ~2,077 reviews · check thu/fri closures rich kyushu miso motsunabe hot pot. 2-serving minimum — always finish the leftover broth with champon noodles! 2-serving min motsunabe hot pot miso offal fukuoka champon">
+      <article class="spot-card" data-id="yamanaka-akasaka" data-title="Yamanaka Akasaka" data-city="Fukuoka, JP" data-cat="food" data-tags="eats" data-search="yamanaka akasaka fukuoka, jp japan local eats ep. 01 google 4.3 · ~2,077 reviews · check thu/fri closures rich kyushu miso motsunabe hot pot. 2-serving minimum — always finish the leftover broth with champon noodles! 2-serving min motsunabe hot pot miso offal fukuoka champon">
         <div class="spot-media">
           <img src="assets/spots/fukuoka-yamanaka-motsunabe.jpg" alt="Miso motsunabe hot pot topped with green chives in Fukuoka" width="720" height="450" loading="lazy" decoding="async">
           <span class="spot-badge info">2-serving min</span>
@@ -494,7 +551,7 @@
           <span class="spot-ep">Ep. 01</span>
         </div>
         <div class="spot-body">
-          <div class="spot-cat">Ep. 01 · Fukuoka, JP · Local Eats</div>
+          <div class="spot-cat"><span class="cat-badge food">FOOD</span> Ep. 01 · Fukuoka, JP</div>
           <h2 class="spot-title">Yamanaka Akasaka</h2>
           <div class="spot-meta">Google 4.3 · ~2,077 reviews · Check Thu/Fri closures</div>
           <div class="tip-box">Rich Kyushu miso motsunabe hot pot. 2-serving minimum — always finish the leftover broth with champon noodles!</div>
@@ -505,7 +562,7 @@
           <div class="spot-foot"><span class="verify-tag">✓ Verified 2026-12-26</span></div>
         </div>
       </article>
-      <article class="spot-card" data-id="naksan-park" data-title="Naksan Park" data-city="Seoul, KR" data-tags="sights free" data-search="naksan park seoul, kr korea activities ep. 02 google 4.6 · ~6,204 reviews · open 24 hours · free walk seoul’s ancient stone fortress wall completely free. arrive 30 mins before sunset for glowing city skyline views without ticket lines! free sunset hike fortress wall city view free park">
+      <article class="spot-card" data-id="naksan-park" data-title="Naksan Park" data-city="Seoul, KR" data-cat="spots" data-tags="sights free" data-search="naksan park seoul, kr korea activities ep. 02 google 4.6 · ~6,204 reviews · open 24 hours · free walk seoul’s ancient stone fortress wall completely free. arrive 30 mins before sunset for glowing city skyline views without ticket lines! free sunset hike fortress wall city view free park">
         <div class="spot-media">
           <img src="assets/spots/seoul-naksan-wall.jpg" alt="Stone fortress wall path at Naksan Park in Seoul" width="720" height="450" loading="lazy" decoding="async">
           <span class="spot-badge free">FREE</span>
@@ -514,7 +571,7 @@
           <span class="spot-ep">Ep. 02</span>
         </div>
         <div class="spot-body">
-          <div class="spot-cat">Ep. 02 · Seoul, KR · Activities</div>
+          <div class="spot-cat"><span class="cat-badge spots">SPOT</span> Ep. 02 · Seoul, KR</div>
           <h2 class="spot-title">Naksan Park</h2>
           <div class="spot-meta">Google 4.6 · ~6,204 reviews · Open 24 hours · Free</div>
           <div class="tip-box">Walk Seoul’s ancient stone fortress wall completely free. Arrive 30 mins before sunset for glowing city skyline views without ticket lines!</div>
@@ -525,7 +582,7 @@
           <div class="spot-foot"><span class="verify-tag">✓ Verified 2026-12-26</span></div>
         </div>
       </article>
-      <article class="spot-card" data-id="national-museum-korea" data-title="National Museum of Korea" data-city="Seoul, KR" data-tags="sights free" data-search="national museum of korea seoul, kr korea activities ep. 02 google 4.7 · ~29,795 reviews · wed &amp; sat till 9 pm · free permanent galleries &amp; outdoor pagoda garden are free! closed jan 1, lunar new year, chuseok &amp; select 1st mondays — check official hours first. free museum art history free culture pagoda">
+      <article class="spot-card" data-id="national-museum-korea" data-title="National Museum of Korea" data-city="Seoul, KR" data-cat="spots" data-tags="sights free" data-search="national museum of korea seoul, kr korea activities ep. 02 google 4.7 · ~29,795 reviews · wed &amp; sat till 9 pm · free permanent galleries &amp; outdoor pagoda garden are free! closed jan 1, lunar new year, chuseok &amp; select 1st mondays — check official hours first. free museum art history free culture pagoda">
         <div class="spot-media">
           <img src="assets/spots/seoul-museum.jpg" alt="National Museum of Korea building exterior in Seoul" width="720" height="450" loading="lazy" decoding="async">
           <span class="spot-badge free">FREE</span>
@@ -534,7 +591,7 @@
           <span class="spot-ep">Ep. 02</span>
         </div>
         <div class="spot-body">
-          <div class="spot-cat">Ep. 02 · Seoul, KR · Activities</div>
+          <div class="spot-cat"><span class="cat-badge spots">SPOT</span> Ep. 02 · Seoul, KR</div>
           <h2 class="spot-title">National Museum of Korea</h2>
           <div class="spot-meta">Google 4.7 · ~29,795 reviews · Wed &amp; Sat till 9 PM · Free</div>
           <div class="tip-box">Permanent galleries &amp; outdoor pagoda garden are free! Closed Jan 1, Lunar New Year, Chuseok &amp; select 1st Mondays — check official hours first.</div>
@@ -545,7 +602,7 @@
           <div class="spot-foot"><span class="verify-tag">✓ Verified 2026-12-26</span></div>
         </div>
       </article>
-      <article class="spot-card" data-id="ikseon-dong" data-title="Ikseon-dong Hanok Village" data-city="Seoul, KR" data-tags="sights free" data-search="ikseon-dong hanok village seoul, kr korea activities ep. 02 google 4.3 · ~8,692 reviews · ~10:00 am–9:00 pm 1920s courtyard hanok alleys packed with indie cafes &amp; craft shops. arrive early around 10 am on weekdays for crowd-free photos! free hanok cafe village alley free">
+      <article class="spot-card" data-id="ikseon-dong" data-title="Ikseon-dong Hanok Village" data-city="Seoul, KR" data-cat="spots" data-tags="sights free" data-search="ikseon-dong hanok village seoul, kr korea activities ep. 02 google 4.3 · ~8,692 reviews · ~10:00 am–9:00 pm 1920s courtyard hanok alleys packed with indie cafes &amp; craft shops. arrive early around 10 am on weekdays for crowd-free photos! free hanok cafe village alley free">
         <div class="spot-media">
           <img src="assets/spots/seoul-ikseon-alley.jpg" alt="Cafe alley in Ikseon-dong Hanok Village, Seoul" width="720" height="450" loading="lazy" decoding="async">
           <span class="spot-badge free">FREE</span>
@@ -554,7 +611,7 @@
           <span class="spot-ep">Ep. 02</span>
         </div>
         <div class="spot-body">
-          <div class="spot-cat">Ep. 02 · Seoul, KR · Activities</div>
+          <div class="spot-cat"><span class="cat-badge spots">SPOT</span> Ep. 02 · Seoul, KR</div>
           <h2 class="spot-title">Ikseon-dong Hanok Village</h2>
           <div class="spot-meta">Google 4.3 · ~8,692 reviews · ~10:00 AM–9:00 PM</div>
           <div class="tip-box">1920s courtyard hanok alleys packed with indie cafes &amp; craft shops. Arrive early around 10 AM on weekdays for crowd-free photos!</div>
@@ -565,7 +622,7 @@
           <div class="spot-foot"><span class="verify-tag">✓ Verified 2026-12-26</span></div>
         </div>
       </article>
-      <article class="spot-card" data-id="wat-arun" data-title="Wat Arun (Temple of Dawn)" data-city="Bangkok, TH" data-tags="sights" data-search="wat arun (temple of dawn) bangkok, th se asia travel tips ep. 03 google 4.7 · ~46,165 reviews · daily 8:00 am–6:00 pm · 200 thb cross from tha tien pier by ferry (~5–6 thb cash) instead of private boats. scam alert: ignore strangers saying the temple is closed today! 200 thb temple of dawn river sunset bangkok">
+      <article class="spot-card" data-id="wat-arun" data-title="Wat Arun (Temple of Dawn)" data-city="Bangkok, TH" data-cat="spots" data-tags="sights" data-search="wat arun (temple of dawn) bangkok, th se asia travel tips ep. 03 google 4.7 · ~46,165 reviews · daily 8:00 am–6:00 pm · 200 thb cross from tha tien pier by ferry (~5–6 thb cash) instead of private boats. scam alert: ignore strangers saying the temple is closed today! 200 thb temple of dawn river sunset bangkok">
         <div class="spot-media">
           <img src="assets/spots/bangkok-wat-arun-river.jpg" alt="Wat Arun temple on the Chao Phraya River at sunset in Bangkok" width="720" height="450" loading="lazy" decoding="async">
           <span class="spot-badge price">200 THB</span>
@@ -574,7 +631,7 @@
           <span class="spot-ep">Ep. 03</span>
         </div>
         <div class="spot-body">
-          <div class="spot-cat">Ep. 03 · Bangkok, TH · Travel Tips</div>
+          <div class="spot-cat"><span class="cat-badge spots">SPOT</span> Ep. 03 · Bangkok, TH</div>
           <h2 class="spot-title">Wat Arun (Temple of Dawn)</h2>
           <div class="spot-meta">Google 4.7 · ~46,165 reviews · Daily 8:00 AM–6:00 PM · 200 THB</div>
           <div class="tip-box">Cross from Tha Tien pier by ferry (~5–6 THB cash) instead of private boats. Scam alert: ignore strangers saying the temple is closed today!</div>
@@ -585,7 +642,7 @@
           <div class="spot-foot"><span class="verify-tag">✓ Verified 2026-12-27</span></div>
         </div>
       </article>
-      <article class="spot-card" data-id="chatuchak-market" data-title="Chatuchak Weekend Market" data-city="Bangkok, TH" data-tags="sights free" data-search="chatuchak weekend market bangkok, th se asia activities ep. 03 google 4.4 · ~57,329 reviews · sat–sun 9:00 am–6:00 pm · free full market runs sat–sun only (mon closed; weekdays plants only). take mrt kamphaeng phet exit 2 and arrive by 9 am to beat the heat! sat–sun only market shopping weekend thailand">
+      <article class="spot-card" data-id="chatuchak-market" data-title="Chatuchak Weekend Market" data-city="Bangkok, TH" data-cat="spots" data-tags="sights free" data-search="chatuchak weekend market bangkok, th se asia activities ep. 03 google 4.4 · ~57,329 reviews · sat–sun 9:00 am–6:00 pm · free full market runs sat–sun only (mon closed; weekdays plants only). take mrt kamphaeng phet exit 2 and arrive by 9 am to beat the heat! sat–sun only market shopping weekend thailand">
         <div class="spot-media">
           <img src="assets/spots/bangkok-chatuchak-alley.jpg" alt="Chatuchak Weekend Market alley with stalls in Bangkok" width="720" height="450" loading="lazy" decoding="async">
           <span class="spot-badge info">Sat–Sun only</span>
@@ -594,7 +651,7 @@
           <span class="spot-ep">Ep. 03</span>
         </div>
         <div class="spot-body">
-          <div class="spot-cat">Ep. 03 · Bangkok, TH · Activities</div>
+          <div class="spot-cat"><span class="cat-badge spots">SPOT</span> Ep. 03 · Bangkok, TH</div>
           <h2 class="spot-title">Chatuchak Weekend Market</h2>
           <div class="spot-meta">Google 4.4 · ~57,329 reviews · Sat–Sun 9:00 AM–6:00 PM · Free</div>
           <div class="tip-box">Full market runs Sat–Sun only (Mon closed; weekdays plants only). Take MRT Kamphaeng Phet Exit 2 and arrive by 9 AM to beat the heat!</div>
@@ -605,7 +662,7 @@
           <div class="spot-foot"><span class="verify-tag">✓ Verified 2026-12-27</span></div>
         </div>
       </article>
-      <article class="spot-card" data-id="yaowarat-chinatown" data-title="Yaowarat Road (Chinatown)" data-city="Bangkok, TH" data-tags="eats free" data-search="yaowarat road (chinatown) bangkok, th se asia local eats ep. 03 google 4.7 · ~2,374 reviews · 5:00 pm–midnight · 40–80 thb/dish mrt wat mangkon opens right onto the street. bring small thb cash notes, skip monday nights (fewer stalls), and follow lines of locals! 40–80 thb/dish chinatown street food seafood thailand">
+      <article class="spot-card" data-id="yaowarat-chinatown" data-title="Yaowarat Road (Chinatown)" data-city="Bangkok, TH" data-cat="food" data-tags="eats free" data-search="yaowarat road (chinatown) bangkok, th se asia local eats ep. 03 google 4.7 · ~2,374 reviews · 5:00 pm–midnight · 40–80 thb/dish mrt wat mangkon opens right onto the street. bring small thb cash notes, skip monday nights (fewer stalls), and follow lines of locals! 40–80 thb/dish chinatown street food seafood thailand">
         <div class="spot-media">
           <img src="assets/spots/bangkok-yaowarat-night.jpg" alt="Yaowarat Road Chinatown neon signs at night in Bangkok" width="720" height="450" loading="lazy" decoding="async">
           <span class="spot-badge price">40–80 THB/dish</span>
@@ -614,7 +671,7 @@
           <span class="spot-ep">Ep. 03</span>
         </div>
         <div class="spot-body">
-          <div class="spot-cat">Ep. 03 · Bangkok, TH · Local Eats</div>
+          <div class="spot-cat"><span class="cat-badge food">FOOD</span> Ep. 03 · Bangkok, TH</div>
           <h2 class="spot-title">Yaowarat Road (Chinatown)</h2>
           <div class="spot-meta">Google 4.7 · ~2,374 reviews · 5:00 PM–Midnight · 40–80 THB/dish</div>
           <div class="tip-box">MRT Wat Mangkon opens right onto the street. Bring small THB cash notes, skip Monday nights (fewer stalls), and follow lines of locals!</div>
@@ -625,7 +682,7 @@
           <div class="spot-foot"><span class="verify-tag">✓ Verified 2026-12-27</span></div>
         </div>
       </article>
-      <article class="spot-card" data-id="thailand-entry-2026" data-title="Thailand Entry Rules 2026 Checklist" data-city="Thailand (All Airports)" data-tags="rules" data-search="thailand entry rules 2026 checklist thailand (all airports) se asia travel tips ep. 04 30-day visa-free · free tdac · 0 thb fee today us/uk/ca/au &amp; 60 countries now get 30 days max (cut from 60). submit the free tdac within 3 days before arrival at tdac.immigration.go.th (avoid paid scam sites). new 450 thb tourist fee is not active yet (earliest mid-2027). 2026 rules thailand visa tdac entry rules immigration 30 days 450 thb">
+      <article class="spot-card" data-id="thailand-entry-2026" data-title="Thailand Entry Rules 2026 Checklist" data-city="Thailand (All Airports)" data-cat="rules" data-tags="rules" data-search="thailand entry rules 2026 checklist thailand (all airports) se asia travel tips ep. 04 30-day visa-free · free tdac · 0 thb fee today us/uk/ca/au &amp; 60 countries now get 30 days max (cut from 60). submit the free tdac within 3 days before arrival at tdac.immigration.go.th (avoid paid scam sites). new 450 thb tourist fee is not active yet (earliest mid-2027). 2026 rules thailand visa tdac entry rules immigration 30 days 450 thb">
         <div class="spot-media">
           <img src="assets/spots/thailand-airport-interior.jpg" alt="Suvarnabhumi Airport terminal interior in Bangkok" width="720" height="450" loading="lazy" decoding="async">
           <span class="spot-badge rules">2026 RULES</span>
@@ -634,7 +691,7 @@
           <span class="spot-ep">Ep. 04</span>
         </div>
         <div class="spot-body">
-          <div class="spot-cat">Ep. 04 · Thailand (All Airports) · Travel Tips</div>
+          <div class="spot-cat"><span class="cat-badge rules">RULE</span> Ep. 04 · Thailand (All Airports)</div>
           <h2 class="spot-title">Thailand Entry Rules 2026 Checklist</h2>
           <div class="spot-meta">30-Day Visa-Free · Free TDAC · 0 THB Fee Today</div>
           <div class="tip-box">US/UK/CA/AU &amp; 60 countries now get 30 days max (cut from 60). Submit the FREE TDAC within 3 days before arrival at tdac.immigration.go.th (avoid paid scam sites). New 450 THB tourist fee is NOT active yet (earliest mid-2027).</div>
@@ -645,7 +702,7 @@
           <div class="spot-foot"><span class="verify-tag">✓ Verified 2026-12-27</span></div>
         </div>
       </article>
-      <article class="spot-card" data-id="japan-taxfree-2026" data-title="Japan Tax-Free Refund Rules (Nov 2026)" data-city="Japan (All Airports)" data-tags="rules" data-search="japan tax-free refund rules (nov 2026) japan (all airports) japan travel tips ep. 06 pay tax first · verify before bag drop · ¥5,000 min effective nov 1, 2026: no instant discount at checkout. pay full tax upfront and verify at the departure lobby kiosk (or visit japan web on customs wi-fi at 7 major airports) before checking bags, within 90 days. sealed bags &amp; ¥500k cap are gone, but opening 1 consumable voids the entire receipt. 2026 rules japan tax free tax-free refund customs airport shopping">
+      <article class="spot-card" data-id="japan-taxfree-2026" data-title="Japan Tax-Free Refund Rules (Nov 2026)" data-city="Japan (All Airports)" data-cat="rules" data-tags="rules" data-search="japan tax-free refund rules (nov 2026) japan (all airports) japan travel tips ep. 06 pay tax first · verify before bag drop · ¥5,000 min effective nov 1, 2026: no instant discount at checkout. pay full tax upfront and verify at the departure lobby kiosk (or visit japan web on customs wi-fi at 7 major airports) before checking bags, within 90 days. sealed bags &amp; ¥500k cap are gone, but opening 1 consumable voids the entire receipt. 2026 rules japan tax free tax-free refund customs airport shopping">
         <div class="spot-media">
           <img src="assets/spots/japan-taxfree-shop-sign.jpg" alt="Tax Free Japan tax-free shop sign in Okinawa" width="720" height="450" loading="lazy" decoding="async">
           <span class="spot-badge rules">2026 RULES</span>
@@ -654,7 +711,7 @@
           <span class="spot-ep">Ep. 06</span>
         </div>
         <div class="spot-body">
-          <div class="spot-cat">Ep. 06 · Japan (All Airports) · Travel Tips</div>
+          <div class="spot-cat"><span class="cat-badge rules">RULE</span> Ep. 06 · Japan (All Airports)</div>
           <h2 class="spot-title">Japan Tax-Free Refund Rules (Nov 2026)</h2>
           <div class="spot-meta">Pay Tax First · Verify Before Bag Drop · ¥5,000 Min</div>
           <div class="tip-box">Effective Nov 1, 2026: no instant discount at checkout. Pay full tax upfront and verify at the departure lobby kiosk (or Visit Japan Web on Customs Wi-Fi at 7 major airports) BEFORE checking bags, within 90 days. Sealed bags &amp; ¥500K cap are gone, but opening 1 consumable voids the entire receipt.</div>
@@ -665,7 +722,7 @@
           <div class="spot-foot"><span class="verify-tag">✓ Verified 2026-12-28</span></div>
         </div>
       </article>
-      <article class="spot-card" data-id="raohe-night-market" data-title="Raohe Street Night Market" data-city="Taipei, Taiwan" data-tags="eats" data-search="raohe street night market taipei, taiwan se asia local eats ep. 05 4.3★ (83,093) · daily 5:00 pm–12:00 am · nt$60–70 bun songshan mrt (green line) exit 1, 2–3 min walk. single 600m lantern lane. arrive right at 5 pm for the clay-oven fuzhou black pepper bun (~$2). nt$60–70 bun night market taipei pepper bun food">
+      <article class="spot-card" data-id="raohe-night-market" data-title="Raohe Street Night Market" data-city="Taipei, Taiwan" data-cat="food" data-tags="eats" data-search="raohe street night market taipei, taiwan se asia local eats ep. 05 4.3★ (83,093) · daily 5:00 pm–12:00 am · nt$60–70 bun songshan mrt (green line) exit 1, 2–3 min walk. single 600m lantern lane. arrive right at 5 pm for the clay-oven fuzhou black pepper bun (~$2). nt$60–70 bun night market taipei pepper bun food">
         <div class="spot-media">
           <img src="assets/spots/taipei-raohe-gate.jpg" alt="Raohe Street Night Market entrance gate lit at night in Taipei" width="720" height="450" loading="lazy" decoding="async">
           <span class="spot-badge price">NT$60–70 bun</span>
@@ -674,7 +731,7 @@
           <span class="spot-ep">Ep. 05</span>
         </div>
         <div class="spot-body">
-          <div class="spot-cat">Ep. 05 · Taipei, Taiwan · Local Eats</div>
+          <div class="spot-cat"><span class="cat-badge food">FOOD</span> Ep. 05 · Taipei, Taiwan</div>
           <h2 class="spot-title">Raohe Street Night Market</h2>
           <div class="spot-meta">4.3★ (83,093) · Daily 5:00 PM–12:00 AM · NT$60–70 bun</div>
           <div class="tip-box">Songshan MRT (Green Line) Exit 1, 2–3 min walk. Single 600m lantern lane. Arrive right at 5 PM for the clay-oven Fuzhou Black Pepper Bun (~$2).</div>
@@ -685,7 +742,7 @@
           <div class="spot-foot"><span class="verify-tag">✓ Verified 2026-12-28</span></div>
         </div>
       </article>
-      <article class="spot-card" data-id="ningxia-night-market" data-title="Ningxia Night Market" data-city="Taipei, Taiwan" data-tags="eats" data-search="ningxia night market taipei, taiwan se asia local eats ep. 05 4.2★ (61,847) · daily 5:00–11:30 pm · michelin stalls zhongshan exit 5 (8 min walk) or shuanglian exit 1. compact foodie pick: oyster omelette nt$70–85 and fried taro balls nt$25–30 (often sell out by 9:30 pm). michelin stalls night market taipei oyster omelette taro balls food">
+      <article class="spot-card" data-id="ningxia-night-market" data-title="Ningxia Night Market" data-city="Taipei, Taiwan" data-cat="food" data-tags="eats" data-search="ningxia night market taipei, taiwan se asia local eats ep. 05 4.2★ (61,847) · daily 5:00–11:30 pm · michelin stalls zhongshan exit 5 (8 min walk) or shuanglian exit 1. compact foodie pick: oyster omelette nt$70–85 and fried taro balls nt$25–30 (often sell out by 9:30 pm). michelin stalls night market taipei oyster omelette taro balls food">
         <div class="spot-media">
           <img src="assets/spots/taipei-ningxia-sign.jpg" alt="Ningxia Night Market illuminated sign at night in Taipei" width="720" height="450" loading="lazy" decoding="async">
           <span class="spot-badge info">Michelin stalls</span>
@@ -694,7 +751,7 @@
           <span class="spot-ep">Ep. 05</span>
         </div>
         <div class="spot-body">
-          <div class="spot-cat">Ep. 05 · Taipei, Taiwan · Local Eats</div>
+          <div class="spot-cat"><span class="cat-badge food">FOOD</span> Ep. 05 · Taipei, Taiwan</div>
           <h2 class="spot-title">Ningxia Night Market</h2>
           <div class="spot-meta">4.2★ (61,847) · Daily 5:00–11:30 PM · Michelin stalls</div>
           <div class="tip-box">Zhongshan Exit 5 (8 min walk) or Shuanglian Exit 1. Compact foodie pick: Oyster Omelette NT$70–85 and Fried Taro Balls NT$25–30 (often sell out by 9:30 PM).</div>
@@ -705,7 +762,7 @@
           <div class="spot-foot"><span class="verify-tag">✓ Verified 2026-12-28</span></div>
         </div>
       </article>
-      <article class="spot-card" data-id="shilin-night-market" data-title="Shilin Night Market" data-city="Taipei, Taiwan" data-tags="eats" data-search="shilin night market taipei, taiwan se asia local eats ep. 05 4.1★ (21,734) · daily 4:00 pm–12:00 am · nt$50–150 snacks jiantan mrt exit 1 (4 min walk). biggest night market in taipei with food, games &amp; clothes. bring small twd bills. nt$50–150 night market taipei shopping snacks food">
+      <article class="spot-card" data-id="shilin-night-market" data-title="Shilin Night Market" data-city="Taipei, Taiwan" data-cat="food" data-tags="eats" data-search="shilin night market taipei, taiwan se asia local eats ep. 05 4.1★ (21,734) · daily 4:00 pm–12:00 am · nt$50–150 snacks jiantan mrt exit 1 (4 min walk). biggest night market in taipei with food, games &amp; clothes. bring small twd bills. nt$50–150 night market taipei shopping snacks food">
         <div class="spot-media">
           <img src="assets/spots/taipei-shilin-street.jpg" alt="Shilin Night Market street at night in Taipei" width="720" height="450" loading="lazy" decoding="async">
           <span class="spot-badge price">NT$50–150</span>
@@ -714,7 +771,7 @@
           <span class="spot-ep">Ep. 05</span>
         </div>
         <div class="spot-body">
-          <div class="spot-cat">Ep. 05 · Taipei, Taiwan · Local Eats</div>
+          <div class="spot-cat"><span class="cat-badge food">FOOD</span> Ep. 05 · Taipei, Taiwan</div>
           <h2 class="spot-title">Shilin Night Market</h2>
           <div class="spot-meta">4.1★ (21,734) · Daily 4:00 PM–12:00 AM · NT$50–150 snacks</div>
           <div class="tip-box">Jiantan MRT Exit 1 (4 min walk). Biggest night market in Taipei with food, games &amp; clothes. Bring small TWD bills.</div>
@@ -725,6 +782,20 @@
           <div class="spot-foot"><span class="verify-tag">✓ Verified 2026-12-28</span></div>
         </div>
       </article>
+    </div>
+    <div class="soon" id="soon-hotels" data-soon="hotels" hidden>
+      <span class="soon-kicker">Coming soon</span>
+      <h3>Hotels &amp; Pool Villas</h3>
+      <p>Hotels &amp; Pool Villas are coming soon — we'll add verified stays once our next guides drop.</p>
+      <a class="soon-btn" href="https://klook.tpx.lu/HrZ2tep4" target="_blank" rel="noopener sponsored">Explore Klook stays →</a>
+      <div class="soon-note">Affiliate link: we may earn a small commission if you book, at no extra cost to you.</div>
+    </div>
+    <div class="soon" id="soon-activities" data-soon="activities" hidden>
+      <span class="soon-kicker">Coming soon</span>
+      <h3>Tours &amp; Activities</h3>
+      <p>Tours &amp; Activities are coming soon — we'll add verified tours and tickets once our next guides drop.</p>
+      <a class="soon-btn" href="https://klook.tpx.lu/HrZ2tep4" target="_blank" rel="noopener sponsored">Explore Klook activities →</a>
+      <div class="soon-note">Affiliate link: we may earn a small commission if you book, at no extra cost to you.</div>
     </div>
     <div class="empty" id="spotEmpty" hidden>
       <strong>No spots match your search</strong>
@@ -948,25 +1019,31 @@
   });
 
   /* ---------- Filters & search ---------- */
-  const state = { city: 'all', tag: 'all', q: '' };
+  const SOON_LABELS = {"hotels": "Hotels & Pool Villas are coming soon — <b>0</b> verified stays so far", "activities": "Tours & Activities are coming soon — <b>0</b> verified tours so far"};
+  const state = { city: 'all', cat: 'all', free: false, q: '' };
   const searchInput = document.getElementById('searchInput');
   const clearBtn = document.getElementById('searchClear');
   const resultBar = document.getElementById('resultBar');
   const spotEmpty = document.getElementById('spotEmpty');
   const guideEmpty = document.getElementById('guideEmpty');
   const cityBtns = Array.from(document.querySelectorAll('#cityRow .quick-card'));
-  const tagBtns = Array.from(document.querySelectorAll('#catChips .chip'));
+  const catBtns = Array.from(document.querySelectorAll('#catChips .chip'));
+  const freeBtn = document.getElementById('freeToggle');
+  const soonCards = Array.from(document.querySelectorAll('.soon[data-soon]'));
 
   function matchesSpot(c) {
     if (state.city !== 'all' && c.dataset.city !== state.city) return false;
-    if (state.tag !== 'all' && (' ' + c.dataset.tags + ' ').indexOf(' ' + state.tag + ' ') === -1) return false;
+    if (state.cat !== 'all' && c.dataset.cat !== state.cat) return false;
+    if (state.free && (' ' + c.dataset.tags + ' ').indexOf(' free ') === -1) return false;
     if (state.q && c.dataset.search.indexOf(state.q) === -1) return false;
     return true;
   }
   function applyFilters() {
+    const isSoon = !!SOON_LABELS[state.cat];
     let shown = 0;
     spotCards.forEach(c => { const ok = matchesSpot(c); c.hidden = !ok; if (ok) shown++; });
-    spotEmpty.hidden = shown !== 0;
+    spotEmpty.hidden = shown !== 0 || isSoon;
+    soonCards.forEach(card => { card.hidden = card.dataset.soon !== state.cat; });
 
     let gshown = 0;
     guideCards.forEach(c => {
@@ -976,10 +1053,13 @@
     guideEmpty.hidden = gshown !== 0;
     document.getElementById('guideEmptyQ').textContent = state.q;
 
-    const filtered = state.city !== 'all' || state.tag !== 'all' || !!state.q;
+    const filtered = state.city !== 'all' || state.cat !== 'all' || state.free || !!state.q;
     const bits = [];
     if (!filtered) {
       bits.push('Showing all <b>' + spotCards.length + '</b> verified spots · <b>' + guideCards.length + '</b> guides');
+    } else if (isSoon) {
+      bits.push(SOON_LABELS[state.cat]);
+      if (state.q) bits.push('<b>' + gshown + '</b> of ' + guideCards.length + ' guides');
     } else {
       bits.push('Showing <b>' + shown + '</b> of ' + spotCards.length + ' spots');
       if (state.q) bits.push('<b>' + gshown + '</b> of ' + guideCards.length + ' guides');
@@ -1000,10 +1080,11 @@
     clearBtn.hidden = !state.q;
   }
   function resetFilters() {
-    state.city = 'all'; state.tag = 'all'; state.q = '';
+    state.city = 'all'; state.cat = 'all'; state.free = false; state.q = '';
     searchInput.value = '';
     cityBtns.forEach(b => b.classList.toggle('active', false));
-    tagBtns.forEach(b => b.classList.toggle('active', b.dataset.tag === 'all'));
+    catBtns.forEach(b => b.classList.toggle('active', b.dataset.cat === 'all'));
+    freeBtn.classList.remove('active'); freeBtn.setAttribute('aria-pressed', 'false');
     applyFilters();
   }
   function setCity(city) {
@@ -1013,11 +1094,17 @@
     if (state.city !== 'all') document.getElementById('spotList').scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
   cityBtns.forEach(b => b.addEventListener('click', () => setCity(b.dataset.city)));
-  tagBtns.forEach(b => b.addEventListener('click', () => {
-    state.tag = b.dataset.tag;
-    tagBtns.forEach(x => x.classList.toggle('active', x === b));
+  catBtns.forEach(b => b.addEventListener('click', () => {
+    state.cat = b.dataset.cat;
+    catBtns.forEach(x => x.classList.toggle('active', x === b));
     applyFilters();
   }));
+  freeBtn.addEventListener('click', () => {
+    state.free = !state.free;
+    freeBtn.classList.toggle('active', state.free);
+    freeBtn.setAttribute('aria-pressed', state.free ? 'true' : 'false');
+    applyFilters();
+  });
   searchInput.addEventListener('input', () => {
     state.q = searchInput.value.trim().toLowerCase();
     if (state.q && !document.getElementById('sec-spots').classList.contains('active')) openTab('spots');

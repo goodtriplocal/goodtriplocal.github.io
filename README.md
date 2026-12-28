@@ -5,7 +5,7 @@ Live at **https://goodtriplocal.github.io/** (GitHub Pages, `main` branch, root 
 
 ## What's inside
 
-- `index.html` — main guide hub: full-width hero with live search, **14 verified spots** (photo cards, filter by city / category), 2026 urgent-rules banner, saved list, currency converter, packing checklist, affiliate partner links, and the **Guides (6 SEO Articles)** tab.
+- `index.html` — main guide hub: full-width hero with live search, **14 verified spots** (photo cards with FOOD / SPOT / RULE badges, one-word category chips All · Food · Spots · Hotels · Activities · Rules plus a Free / Budget toggle; empty categories show a Coming soon card with a Klook link), 2026 urgent-rules banner, saved list, currency converter, packing checklist, affiliate partner links, and the **Guides (6 SEO Articles)** tab.
 - `posts/*.html` — 6 long-form SEO articles converted from `goodtrip-app/posts/*.md`, each with a real photo hero and a photo for every numbered section:
 | Ep. 01 | Dec 26, 2026 | Japan | [Skip Ichiran! 3 Local Eats in Fukuoka Worth the Trip (2026 Guide)](posts/fukuoka-local-eats-guide-2026.html) |
 | Ep. 02 | Dec 27, 2026 | Korea | [Skip Tourist Traps! 3 Free & Local Spots in Seoul (2026 Guide)](posts/seoul-free-local-spots-guide-2026.html) |
