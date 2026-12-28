@@ -12,6 +12,7 @@ Live at **https://goodtriplocal.github.io/** (GitHub Pages, `main` branch, root 
 | Ep. 03 | Dec 27, 2026 | SE Asia | [Bangkok on $15: 3 Iconic Stops, Zero Tourist Scams (2026 Guide)](posts/bangkok-15-dollar-day-guide-2026.html) |
 | Ep. 04 | Dec 27, 2026 | SE Asia | [Stop Reading Old Thailand Guides: 3 Entry Rules Changed (2026 Verified)](posts/thailand-entry-rules-2026.html) |
 | Ep. 05 | Dec 28, 2026 | SE Asia | [1 Night in Taipei: 3 Night Markets Compared (2026 Hours, Prices & MRT Exits)](posts/taipei-night-markets-2026.html) |
+| Ep. 06 | Dec 28, 2026 | Japan | [Japan Tax-Free Changed (Nov 2026): 3 Mistakes That Cost Your Refund](posts/japan-tax-free-2026.html) |
 - `sitemap.xml`, `robots.txt`, `.nojekyll` — GitHub Pages & search-engine basics.
 - `assets/` — favicon, apple-touch-icon and Open Graph image.
 
