@@ -197,7 +197,7 @@
   .rb-btn.reset { border-color: var(--accent); color: var(--accent); }
 
   /* ---------- Spot card ---------- */
-  .spot-list { display: flex; flex-direction: column; gap: 12px; }
+  .spot-list { display: flex; flex-direction: column; gap: 12px; align-items: stretch; }
   .spot-card {
     background: var(--surface); border: 1.5px solid var(--line); border-radius: 16px;
     padding: 0; overflow: hidden; display: flex; flex-direction: column;
@@ -257,7 +257,7 @@
     border-radius: 11px; border: 1.5px solid var(--teal); color: var(--teal); background: var(--surface);
     text-decoration: none; font-size: 13px; font-weight: 800; padding: 0 12px; white-space: nowrap;
   }
-  .spot-foot { display: flex; justify-content: flex-end; }
+  .spot-foot { display: flex; justify-content: flex-end; margin-top: auto; }
   .verify-tag { font-size: 11px; font-weight: 700; color: var(--teal); white-space: nowrap; }
 
   /* ---------- Guides list ---------- */
@@ -345,7 +345,7 @@
   .photo-credits { font-size: 11px; }
 
   @media (min-width: 640px) {
-    .spot-list { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; align-items: start; }
+    .spot-list { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; align-items: stretch; }
     .quick-row { display: grid; grid-template-columns: repeat(3, 1fr); overflow-x: visible; }
     .quick-card { flex: none; flex-direction: row; align-items: center; }
     .quick-thumb { width: 74px; height: 74px; aspect-ratio: auto; flex-shrink: 0; }
@@ -358,7 +358,7 @@
 </head>
 <body>
 <header class="hero" id="top">
-  <div class="hero-bg" role="img" aria-label="Wat Arun temple on the Chao Phraya River at sunset"></div>
+  <div class="hero-bg" style="background-image:url('assets/hero-bg.jpg')" role="img" aria-label="Wat Arun temple on the Chao Phraya River at sunset"></div>
   <div class="hero-veil"></div>
   <div class="hero-inner">
     <div class="hero-top">
@@ -445,7 +445,7 @@
     <div class="result-bar" id="resultBar" aria-live="polite"></div>
 
     <div class="spot-list" id="spotList">
-      <article class="spot-card" data-id="hagakure-udon" data-title="Hagakure Udon" data-city="Fukuoka, JP" data-tags="eats" data-search="hagakure udon fukuoka, jp japan local eats ep. 01 google 4.4 · ~2,919 reviews · mon–sat 11:00–15:00, 17:00–21:00 famous for super soft hand-kneaded hakata noodles + crispy burdock tempura. insider tip: closed sundays and cash only — bring yen! cash only">
+      <article class="spot-card" data-id="hagakure-udon" data-title="Hagakure Udon" data-city="Fukuoka, JP" data-tags="eats" data-search="hagakure udon fukuoka, jp japan local eats ep. 01 google 4.4 · ~2,919 reviews · mon–sat 11:00–15:00, 17:00–21:00 famous for super soft hand-kneaded hakata noodles + crispy burdock tempura. insider tip: closed sundays and cash only — bring yen! cash only udon noodles tempura fukuoka lunch burdock">
         <div class="spot-media">
           <img src="assets/spots/fukuoka-hagakure-udon-bowl.jpg" alt="Hagakure Udon bowl with noodles and crispy burdock tempura in Fukuoka" width="720" height="450" loading="lazy" decoding="async">
           <span class="spot-badge info">Cash only</span>
@@ -465,7 +465,7 @@
           <div class="spot-foot"><span class="verify-tag">✓ Verified 2026-12-26</span></div>
         </div>
       </article>
-      <article class="spot-card" data-id="hakata-issou" data-title="Hakata Issou Honten" data-city="Fukuoka, JP" data-tags="eats" data-search="hakata issou honten fukuoka, jp japan local eats ep. 01 google 4.0 · ~7,431 reviews · daily 11:00–24:00 called “tonkotsu cappuccino” for its velvety micro-foam pork broth. can close early if sold out — go post-lunch or late evening! open till midnight">
+      <article class="spot-card" data-id="hakata-issou" data-title="Hakata Issou Honten" data-city="Fukuoka, JP" data-tags="eats" data-search="hakata issou honten fukuoka, jp japan local eats ep. 01 google 4.0 · ~7,431 reviews · daily 11:00–24:00 called “tonkotsu cappuccino” for its velvety micro-foam pork broth. can close early if sold out — go post-lunch or late evening! open till midnight ramen tonkotsu pork broth noodles hakata">
         <div class="spot-media">
           <img src="assets/spots/fukuoka-hakata-issou-ramen.jpg" alt="Tonkotsu ramen bowl with micro-foam broth at Hakata Issou Honten" width="720" height="450" loading="lazy" decoding="async">
           <span class="spot-badge info">Open till midnight</span>
@@ -485,7 +485,7 @@
           <div class="spot-foot"><span class="verify-tag">✓ Verified 2026-12-26</span></div>
         </div>
       </article>
-      <article class="spot-card" data-id="yamanaka-akasaka" data-title="Yamanaka Akasaka" data-city="Fukuoka, JP" data-tags="eats" data-search="yamanaka akasaka fukuoka, jp japan local eats ep. 01 google 4.3 · ~2,077 reviews · check thu/fri closures rich kyushu miso motsunabe hot pot. 2-serving minimum — always finish the leftover broth with champon noodles! 2-serving min">
+      <article class="spot-card" data-id="yamanaka-akasaka" data-title="Yamanaka Akasaka" data-city="Fukuoka, JP" data-tags="eats" data-search="yamanaka akasaka fukuoka, jp japan local eats ep. 01 google 4.3 · ~2,077 reviews · check thu/fri closures rich kyushu miso motsunabe hot pot. 2-serving minimum — always finish the leftover broth with champon noodles! 2-serving min motsunabe hot pot miso offal fukuoka champon">
         <div class="spot-media">
           <img src="assets/spots/fukuoka-yamanaka-motsunabe.jpg" alt="Miso motsunabe hot pot topped with green chives in Fukuoka" width="720" height="450" loading="lazy" decoding="async">
           <span class="spot-badge info">2-serving min</span>
@@ -505,7 +505,7 @@
           <div class="spot-foot"><span class="verify-tag">✓ Verified 2026-12-26</span></div>
         </div>
       </article>
-      <article class="spot-card" data-id="naksan-park" data-title="Naksan Park" data-city="Seoul, KR" data-tags="sights free" data-search="naksan park seoul, kr korea activities ep. 02 google 4.6 · ~6,204 reviews · open 24 hours · free walk seoul’s ancient stone fortress wall completely free. arrive 30 mins before sunset for glowing city skyline views without ticket lines! free">
+      <article class="spot-card" data-id="naksan-park" data-title="Naksan Park" data-city="Seoul, KR" data-tags="sights free" data-search="naksan park seoul, kr korea activities ep. 02 google 4.6 · ~6,204 reviews · open 24 hours · free walk seoul’s ancient stone fortress wall completely free. arrive 30 mins before sunset for glowing city skyline views without ticket lines! free sunset hike fortress wall city view free park">
         <div class="spot-media">
           <img src="assets/spots/seoul-naksan-wall.jpg" alt="Stone fortress wall path at Naksan Park in Seoul" width="720" height="450" loading="lazy" decoding="async">
           <span class="spot-badge free">FREE</span>
@@ -525,7 +525,7 @@
           <div class="spot-foot"><span class="verify-tag">✓ Verified 2026-12-26</span></div>
         </div>
       </article>
-      <article class="spot-card" data-id="national-museum-korea" data-title="National Museum of Korea" data-city="Seoul, KR" data-tags="sights free" data-search="national museum of korea seoul, kr korea activities ep. 02 google 4.7 · ~29,795 reviews · wed &amp; sat till 9 pm · free permanent galleries &amp; outdoor pagoda garden are free! closed jan 1, lunar new year, chuseok &amp; select 1st mondays — check official hours first. free">
+      <article class="spot-card" data-id="national-museum-korea" data-title="National Museum of Korea" data-city="Seoul, KR" data-tags="sights free" data-search="national museum of korea seoul, kr korea activities ep. 02 google 4.7 · ~29,795 reviews · wed &amp; sat till 9 pm · free permanent galleries &amp; outdoor pagoda garden are free! closed jan 1, lunar new year, chuseok &amp; select 1st mondays — check official hours first. free museum art history free culture pagoda">
         <div class="spot-media">
           <img src="assets/spots/seoul-museum.jpg" alt="National Museum of Korea building exterior in Seoul" width="720" height="450" loading="lazy" decoding="async">
           <span class="spot-badge free">FREE</span>
@@ -545,7 +545,7 @@
           <div class="spot-foot"><span class="verify-tag">✓ Verified 2026-12-26</span></div>
         </div>
       </article>
-      <article class="spot-card" data-id="ikseon-dong" data-title="Ikseon-dong Hanok Village" data-city="Seoul, KR" data-tags="sights free" data-search="ikseon-dong hanok village seoul, kr korea activities ep. 02 google 4.3 · ~8,692 reviews · ~10:00 am–9:00 pm 1920s courtyard hanok alleys packed with indie cafes &amp; craft shops. arrive early around 10 am on weekdays for crowd-free photos! free">
+      <article class="spot-card" data-id="ikseon-dong" data-title="Ikseon-dong Hanok Village" data-city="Seoul, KR" data-tags="sights free" data-search="ikseon-dong hanok village seoul, kr korea activities ep. 02 google 4.3 · ~8,692 reviews · ~10:00 am–9:00 pm 1920s courtyard hanok alleys packed with indie cafes &amp; craft shops. arrive early around 10 am on weekdays for crowd-free photos! free hanok cafe village alley free">
         <div class="spot-media">
           <img src="assets/spots/seoul-ikseon-alley.jpg" alt="Cafe alley in Ikseon-dong Hanok Village, Seoul" width="720" height="450" loading="lazy" decoding="async">
           <span class="spot-badge free">FREE</span>
@@ -565,7 +565,7 @@
           <div class="spot-foot"><span class="verify-tag">✓ Verified 2026-12-26</span></div>
         </div>
       </article>
-      <article class="spot-card" data-id="wat-arun" data-title="Wat Arun (Temple of Dawn)" data-city="Bangkok, TH" data-tags="sights" data-search="wat arun (temple of dawn) bangkok, th se asia travel tips ep. 03 google 4.7 · ~46,165 reviews · daily 8:00 am–6:00 pm · 200 thb cross from tha tien pier by ferry (~5–6 thb cash) instead of private boats. scam alert: ignore strangers saying the temple is closed today! 200 thb">
+      <article class="spot-card" data-id="wat-arun" data-title="Wat Arun (Temple of Dawn)" data-city="Bangkok, TH" data-tags="sights" data-search="wat arun (temple of dawn) bangkok, th se asia travel tips ep. 03 google 4.7 · ~46,165 reviews · daily 8:00 am–6:00 pm · 200 thb cross from tha tien pier by ferry (~5–6 thb cash) instead of private boats. scam alert: ignore strangers saying the temple is closed today! 200 thb temple of dawn river sunset bangkok">
         <div class="spot-media">
           <img src="assets/spots/bangkok-wat-arun-river.jpg" alt="Wat Arun temple on the Chao Phraya River at sunset in Bangkok" width="720" height="450" loading="lazy" decoding="async">
           <span class="spot-badge price">200 THB</span>
@@ -585,7 +585,7 @@
           <div class="spot-foot"><span class="verify-tag">✓ Verified 2026-12-27</span></div>
         </div>
       </article>
-      <article class="spot-card" data-id="chatuchak-market" data-title="Chatuchak Weekend Market" data-city="Bangkok, TH" data-tags="sights free" data-search="chatuchak weekend market bangkok, th se asia activities ep. 03 google 4.4 · ~57,329 reviews · sat–sun 9:00 am–6:00 pm · free full market runs sat–sun only (mon closed; weekdays plants only). take mrt kamphaeng phet exit 2 and arrive by 9 am to beat the heat! sat–sun only">
+      <article class="spot-card" data-id="chatuchak-market" data-title="Chatuchak Weekend Market" data-city="Bangkok, TH" data-tags="sights free" data-search="chatuchak weekend market bangkok, th se asia activities ep. 03 google 4.4 · ~57,329 reviews · sat–sun 9:00 am–6:00 pm · free full market runs sat–sun only (mon closed; weekdays plants only). take mrt kamphaeng phet exit 2 and arrive by 9 am to beat the heat! sat–sun only market shopping weekend thailand">
         <div class="spot-media">
           <img src="assets/spots/bangkok-chatuchak-alley.jpg" alt="Chatuchak Weekend Market alley with stalls in Bangkok" width="720" height="450" loading="lazy" decoding="async">
           <span class="spot-badge info">Sat–Sun only</span>
@@ -605,7 +605,7 @@
           <div class="spot-foot"><span class="verify-tag">✓ Verified 2026-12-27</span></div>
         </div>
       </article>
-      <article class="spot-card" data-id="yaowarat-chinatown" data-title="Yaowarat Road (Chinatown)" data-city="Bangkok, TH" data-tags="eats free" data-search="yaowarat road (chinatown) bangkok, th se asia local eats ep. 03 google 4.7 · ~2,374 reviews · 5:00 pm–midnight · 40–80 thb/dish mrt wat mangkon opens right onto the street. bring small thb cash notes, skip monday nights (fewer stalls), and follow lines of locals! 40–80 thb/dish">
+      <article class="spot-card" data-id="yaowarat-chinatown" data-title="Yaowarat Road (Chinatown)" data-city="Bangkok, TH" data-tags="eats free" data-search="yaowarat road (chinatown) bangkok, th se asia local eats ep. 03 google 4.7 · ~2,374 reviews · 5:00 pm–midnight · 40–80 thb/dish mrt wat mangkon opens right onto the street. bring small thb cash notes, skip monday nights (fewer stalls), and follow lines of locals! 40–80 thb/dish chinatown street food seafood thailand">
         <div class="spot-media">
           <img src="assets/spots/bangkok-yaowarat-night.jpg" alt="Yaowarat Road Chinatown neon signs at night in Bangkok" width="720" height="450" loading="lazy" decoding="async">
           <span class="spot-badge price">40–80 THB/dish</span>
@@ -625,7 +625,7 @@
           <div class="spot-foot"><span class="verify-tag">✓ Verified 2026-12-27</span></div>
         </div>
       </article>
-      <article class="spot-card" data-id="thailand-entry-2026" data-title="Thailand Entry Rules 2026 Checklist" data-city="Thailand (All Airports)" data-tags="rules" data-search="thailand entry rules 2026 checklist thailand (all airports) se asia travel tips ep. 04 30-day visa-free · free tdac · 0 thb fee today us/uk/ca/au &amp; 60 countries now get 30 days max (cut from 60). submit the free tdac within 3 days before arrival at tdac.immigration.go.th (avoid paid scam sites). new 450 thb tourist fee is not active yet (earliest mid-2027). 2026 rules">
+      <article class="spot-card" data-id="thailand-entry-2026" data-title="Thailand Entry Rules 2026 Checklist" data-city="Thailand (All Airports)" data-tags="rules" data-search="thailand entry rules 2026 checklist thailand (all airports) se asia travel tips ep. 04 30-day visa-free · free tdac · 0 thb fee today us/uk/ca/au &amp; 60 countries now get 30 days max (cut from 60). submit the free tdac within 3 days before arrival at tdac.immigration.go.th (avoid paid scam sites). new 450 thb tourist fee is not active yet (earliest mid-2027). 2026 rules thailand visa tdac entry rules immigration 30 days 450 thb">
         <div class="spot-media">
           <img src="assets/spots/thailand-airport-interior.jpg" alt="Suvarnabhumi Airport terminal interior in Bangkok" width="720" height="450" loading="lazy" decoding="async">
           <span class="spot-badge rules">2026 RULES</span>
@@ -645,7 +645,7 @@
           <div class="spot-foot"><span class="verify-tag">✓ Verified 2026-12-27</span></div>
         </div>
       </article>
-      <article class="spot-card" data-id="japan-taxfree-2026" data-title="Japan Tax-Free Refund Rules (Nov 2026)" data-city="Japan (All Airports)" data-tags="rules" data-search="japan tax-free refund rules (nov 2026) japan (all airports) japan travel tips ep. 06 pay tax first · verify before bag drop · ¥5,000 min effective nov 1, 2026: no instant discount at checkout. pay full tax upfront and verify at the departure lobby kiosk (or visit japan web on customs wi-fi at 7 major airports) before checking bags, within 90 days. sealed bags &amp; ¥500k cap are gone, but opening 1 consumable voids the entire receipt. 2026 rules">
+      <article class="spot-card" data-id="japan-taxfree-2026" data-title="Japan Tax-Free Refund Rules (Nov 2026)" data-city="Japan (All Airports)" data-tags="rules" data-search="japan tax-free refund rules (nov 2026) japan (all airports) japan travel tips ep. 06 pay tax first · verify before bag drop · ¥5,000 min effective nov 1, 2026: no instant discount at checkout. pay full tax upfront and verify at the departure lobby kiosk (or visit japan web on customs wi-fi at 7 major airports) before checking bags, within 90 days. sealed bags &amp; ¥500k cap are gone, but opening 1 consumable voids the entire receipt. 2026 rules japan tax free tax-free refund customs airport shopping">
         <div class="spot-media">
           <img src="assets/spots/japan-taxfree-shop-sign.jpg" alt="Tax Free Japan tax-free shop sign in Okinawa" width="720" height="450" loading="lazy" decoding="async">
           <span class="spot-badge rules">2026 RULES</span>
@@ -665,7 +665,7 @@
           <div class="spot-foot"><span class="verify-tag">✓ Verified 2026-12-28</span></div>
         </div>
       </article>
-      <article class="spot-card" data-id="raohe-night-market" data-title="Raohe Street Night Market" data-city="Taipei, Taiwan" data-tags="eats" data-search="raohe street night market taipei, taiwan se asia local eats ep. 05 4.3★ (83,093) · daily 5:00 pm–12:00 am · nt$60–70 bun songshan mrt (green line) exit 1, 2–3 min walk. single 600m lantern lane. arrive right at 5 pm for the clay-oven fuzhou black pepper bun (~$2). nt$60–70 bun">
+      <article class="spot-card" data-id="raohe-night-market" data-title="Raohe Street Night Market" data-city="Taipei, Taiwan" data-tags="eats" data-search="raohe street night market taipei, taiwan se asia local eats ep. 05 4.3★ (83,093) · daily 5:00 pm–12:00 am · nt$60–70 bun songshan mrt (green line) exit 1, 2–3 min walk. single 600m lantern lane. arrive right at 5 pm for the clay-oven fuzhou black pepper bun (~$2). nt$60–70 bun night market taipei pepper bun food">
         <div class="spot-media">
           <img src="assets/spots/taipei-raohe-gate.jpg" alt="Raohe Street Night Market entrance gate lit at night in Taipei" width="720" height="450" loading="lazy" decoding="async">
           <span class="spot-badge price">NT$60–70 bun</span>
@@ -685,7 +685,7 @@
           <div class="spot-foot"><span class="verify-tag">✓ Verified 2026-12-28</span></div>
         </div>
       </article>
-      <article class="spot-card" data-id="ningxia-night-market" data-title="Ningxia Night Market" data-city="Taipei, Taiwan" data-tags="eats" data-search="ningxia night market taipei, taiwan se asia local eats ep. 05 4.2★ (61,847) · daily 5:00–11:30 pm · michelin stalls zhongshan exit 5 (8 min walk) or shuanglian exit 1. compact foodie pick: oyster omelette nt$70–85 and fried taro balls nt$25–30 (often sell out by 9:30 pm). michelin stalls">
+      <article class="spot-card" data-id="ningxia-night-market" data-title="Ningxia Night Market" data-city="Taipei, Taiwan" data-tags="eats" data-search="ningxia night market taipei, taiwan se asia local eats ep. 05 4.2★ (61,847) · daily 5:00–11:30 pm · michelin stalls zhongshan exit 5 (8 min walk) or shuanglian exit 1. compact foodie pick: oyster omelette nt$70–85 and fried taro balls nt$25–30 (often sell out by 9:30 pm). michelin stalls night market taipei oyster omelette taro balls food">
         <div class="spot-media">
           <img src="assets/spots/taipei-ningxia-sign.jpg" alt="Ningxia Night Market illuminated sign at night in Taipei" width="720" height="450" loading="lazy" decoding="async">
           <span class="spot-badge info">Michelin stalls</span>
@@ -705,7 +705,7 @@
           <div class="spot-foot"><span class="verify-tag">✓ Verified 2026-12-28</span></div>
         </div>
       </article>
-      <article class="spot-card" data-id="shilin-night-market" data-title="Shilin Night Market" data-city="Taipei, Taiwan" data-tags="eats" data-search="shilin night market taipei, taiwan se asia local eats ep. 05 4.1★ (21,734) · daily 4:00 pm–12:00 am · nt$50–150 snacks jiantan mrt exit 1 (4 min walk). biggest night market in taipei with food, games &amp; clothes. bring small twd bills. nt$50–150">
+      <article class="spot-card" data-id="shilin-night-market" data-title="Shilin Night Market" data-city="Taipei, Taiwan" data-tags="eats" data-search="shilin night market taipei, taiwan se asia local eats ep. 05 4.1★ (21,734) · daily 4:00 pm–12:00 am · nt$50–150 snacks jiantan mrt exit 1 (4 min walk). biggest night market in taipei with food, games &amp; clothes. bring small twd bills. nt$50–150 night market taipei shopping snacks food">
         <div class="spot-media">
           <img src="assets/spots/taipei-shilin-street.jpg" alt="Shilin Night Market street at night in Taipei" width="720" height="450" loading="lazy" decoding="async">
           <span class="spot-badge price">NT$50–150</span>
