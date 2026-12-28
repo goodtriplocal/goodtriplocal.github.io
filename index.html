@@ -2,12 +2,12 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>GOODTRIP — Local Travel Guides: Skip Tourist Traps (2026 Verified)</title>
 <meta name="description" content="Verified local travel spots, 2026 entry rules and budget guides for Fukuoka, Seoul, Bangkok and Taipei. Skip tourist traps — maps, hours, prices and insider tips from GOODTRIP.">
 <meta name="author" content="GOODTRIP">
 <meta name="robots" content="index, follow">
-<meta name="theme-color" content="#17202a">
+<meta name="theme-color" content="#0a3d43">
 <link rel="canonical" href="https://goodtriplocal.github.io/">
 <link rel="icon" href="assets/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
@@ -28,414 +28,312 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://goodtriplocal.github.io/#website","url":"https://goodtriplocal.github.io/","name":"GOODTRIP","description":"Skip tourist traps. Verified local travel guides, 2026 entry rules and budget tips.","inLanguage":"en","publisher":{"@type":"Organization","name":"GOODTRIP","url":"https://goodtriplocal.github.io/","logo":{"@type":"ImageObject","url":"https://goodtriplocal.github.io/assets/apple-touch-icon.png"},"sameAs":["https://www.youtube.com/@Goodtrip130","https://www.tiktok.com/@goodtrip660"]}},{"@type":"ItemList","name":"GOODTRIP Travel Guides","itemListElement":[{"@type":"ListItem","position":1,"url":"https://goodtriplocal.github.io/posts/fukuoka-local-eats-guide-2026.html","name":"Skip Ichiran! 3 Local Eats in Fukuoka Worth the Trip (2026 Guide)"},{"@type":"ListItem","position":2,"url":"https://goodtriplocal.github.io/posts/seoul-free-local-spots-guide-2026.html","name":"Skip Tourist Traps! 3 Free & Local Spots in Seoul (2026 Guide)"},{"@type":"ListItem","position":3,"url":"https://goodtriplocal.github.io/posts/bangkok-15-dollar-day-guide-2026.html","name":"Bangkok on $15: 3 Iconic Stops, Zero Tourist Scams (2026 Guide)"},{"@type":"ListItem","position":4,"url":"https://goodtriplocal.github.io/posts/thailand-entry-rules-2026.html","name":"Stop Reading Old Thailand Guides: 3 Entry Rules Changed (2026 Verified)"},{"@type":"ListItem","position":5,"url":"https://goodtriplocal.github.io/posts/taipei-night-markets-2026.html","name":"1 Night in Taipei: 3 Night Markets Compared (2026 Hours, Prices & MRT Exits)"},{"@type":"ListItem","position":6,"url":"https://goodtriplocal.github.io/posts/japan-tax-free-2026.html","name":"Japan Tax-Free Changed (Nov 2026): 3 Mistakes That Cost Your Refund"}]}]}</script>
 <style>
   :root {
-    --bg: #f6f4ef;
-    --surface: #ffffff;
-    --surface-2: #efece5;
-    --ink: #17202a;
-    --muted: #5c6773;
-    --line: #e4dfd4;
-    --accent: #e85d04;
-    --accent-soft: #fff1e8;
-    --teal: #0f766e;
-    --teal-soft: #e6f5f3;
-    --gold: #b45309;
-    --font: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --bg: #f6f4ef; --surface: #ffffff; --surface-2: #efece5; --ink: #17202a;
+    --muted: #5c6773; --line: #e4dfd4; --accent: #e85d04; --accent-soft: #fff1e8;
+    --teal: #0f766e; --teal-soft: #e6f5f3; --gold: #b45309;
+    --deep: #0a3d43; --deep-2: #0f5157; --gold-bright: #ffd166;
+    --font: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  [hidden] { display: none !important; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); font-family: var(--font); overflow-x: hidden; }
 
-  * {
-    box-sizing: border-box;
-    -webkit-tap-highlight-color: transparent;
+  /* ---------- Full-width hero ---------- */
+  .hero { position: relative; overflow: hidden; background: var(--deep); color: #fff; }
+  .hero-bg {
+    position: absolute; inset: 0; background-size: cover; background-position: center 48%;
+    opacity: 0.55; transform: scale(1.02);
   }
-
-  html, body {
-    margin: 0;
-    padding: 0;
-    background: var(--bg);
-    color: var(--ink);
-    font-family: var(--font);
-    overflow-x: hidden;
+  .hero-veil {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(circle at 88% 8%, rgba(255, 209, 102, 0.38), rgba(255, 209, 102, 0) 46%),
+      linear-gradient(155deg, rgba(10, 61, 67, 0.97) 0%, rgba(10, 61, 67, 0.88) 42%, rgba(10, 61, 67, 0.52) 100%);
   }
-
-  .wrap {
-    max-width: 720px;
-    margin: 0 auto;
-    padding: max(14px, env(safe-area-inset-top)) 16px max(36px, env(safe-area-inset-bottom));
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
+  .hero-inner {
+    position: relative; z-index: 1; max-width: 752px; margin: 0 auto;
+    padding: max(18px, env(safe-area-inset-top)) 16px 22px;
+    display: flex; flex-direction: column; gap: 12px;
   }
-
-  /* Header */
-  .hero {
-    background: linear-gradient(135deg, #17202a 0%, #0f3d3e 100%);
-    color: #fff;
-    border-radius: 18px;
-    padding: 20px 18px;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    box-shadow: 0 8px 24px rgba(15, 61, 62, 0.16);
-  }
-  .hero-top {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-  }
-  .logo {
-    font-size: 20px;
-    font-weight: 800;
-    letter-spacing: 0.4px;
-    color: #fff;
-  }
-  .logo span { color: #ff9f43; }
+  .hero-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+  .logo { font-size: 21px; font-weight: 800; letter-spacing: 0.6px; color: #fff; text-decoration: none; }
+  .logo span { color: var(--gold-bright); }
   .ep-badge {
-    font-size: 11px;
-    font-weight: 700;
-    background: rgba(255,255,255,0.14);
-    border: 1px solid rgba(255,255,255,0.22);
-    padding: 5px 10px;
-    border-radius: 999px;
-    white-space: nowrap;
+    font-size: 11px; font-weight: 700; background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 209, 102, 0.38); padding: 5px 10px; border-radius: 999px; white-space: nowrap;
+    color: #fff3d1;
   }
   .hero h1 {
-    margin: 0;
-    font-size: 22px;
-    line-height: 1.25;
-    letter-spacing: -0.3px;
+    margin: 6px 0 0; font-size: 34px; line-height: 1.12; letter-spacing: -0.8px; font-weight: 800;
+    text-shadow: 0 2px 18px rgba(0, 0, 0, 0.35);
   }
-  .hero p {
-    margin: 0;
-    font-size: 14px;
-    line-height: 1.5;
-    color: rgba(255,255,255,0.84);
+  .hero h1 span { color: var(--gold-bright); }
+  .hero-lede { margin: 0; font-size: 14px; line-height: 1.5; color: rgba(255,255,255,0.88); max-width: 560px; }
+  .hero-stats { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 2px; }
+  .stat {
+    display: inline-flex; align-items: baseline; gap: 4px; font-size: 11.5px; font-weight: 700;
+    background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 255, 255, 0.18);
+    padding: 5px 10px; border-radius: 999px; color: rgba(255,255,255,0.92);
   }
-  .social-row {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin-top: 2px;
+  .stat b { font-size: 14px; font-weight: 800; color: var(--gold-bright); }
+  .stat.gold { background: var(--gold-bright); border-color: var(--gold-bright); color: #33260a; }
+  .stat.gold b { color: #33260a; }
+  .hero-search {
+    display: flex; align-items: center; gap: 8px; background: #fff; border-radius: 14px;
+    padding: 4px 6px 4px 14px; box-shadow: 0 10px 26px rgba(0, 0, 0, 0.28); margin-top: 4px;
   }
+  .hero-search svg { flex-shrink: 0; color: var(--deep); opacity: 0.75; }
+  .hero-search input {
+    flex: 1; min-width: 0; min-height: 46px; border: none; outline: none; background: transparent;
+    font-family: var(--font); font-size: 15px; font-weight: 600; color: var(--ink);
+  }
+  .hero-search input::placeholder { color: #8d97a1; font-weight: 500; }
+  .search-clear {
+    min-width: 38px; min-height: 38px; border-radius: 10px; border: none; background: var(--surface-2);
+    color: var(--muted); font-size: 14px; font-weight: 700; cursor: pointer;
+  }
+  .social-row { display: flex; flex-wrap: wrap; gap: 8px; }
   .social-link {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    min-height: 36px;
-    padding: 0 12px;
-    border-radius: 999px;
-    background: rgba(255,255,255,0.13);
-    color: #fff;
-    text-decoration: none;
-    font-size: 12px;
-    font-weight: 600;
-    border: 1px solid rgba(255,255,255,0.2);
+    display: inline-flex; align-items: center; gap: 6px; min-height: 34px; padding: 0 12px;
+    border-radius: 999px; background: rgba(255,255,255,0.1); color: #fff; text-decoration: none;
+    font-size: 12px; font-weight: 600; border: 1px solid rgba(255,255,255,0.18);
   }
 
-  /* Nav Tabs */
-  .tabs {
-    display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    gap: 6px;
-    background: var(--surface-2);
-    padding: 4px;
-    border-radius: 13px;
+  /* ---------- Layout ---------- */
+  .wrap {
+    max-width: 752px; margin: 0 auto;
+    padding: 14px 16px max(36px, env(safe-area-inset-bottom));
+    display: flex; flex-direction: column; gap: 14px;
   }
-  .tab {
-    min-height: 44px;
-    border: none;
-    border-radius: 10px;
-    background: transparent;
-    color: var(--muted);
-    font-family: var(--font);
-    font-size: 13px;
-    font-weight: 700;
-    cursor: pointer;
-    padding: 0 4px;
-  }
-  .tab.active {
-    background: var(--surface);
-    color: var(--ink);
-    box-shadow: 0 2px 6px rgba(0,0,0,0.06);
-  }
-
   .section { display: none; flex-direction: column; gap: 12px; }
   .section.active { display: flex; }
 
-  /* Filter chips */
-  .chips {
-    display: flex;
-    gap: 8px;
-    overflow-x: auto;
-    padding-bottom: 2px;
-    min-width: 0;
+  /* ---------- Tabs ---------- */
+  .tabs {
+    position: sticky; top: 8px; z-index: 20;
+    display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px;
+    background: var(--surface-2); padding: 4px; border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(10, 61, 67, 0.10);
   }
-  .chip {
-    min-height: 38px;
-    padding: 0 14px;
-    border-radius: 999px;
-    border: 1.5px solid var(--line);
-    background: var(--surface);
-    color: var(--muted);
-    font-family: var(--font);
-    font-size: 13px;
-    font-weight: 600;
-    white-space: nowrap;
-    cursor: pointer;
-    flex-shrink: 0;
+  .tab {
+    min-height: 44px; min-width: 0; border: none; border-radius: 10px; background: transparent;
+    color: var(--muted); font-family: var(--font); font-size: 13px; font-weight: 700;
+    cursor: pointer; padding: 0 2px; line-height: 1;
+    display: inline-flex; align-items: center; justify-content: center; gap: 4px; white-space: nowrap;
   }
-  .chip.active {
-    border-color: var(--ink);
-    background: var(--ink);
-    color: #fff;
+  .tab.active { background: var(--surface); color: var(--deep); box-shadow: 0 2px 6px rgba(0,0,0,0.08); }
+  .tab .cnt {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-width: 17px; height: 17px; padding: 0 4px; border-radius: 999px;
+    font-size: 10px; font-weight: 800; line-height: 1; letter-spacing: 0;
+    background: var(--accent-soft); color: var(--accent);
+  }
+  .tab.active .cnt { background: var(--accent); color: #fff; }
+  @media (max-width: 420px) {
+    .tab { font-size: 11px; gap: 3px; }
+    .tab .cnt { min-width: 15px; height: 15px; font-size: 9px; padding: 0 3px; }
   }
 
-  /* Spot Card */
+  /* ---------- 2026 urgent rules ---------- */
+  .urgent {
+    background: linear-gradient(140deg, #0a3d43 0%, #0f5157 70%, #155f66 100%);
+    border-radius: 18px; padding: 13px; display: flex; flex-direction: column; gap: 8px;
+    box-shadow: 0 8px 22px rgba(10, 61, 67, 0.20);
+  }
+  .urgent-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; padding: 0 2px; }
+  .urgent-kicker { font-size: 12px; font-weight: 800; letter-spacing: 0.6px; color: var(--gold-bright); }
+  .urgent-sub { font-size: 11px; color: rgba(255,255,255,0.72); font-weight: 600; }
+  .urgent-card {
+    display: flex; align-items: center; gap: 10px; text-decoration: none; color: #fff;
+    background: rgba(255,255,255,0.08); border: 1px solid rgba(255, 209, 102, 0.34);
+    border-radius: 13px; padding: 8px;
+  }
+  .urgent-thumb {
+    width: 88px; height: 58px; border-radius: 9px; flex-shrink: 0;
+    background-size: cover; background-position: center; background-color: #083035;
+  }
+  .urgent-body { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+  .urgent-tag { font-size: 10.5px; font-weight: 800; letter-spacing: 0.4px; text-transform: uppercase; color: var(--gold-bright); }
+  .urgent-body strong { font-size: 13px; line-height: 1.35; font-weight: 700; color: #fff; }
+  .urgent-cta { font-size: 11.5px; font-weight: 800; color: var(--gold-bright); }
+
+  /* ---------- Quick city photo cards ---------- */
+  .block-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; padding: 2px 2px 0; }
+  .block-head h2 { margin: 0; font-size: 17px; letter-spacing: -0.2px; }
+  .block-head span { font-size: 12px; color: var(--muted); }
+  .quick-row { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 3px; scrollbar-width: none; }
+  .quick-row::-webkit-scrollbar { display: none; }
+  .quick-card {
+    flex: 0 0 128px; display: flex; flex-direction: column; padding: 0; overflow: hidden;
+    background: var(--surface); border: 1.5px solid var(--line); border-radius: 14px;
+    cursor: pointer; font-family: var(--font); text-align: left; color: var(--ink);
+  }
+  .quick-card.active { border-color: var(--teal); box-shadow: 0 0 0 2px rgba(15, 118, 110, 0.22); }
+  .quick-thumb { display: block; width: 100%; aspect-ratio: 16 / 10; background-size: cover; background-position: center; background-color: #e9e5dc; }
+  .quick-info { display: flex; flex-direction: column; gap: 1px; padding: 6px 8px 8px; }
+  .quick-code { font-size: 9.5px; font-weight: 800; letter-spacing: 0.5px; color: var(--teal); }
+  .quick-name { font-size: 12.5px; font-weight: 800; line-height: 1.2; }
+  .quick-count { font-size: 10.5px; color: var(--muted); font-weight: 600; }
+
+  /* ---------- Chips ---------- */
+  .chips { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 2px; min-width: 0; }
+  .chip {
+    min-height: 38px; padding: 0 14px; border-radius: 999px; border: 1.5px solid var(--line);
+    background: var(--surface); color: var(--muted); font-family: var(--font); font-size: 13px;
+    font-weight: 600; white-space: nowrap; cursor: pointer; flex-shrink: 0;
+  }
+  .chip.active { border-color: var(--deep); background: var(--deep); color: #fff; }
+
+  /* ---------- Result bar ---------- */
+  .result-bar {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px;
+    font-size: 12.5px; color: var(--muted); font-weight: 600; padding: 0 2px; min-height: 22px;
+  }
+  .result-bar b { color: var(--ink); font-weight: 800; }
+  .rb-btn {
+    border: 1.5px solid var(--line); background: var(--surface); color: var(--deep);
+    border-radius: 999px; padding: 4px 10px; font-family: var(--font); font-size: 11.5px; font-weight: 800; cursor: pointer;
+  }
+  .rb-btn.reset { border-color: var(--accent); color: var(--accent); }
+
+  /* ---------- Spot card ---------- */
+  .spot-list { display: flex; flex-direction: column; gap: 12px; }
   .spot-card {
-    background: var(--surface);
-    border: 1.5px solid var(--line);
-    border-radius: 16px;
-    padding: 15px;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
+    background: var(--surface); border: 1.5px solid var(--line); border-radius: 16px;
+    padding: 0; overflow: hidden; display: flex; flex-direction: column;
+    box-shadow: 0 3px 12px rgba(10, 61, 67, 0.05);
   }
-  .spot-head {
-    display: flex;
-    align-items: flex-start;
-    justify-content: space-between;
-    gap: 10px;
+  .spot-media { position: relative; aspect-ratio: 16 / 10; background: #e9e5dc; overflow: hidden; }
+  .spot-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .spot-media::after {
+    content: ""; position: absolute; inset: 0; pointer-events: none;
+    background: linear-gradient(180deg, rgba(8, 20, 24, 0.28) 0%, rgba(8, 20, 24, 0) 26%, rgba(8, 20, 24, 0) 66%, rgba(8, 20, 24, 0.42) 100%);
   }
-  .spot-cat {
-    font-size: 11px;
-    font-weight: 700;
-    color: var(--accent);
-    background: var(--accent-soft);
-    display: inline-block;
-    padding: 3px 8px;
-    border-radius: 6px;
-    margin-bottom: 5px;
+  .spot-badge {
+    position: absolute; top: 10px; left: 10px; z-index: 1;
+    font-size: 11px; font-weight: 800; letter-spacing: 0.2px; padding: 5px 9px; border-radius: 999px;
+    background: rgba(23, 32, 42, 0.86); color: #fff; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
   }
-  .spot-title {
-    margin: 0;
-    font-size: 17px;
-    font-weight: 800;
-    color: var(--ink);
+  .spot-badge.free { background: #0f766e; }
+  .spot-badge.price { background: var(--gold-bright); color: #33260a; }
+  .spot-badge.rules { background: #d93025; }
+  .spot-badge.info { background: rgba(23, 32, 42, 0.86); }
+  .spot-rating {
+    position: absolute; left: 10px; bottom: 9px; z-index: 1;
+    display: inline-flex; align-items: center; gap: 4px; font-size: 12px; font-weight: 800;
+    background: rgba(255, 255, 255, 0.94); color: var(--ink); border-radius: 999px; padding: 4px 9px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
   }
-  .spot-meta {
-    font-size: 13px;
-    color: var(--muted);
-    margin-top: 2px;
+  .spot-rating span { color: #f59f00; }
+  .spot-ep {
+    position: absolute; right: 10px; bottom: 9px; z-index: 1;
+    font-size: 11px; font-weight: 800; color: #fff; background: rgba(10, 61, 67, 0.82);
+    border-radius: 999px; padding: 4px 9px;
   }
   .save-btn {
-    min-width: 44px;
-    min-height: 44px;
-    border-radius: 12px;
-    border: 1.5px solid var(--line);
-    background: var(--surface);
-    color: var(--muted);
-    font-size: 18px;
-    cursor: pointer;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
+    position: absolute; top: 8px; right: 8px; z-index: 2;
+    width: 40px; height: 40px; border-radius: 999px; border: none;
+    background: rgba(255, 255, 255, 0.93); color: var(--muted); font-size: 18px; cursor: pointer;
+    display: inline-flex; align-items: center; justify-content: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
   }
-  .save-btn.saved {
-    background: var(--accent-soft);
-    border-color: var(--accent);
-    color: var(--accent);
-  }
+  .save-btn.saved { background: var(--accent); color: #fff; }
+  .spot-body { padding: 12px 15px 14px; display: flex; flex-direction: column; gap: 8px; }
+  .spot-cat { font-size: 11px; font-weight: 800; color: var(--accent); letter-spacing: 0.1px; }
+  .spot-title { margin: 0; font-size: 17.5px; font-weight: 800; line-height: 1.25; color: var(--ink); }
+  .spot-meta { font-size: 12.5px; color: var(--muted); line-height: 1.45; }
   .tip-box {
-    background: var(--teal-soft);
-    color: #0b4d47;
-    border-radius: 10px;
-    padding: 10px 12px;
-    font-size: 13px;
-    line-height: 1.48;
+    background: var(--teal-soft); color: #0b4d47; border-radius: 10px; padding: 9px 11px;
+    font-size: 13px; line-height: 1.48;
   }
-  .spot-actions {
-    display: grid;
-    grid-template-columns: 1fr auto;
-    gap: 8px;
-    align-items: center;
-  }
+  .spot-actions { display: grid; grid-template-columns: 1fr auto; gap: 8px; align-items: center; }
   .map-btn {
-    min-height: 44px;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: 11px;
-    background: var(--ink);
-    color: #fff;
-    text-decoration: none;
-    font-size: 13px;
-    font-weight: 700;
-    padding: 0 14px;
+    min-height: 42px; display: inline-flex; align-items: center; justify-content: center;
+    border-radius: 11px; background: var(--deep); color: #fff; text-decoration: none;
+    font-size: 13px; font-weight: 700; padding: 0 12px; text-align: center;
   }
-  .verify-tag {
-    font-size: 11px;
-    font-weight: 700;
-    color: var(--teal);
-    white-space: nowrap;
+  .guide-btn {
+    min-height: 42px; display: inline-flex; align-items: center; justify-content: center;
+    border-radius: 11px; border: 1.5px solid var(--teal); color: var(--teal); background: var(--surface);
+    text-decoration: none; font-size: 13px; font-weight: 800; padding: 0 12px; white-space: nowrap;
   }
+  .spot-foot { display: flex; justify-content: flex-end; }
+  .verify-tag { font-size: 11px; font-weight: 700; color: var(--teal); white-space: nowrap; }
 
-  /* Monetization / Partner Slot Card */
-  .partner-card {
-    background: linear-gradient(135deg, #fffaf3 0%, #fff1e0 100%);
-    border: 1.5px dashed #e59a47;
-    border-radius: 16px;
-    padding: 15px;
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-  }
-  .partner-label {
-    font-size: 11px;
-    font-weight: 800;
-    color: var(--gold);
-  }
-  .partner-card h3 {
-    margin: 0;
-    font-size: 16px;
-    color: var(--ink);
-  }
-  .partner-card p {
-    margin: 0;
-    font-size: 13px;
-    color: var(--muted);
-    line-height: 1.48;
-  }
-  .partner-slot-btn {
-    min-height: 42px;
-    border-radius: 10px;
-    border: 1.5px solid #d9822b;
-    background: #fff;
-    color: var(--gold);
-    font-family: var(--font);
-    font-size: 13px;
-    font-weight: 700;
-    cursor: pointer;
-  }
-
-  /* Checklist */
-  .card {
-    background: var(--surface);
-    border: 1.5px solid var(--line);
-    border-radius: 16px;
-    padding: 15px;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-  }
-  .card h3 { margin: 0; font-size: 16px; }
-  .check-item {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    min-height: 46px;
-    padding: 6px 8px;
-    border-radius: 10px;
-    background: #faf9f6;
-    border: 1px solid var(--line);
-    cursor: pointer;
-    font-size: 14px;
-  }
-  .check-box {
-    width: 22px;
-    height: 22px;
-    border-radius: 6px;
-    border: 2px solid #9aa4b2;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 13px;
-    color: #fff;
-    flex-shrink: 0;
-  }
-  .check-item.done { color: var(--muted); text-decoration: line-through; }
-  .check-item.done .check-box { background: var(--teal); border-color: var(--teal); }
-
-  /* Converter */
-  .conv-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 8px;
-  }
-  .conv-input, .conv-select {
-    width: 100%;
-    min-height: 46px;
-    border-radius: 11px;
-    border: 1.5px solid var(--line);
-    background: #faf9f6;
-    color: var(--ink);
-    font-family: var(--font);
-    font-size: 15px;
-    font-weight: 700;
-    padding: 0 12px;
-  }
-  .conv-result {
-    background: var(--ink);
-    color: #fff;
-    border-radius: 12px;
-    padding: 14px;
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-  }
-  .conv-result small { color: rgba(255,255,255,0.72); font-size: 12px; }
-  .conv-result strong { font-size: 22px; color: #ffbe3b; }
-
-  .note {
-    font-size: 12px;
-    color: var(--muted);
-    line-height: 1.5;
-  }
-
-  .empty {
-    text-align: center;
-    padding: 28px 16px;
-    color: var(--muted);
-    background: var(--surface);
-    border: 1.5px dashed var(--line);
-    border-radius: 14px;
-    font-size: 14px;
-  }
-
-  .toast {
-    position: fixed;
-    left: 50%;
-    bottom: max(20px, env(safe-area-inset-bottom));
-    transform: translateX(-50%) translateY(18px);
-    background: var(--ink);
-    color: #fff;
-    font-size: 13px;
-    font-weight: 600;
-    padding: 10px 16px;
-    border-radius: 999px;
-    opacity: 0;
-    pointer-events: none;
-    transition: all 0.2s ease;
-    white-space: nowrap;
-  }
-  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
-
-  
-  /* Public-site additions */
+  /* ---------- Guides list ---------- */
   .guides-head { display: flex; flex-direction: column; gap: 4px; padding: 2px 2px 0; }
   .guides-head h2 { margin: 0; font-size: 19px; letter-spacing: -0.2px; }
   .guides-head h2 span { color: var(--accent); font-size: 14px; font-weight: 800; }
   .guides-head p { margin: 0; font-size: 13px; color: var(--muted); line-height: 1.5; }
-  .article-list { display: flex; flex-direction: column; gap: 10px; }
+  .article-list { display: flex; flex-direction: column; gap: 12px; }
   .article-card {
-    display: flex; flex-direction: column; gap: 6px; text-decoration: none; color: var(--ink);
+    display: flex; flex-direction: column; text-decoration: none; color: var(--ink);
     background: var(--surface); border: 1.5px solid var(--line); border-radius: 16px;
-    padding: 14px 15px; transition: border-color 0.15s ease, transform 0.15s ease;
+    overflow: hidden; transition: border-color 0.15s ease; box-shadow: 0 3px 12px rgba(10, 61, 67, 0.05);
   }
   .article-card:hover { border-color: var(--accent); }
+  .article-thumb { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; background: #e9e5dc; }
+  .article-body { display: flex; flex-direction: column; gap: 6px; padding: 12px 15px 14px; }
   .article-meta { font-size: 11px; font-weight: 800; color: var(--accent); }
   .article-title { margin: 0; font-size: 16.5px; font-weight: 800; line-height: 1.32; letter-spacing: -0.2px; }
   .article-excerpt { margin: 0; font-size: 13px; color: var(--muted); line-height: 1.5; }
   .article-link { font-size: 12.5px; font-weight: 800; color: var(--teal); margin-top: 2px; }
+
+  /* ---------- Cards / Tools / Partners ---------- */
+  .card {
+    background: var(--surface); border: 1.5px solid var(--line); border-radius: 16px;
+    padding: 15px; display: flex; flex-direction: column; gap: 10px;
+  }
+  .card h3 { margin: 0; font-size: 16px; }
+  .check-item {
+    display: flex; align-items: center; gap: 12px; min-height: 46px; padding: 6px 8px;
+    border-radius: 10px; background: #faf9f6; border: 1px solid var(--line); cursor: pointer; font-size: 14px;
+  }
+  .check-box {
+    width: 22px; height: 22px; border-radius: 6px; border: 2px solid #9aa4b2;
+    display: inline-flex; align-items: center; justify-content: center; font-size: 13px; color: #fff; flex-shrink: 0;
+  }
+  .check-item.done { color: var(--muted); text-decoration: line-through; }
+  .check-item.done .check-box { background: var(--teal); border-color: var(--teal); }
+  .conv-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .conv-input, .conv-select {
+    width: 100%; min-height: 46px; border-radius: 11px; border: 1.5px solid var(--line);
+    background: #faf9f6; color: var(--ink); font-family: var(--font); font-size: 15px; font-weight: 700; padding: 0 12px;
+  }
+  .conv-result {
+    background: var(--deep); color: #fff; border-radius: 12px; padding: 14px;
+    display: flex; align-items: baseline; justify-content: space-between;
+  }
+  .conv-result small { color: rgba(255,255,255,0.72); font-size: 12px; }
+  .conv-result strong { font-size: 22px; color: var(--gold-bright); }
+  .note { font-size: 12px; color: var(--muted); line-height: 1.5; }
+  .empty {
+    text-align: center; padding: 26px 16px; color: var(--muted); background: var(--surface);
+    border: 1.5px dashed var(--line); border-radius: 14px; font-size: 14px;
+    display: flex; flex-direction: column; align-items: center; gap: 10px; line-height: 1.5;
+  }
+  .empty strong { color: var(--ink); font-size: 15px; }
+  .empty button {
+    min-height: 40px; padding: 0 16px; border-radius: 999px; border: none; cursor: pointer;
+    background: var(--deep); color: #fff; font-family: var(--font); font-size: 13px; font-weight: 800;
+  }
+  .partner-card {
+    background: linear-gradient(135deg, #fffaf3 0%, #fff1e0 100%);
+    border: 1.5px dashed #e59a47; border-radius: 16px; padding: 15px;
+    display: flex; flex-direction: column; gap: 8px;
+  }
+  .partner-label { font-size: 11px; font-weight: 800; color: var(--gold); }
+  .partner-card h3 { margin: 0; font-size: 16px; color: var(--ink); }
+  .partner-card p { margin: 0; font-size: 13px; color: var(--muted); line-height: 1.48; }
+  .tip-box.plain { background: var(--teal-soft); }
+  .tip-box.warn { background: #fff1e8; color: #7a3405; }
+  .toast {
+    position: fixed; left: 50%; bottom: max(20px, env(safe-area-inset-bottom));
+    transform: translateX(-50%) translateY(18px); background: var(--deep); color: #fff;
+    font-size: 13px; font-weight: 600; padding: 10px 16px; border-radius: 999px;
+    opacity: 0; pointer-events: none; transition: all 0.2s ease; white-space: nowrap; z-index: 50;
+  }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
   .site-footer {
     display: flex; flex-direction: column; gap: 8px; padding: 6px 2px 0;
     font-size: 12px; color: var(--muted); line-height: 1.55;
@@ -444,39 +342,52 @@
   .site-footer a { color: var(--teal); font-weight: 600; text-decoration: none; }
   .footer-brand { font-size: 15px; font-weight: 800; color: var(--ink); letter-spacing: 0.3px; }
   .footer-brand span { color: var(--accent); }
-  .tab .cnt {
-    display: inline-block; margin-left: 3px; font-size: 10px; font-weight: 800;
-    background: var(--accent-soft); color: var(--accent); border-radius: 999px; padding: 1px 5px;
-  }
-  .tab.active .cnt { background: var(--accent); color: #fff; }
-  @media (max-width: 420px) {
-    .tab { font-size: 11.5px; }
-    .tab .cnt { font-size: 9px; padding: 0 4px; margin-left: 2px; }
-  }
+  .photo-credits { font-size: 11px; }
 
   @media (min-width: 640px) {
-    .spot-list { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .spot-list { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; align-items: start; }
+    .quick-row { display: grid; grid-template-columns: repeat(3, 1fr); overflow-x: visible; }
+    .quick-card { flex: none; flex-direction: row; align-items: center; }
+    .quick-thumb { width: 74px; height: 74px; aspect-ratio: auto; flex-shrink: 0; }
+    .quick-info { padding: 6px 10px; }
+    .article-list { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; align-items: start; }
+    .hero h1 { font-size: 42px; }
+    .hero-lede { font-size: 15px; }
   }
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header class="hero">
+<header class="hero" id="top">
+  <div class="hero-bg" role="img" aria-label="Wat Arun temple on the Chao Phraya River at sunset"></div>
+  <div class="hero-veil"></div>
+  <div class="hero-inner">
     <div class="hero-top">
-      <div class="logo">GOOD<span>TRIP</span></div>
-      <div class="ep-badge">Updated Daily · Ep. 05 · Verified 2026</div>
+      <a class="logo" href="index.html">GOOD<span>TRIP</span></a>
+      <div class="ep-badge">Updated Daily · Ep. 06 · Verified 2026</div>
     </div>
-    <h1>Skip Tourist Traps.<br>Eat & Travel Like a Local.</h1>
-    <p>Every verified spot from our YouTube Shorts & TikTok guides — saved in one place with quick maps, insider tips, and trip tools.</p>
+    <h1>Skip Tourist Traps.<br><span>Travel Smarter.</span></h1>
+    <p class="hero-lede">Real prices, local spots and 2026 entry rules — photographed, verified and mapped for Fukuoka, Seoul, Bangkok, Taipei and beyond.</p>
+    <div class="hero-stats" aria-label="Site summary">
+      <span class="stat"><b>14</b> Verified Spots</span>
+      <span class="stat"><b>6</b> In-depth Guides</span>
+      <span class="stat"><b>4</b> Countries</span>
+      <span class="stat gold"><b>2026</b> Updated</span>
+    </div>
+    <form class="hero-search" role="search" onsubmit="return false;">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input id="searchInput" type="search" autocomplete="off" placeholder="Search city, food, free spots, 2026 rules…" aria-label="Search spots and guides">
+      <button id="searchClear" class="search-clear" type="button" aria-label="Clear search" hidden>✕</button>
+    </form>
     <div class="social-row">
-      <a class="social-link" href="https://www.youtube.com/@Goodtrip130" target="_blank" rel="noopener">YouTube @Goodtrip130</a>
-      <a class="social-link" href="https://www.tiktok.com/@goodtrip660" target="_blank" rel="noopener">TikTok @goodtrip660</a>
+      <a class="social-link" href="https://www.youtube.com/@Goodtrip130" target="_blank" rel="noopener">▶ YouTube @Goodtrip130</a>
+      <a class="social-link" href="https://www.tiktok.com/@goodtrip660" target="_blank" rel="noopener">♪ TikTok @goodtrip660</a>
     </div>
-  </header>
-
+  </div>
+</header>
+<main class="wrap">
   <nav class="tabs" aria-label="Main sections">
     <button class="tab active" data-tab="spots" type="button">Spots</button>
-    <button class="tab" data-tab="guides" type="button">Guides<span class="cnt">5</span></button>
+    <button class="tab" data-tab="guides" type="button">Guides<span class="cnt">6</span></button>
     <button class="tab" data-tab="saved" type="button">Saved</button>
     <button class="tab" data-tab="tools" type="button">Tools</button>
     <button class="tab" data-tab="monetize" type="button">Partners</button>
@@ -484,30 +395,348 @@
 
   <!-- SPOTS -->
   <section class="section active" id="sec-spots">
-    <div class="chips" id="regionChips">
-      <button class="chip active" data-region="all" type="button">All Regions</button>
-      <button class="chip" data-region="Japan" type="button">Japan</button>
-      <button class="chip" data-region="Korea" type="button">Korea</button>
-      <button class="chip" data-region="SE Asia" type="button">SE Asia</button>
-      <button class="chip" data-region="Europe" type="button">Europe</button>
-      <button class="chip" data-region="Americas" type="button">Americas</button>
+  <div class="urgent" aria-label="2026 urgent travel rules">
+    <div class="urgent-head"><span class="urgent-kicker">⚠ 2026 URGENT RULES</span><span class="urgent-sub">Check before you fly</span></div>
+      <a class="urgent-card" href="posts/thailand-entry-rules-2026.html">
+        <span class="urgent-thumb" style="background-image:url('assets/spots/thailand-airport-interior.jpg')" role="img" aria-label="Suvarnabhumi Airport terminal interior"></span>
+        <span class="urgent-body"><span class="urgent-tag">Thailand · Entry rules</span><strong>Visa-free cut to 30 days · free TDAC · 450 THB fee NOT active yet</strong><span class="urgent-cta">Read the 2026 guide →</span></span>
+      </a>
+      <a class="urgent-card" href="posts/japan-tax-free-2026.html">
+        <span class="urgent-thumb" style="background-image:url('assets/spots/japan-taxfree-shop-sign.jpg')" role="img" aria-label="Tax Free Japan shop sign"></span>
+        <span class="urgent-body"><span class="urgent-tag">Japan · Tax-free refund</span><strong>Since Nov 2026: pay tax first · verify before bag drop · ¥5,000 min</strong><span class="urgent-cta">Read the 2026 guide →</span></span>
+      </a>
+  </div>
+    <div class="block-head"><h2>Browse by city</h2><span>Tap a card to filter</span></div>
+    <div class="quick-row" id="cityRow">
+      <button class="quick-card" type="button" data-city="Fukuoka, JP">
+        <span class="quick-thumb" style="background-image:url('assets/spots/fukuoka-hagakure-udon-bowl.jpg')" role="img" aria-label="Fukuoka"></span>
+        <span class="quick-info"><span class="quick-code">JP</span><span class="quick-name">Fukuoka</span><span class="quick-count">3 spots</span></span>
+      </button>
+      <button class="quick-card" type="button" data-city="Seoul, KR">
+        <span class="quick-thumb" style="background-image:url('assets/spots/seoul-naksan-wall.jpg')" role="img" aria-label="Seoul"></span>
+        <span class="quick-info"><span class="quick-code">KR</span><span class="quick-name">Seoul</span><span class="quick-count">3 spots</span></span>
+      </button>
+      <button class="quick-card" type="button" data-city="Bangkok, TH">
+        <span class="quick-thumb" style="background-image:url('assets/spots/bangkok-wat-arun-river.jpg')" role="img" aria-label="Bangkok"></span>
+        <span class="quick-info"><span class="quick-code">TH</span><span class="quick-name">Bangkok</span><span class="quick-count">3 spots</span></span>
+      </button>
+      <button class="quick-card" type="button" data-city="Taipei, Taiwan">
+        <span class="quick-thumb" style="background-image:url('assets/spots/taipei-raohe-gate.jpg')" role="img" aria-label="Taipei"></span>
+        <span class="quick-info"><span class="quick-code">TW</span><span class="quick-name">Taipei</span><span class="quick-count">3 spots</span></span>
+      </button>
+      <button class="quick-card" type="button" data-city="Thailand (All Airports)">
+        <span class="quick-thumb" style="background-image:url('assets/spots/thailand-airport-interior.jpg')" role="img" aria-label="Thailand Rules"></span>
+        <span class="quick-info"><span class="quick-code">TH</span><span class="quick-name">Thailand Rules</span><span class="quick-count">1 spot</span></span>
+      </button>
+      <button class="quick-card" type="button" data-city="Japan (All Airports)">
+        <span class="quick-thumb" style="background-image:url('assets/spots/japan-taxfree-shop-sign.jpg')" role="img" aria-label="Japan Rules"></span>
+        <span class="quick-info"><span class="quick-code">JP</span><span class="quick-name">Japan Rules</span><span class="quick-count">1 spot</span></span>
+      </button>
     </div>
 
-    <div class="chips" id="catChips">
-      <button class="chip active" data-cat="all" type="button">All Categories</button>
-      <button class="chip" data-cat="Local Eats" type="button">Local Eats</button>
-      <button class="chip" data-cat="Stays" type="button">Stays</button>
-      <button class="chip" data-cat="Activities" type="button">Activities</button>
-      <button class="chip" data-cat="Tips" type="button">Tips</button>
+    <div class="chips" id="catChips" aria-label="Filter by category">
+      <button class="chip active" data-tag="all" type="button">All</button>
+      <button class="chip" data-tag="eats" type="button">Local Eats</button>
+      <button class="chip" data-tag="sights" type="button">Sights & Activities</button>
+      <button class="chip" data-tag="free" type="button">Free & Budget</button>
+      <button class="chip" data-tag="rules" type="button">2026 Rules</button>
     </div>
 
-    <div class="spot-list" id="spotList"></div>
+    <div class="result-bar" id="resultBar" aria-live="polite"></div>
+
+    <div class="spot-list" id="spotList">
+      <article class="spot-card" data-id="hagakure-udon" data-title="Hagakure Udon" data-city="Fukuoka, JP" data-tags="eats" data-search="hagakure udon fukuoka, jp japan local eats ep. 01 google 4.4 · ~2,919 reviews · mon–sat 11:00–15:00, 17:00–21:00 famous for super soft hand-kneaded hakata noodles + crispy burdock tempura. insider tip: closed sundays and cash only — bring yen! cash only">
+        <div class="spot-media">
+          <img src="assets/spots/fukuoka-hagakure-udon-bowl.jpg" alt="Hagakure Udon bowl with noodles and crispy burdock tempura in Fukuoka" width="720" height="450" loading="lazy" decoding="async">
+          <span class="spot-badge info">Cash only</span>
+          <button class="save-btn" type="button" aria-label="Save Hagakure Udon">☆</button>
+          <span class="spot-rating" aria-label="Google rating 4.4"><span>★</span>4.4</span>
+          <span class="spot-ep">Ep. 01</span>
+        </div>
+        <div class="spot-body">
+          <div class="spot-cat">Ep. 01 · Fukuoka, JP · Local Eats</div>
+          <h2 class="spot-title">Hagakure Udon</h2>
+          <div class="spot-meta">Google 4.4 · ~2,919 reviews · Mon–Sat 11:00–15:00, 17:00–21:00</div>
+          <div class="tip-box">Famous for super soft hand-kneaded Hakata noodles + crispy burdock tempura. Insider tip: closed Sundays and cash only — bring yen!</div>
+          <div class="spot-actions">
+            <a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=Hagakure+Udon+Fukuoka" target="_blank" rel="noopener">Open in Maps ↗</a>
+            <a class="guide-btn" href="posts/fukuoka-local-eats-guide-2026.html">Read Guide →</a>
+          </div>
+          <div class="spot-foot"><span class="verify-tag">✓ Verified 2026-12-26</span></div>
+        </div>
+      </article>
+      <article class="spot-card" data-id="hakata-issou" data-title="Hakata Issou Honten" data-city="Fukuoka, JP" data-tags="eats" data-search="hakata issou honten fukuoka, jp japan local eats ep. 01 google 4.0 · ~7,431 reviews · daily 11:00–24:00 called “tonkotsu cappuccino” for its velvety micro-foam pork broth. can close early if sold out — go post-lunch or late evening! open till midnight">
+        <div class="spot-media">
+          <img src="assets/spots/fukuoka-hakata-issou-ramen.jpg" alt="Tonkotsu ramen bowl with micro-foam broth at Hakata Issou Honten" width="720" height="450" loading="lazy" decoding="async">
+          <span class="spot-badge info">Open till midnight</span>
+          <button class="save-btn" type="button" aria-label="Save Hakata Issou Honten">☆</button>
+          <span class="spot-rating" aria-label="Google rating 4.0"><span>★</span>4.0</span>
+          <span class="spot-ep">Ep. 01</span>
+        </div>
+        <div class="spot-body">
+          <div class="spot-cat">Ep. 01 · Fukuoka, JP · Local Eats</div>
+          <h2 class="spot-title">Hakata Issou Honten</h2>
+          <div class="spot-meta">Google 4.0 · ~7,431 reviews · Daily 11:00–24:00</div>
+          <div class="tip-box">Called “Tonkotsu Cappuccino” for its velvety micro-foam pork broth. Can close early if sold out — go post-lunch or late evening!</div>
+          <div class="spot-actions">
+            <a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=Hakata+Issou+Honten+Fukuoka" target="_blank" rel="noopener">Open in Maps ↗</a>
+            <a class="guide-btn" href="posts/fukuoka-local-eats-guide-2026.html">Read Guide →</a>
+          </div>
+          <div class="spot-foot"><span class="verify-tag">✓ Verified 2026-12-26</span></div>
+        </div>
+      </article>
+      <article class="spot-card" data-id="yamanaka-akasaka" data-title="Yamanaka Akasaka" data-city="Fukuoka, JP" data-tags="eats" data-search="yamanaka akasaka fukuoka, jp japan local eats ep. 01 google 4.3 · ~2,077 reviews · check thu/fri closures rich kyushu miso motsunabe hot pot. 2-serving minimum — always finish the leftover broth with champon noodles! 2-serving min">
+        <div class="spot-media">
+          <img src="assets/spots/fukuoka-yamanaka-motsunabe.jpg" alt="Miso motsunabe hot pot topped with green chives in Fukuoka" width="720" height="450" loading="lazy" decoding="async">
+          <span class="spot-badge info">2-serving min</span>
+          <button class="save-btn" type="button" aria-label="Save Yamanaka Akasaka">☆</button>
+          <span class="spot-rating" aria-label="Google rating 4.3"><span>★</span>4.3</span>
+          <span class="spot-ep">Ep. 01</span>
+        </div>
+        <div class="spot-body">
+          <div class="spot-cat">Ep. 01 · Fukuoka, JP · Local Eats</div>
+          <h2 class="spot-title">Yamanaka Akasaka</h2>
+          <div class="spot-meta">Google 4.3 · ~2,077 reviews · Check Thu/Fri closures</div>
+          <div class="tip-box">Rich Kyushu miso motsunabe hot pot. 2-serving minimum — always finish the leftover broth with champon noodles!</div>
+          <div class="spot-actions">
+            <a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=Motsunabe+Yamanaka+Akasaka+Fukuoka" target="_blank" rel="noopener">Open in Maps ↗</a>
+            <a class="guide-btn" href="posts/fukuoka-local-eats-guide-2026.html">Read Guide →</a>
+          </div>
+          <div class="spot-foot"><span class="verify-tag">✓ Verified 2026-12-26</span></div>
+        </div>
+      </article>
+      <article class="spot-card" data-id="naksan-park" data-title="Naksan Park" data-city="Seoul, KR" data-tags="sights free" data-search="naksan park seoul, kr korea activities ep. 02 google 4.6 · ~6,204 reviews · open 24 hours · free walk seoul’s ancient stone fortress wall completely free. arrive 30 mins before sunset for glowing city skyline views without ticket lines! free">
+        <div class="spot-media">
+          <img src="assets/spots/seoul-naksan-wall.jpg" alt="Stone fortress wall path at Naksan Park in Seoul" width="720" height="450" loading="lazy" decoding="async">
+          <span class="spot-badge free">FREE</span>
+          <button class="save-btn" type="button" aria-label="Save Naksan Park">☆</button>
+          <span class="spot-rating" aria-label="Google rating 4.6"><span>★</span>4.6</span>
+          <span class="spot-ep">Ep. 02</span>
+        </div>
+        <div class="spot-body">
+          <div class="spot-cat">Ep. 02 · Seoul, KR · Activities</div>
+          <h2 class="spot-title">Naksan Park</h2>
+          <div class="spot-meta">Google 4.6 · ~6,204 reviews · Open 24 hours · Free</div>
+          <div class="tip-box">Walk Seoul’s ancient stone fortress wall completely free. Arrive 30 mins before sunset for glowing city skyline views without ticket lines!</div>
+          <div class="spot-actions">
+            <a class="map-btn" href="https://maps.google.com/?cid=11484851618044523613" target="_blank" rel="noopener">Open in Maps ↗</a>
+            <a class="guide-btn" href="posts/seoul-free-local-spots-guide-2026.html">Read Guide →</a>
+          </div>
+          <div class="spot-foot"><span class="verify-tag">✓ Verified 2026-12-26</span></div>
+        </div>
+      </article>
+      <article class="spot-card" data-id="national-museum-korea" data-title="National Museum of Korea" data-city="Seoul, KR" data-tags="sights free" data-search="national museum of korea seoul, kr korea activities ep. 02 google 4.7 · ~29,795 reviews · wed &amp; sat till 9 pm · free permanent galleries &amp; outdoor pagoda garden are free! closed jan 1, lunar new year, chuseok &amp; select 1st mondays — check official hours first. free">
+        <div class="spot-media">
+          <img src="assets/spots/seoul-museum.jpg" alt="National Museum of Korea building exterior in Seoul" width="720" height="450" loading="lazy" decoding="async">
+          <span class="spot-badge free">FREE</span>
+          <button class="save-btn" type="button" aria-label="Save National Museum of Korea">☆</button>
+          <span class="spot-rating" aria-label="Google rating 4.7"><span>★</span>4.7</span>
+          <span class="spot-ep">Ep. 02</span>
+        </div>
+        <div class="spot-body">
+          <div class="spot-cat">Ep. 02 · Seoul, KR · Activities</div>
+          <h2 class="spot-title">National Museum of Korea</h2>
+          <div class="spot-meta">Google 4.7 · ~29,795 reviews · Wed &amp; Sat till 9 PM · Free</div>
+          <div class="tip-box">Permanent galleries &amp; outdoor pagoda garden are free! Closed Jan 1, Lunar New Year, Chuseok &amp; select 1st Mondays — check official hours first.</div>
+          <div class="spot-actions">
+            <a class="map-btn" href="https://maps.google.com/?cid=7017319361445515495" target="_blank" rel="noopener">Open in Maps ↗</a>
+            <a class="guide-btn" href="posts/seoul-free-local-spots-guide-2026.html">Read Guide →</a>
+          </div>
+          <div class="spot-foot"><span class="verify-tag">✓ Verified 2026-12-26</span></div>
+        </div>
+      </article>
+      <article class="spot-card" data-id="ikseon-dong" data-title="Ikseon-dong Hanok Village" data-city="Seoul, KR" data-tags="sights free" data-search="ikseon-dong hanok village seoul, kr korea activities ep. 02 google 4.3 · ~8,692 reviews · ~10:00 am–9:00 pm 1920s courtyard hanok alleys packed with indie cafes &amp; craft shops. arrive early around 10 am on weekdays for crowd-free photos! free">
+        <div class="spot-media">
+          <img src="assets/spots/seoul-ikseon-alley.jpg" alt="Cafe alley in Ikseon-dong Hanok Village, Seoul" width="720" height="450" loading="lazy" decoding="async">
+          <span class="spot-badge free">FREE</span>
+          <button class="save-btn" type="button" aria-label="Save Ikseon-dong Hanok Village">☆</button>
+          <span class="spot-rating" aria-label="Google rating 4.3"><span>★</span>4.3</span>
+          <span class="spot-ep">Ep. 02</span>
+        </div>
+        <div class="spot-body">
+          <div class="spot-cat">Ep. 02 · Seoul, KR · Activities</div>
+          <h2 class="spot-title">Ikseon-dong Hanok Village</h2>
+          <div class="spot-meta">Google 4.3 · ~8,692 reviews · ~10:00 AM–9:00 PM</div>
+          <div class="tip-box">1920s courtyard hanok alleys packed with indie cafes &amp; craft shops. Arrive early around 10 AM on weekdays for crowd-free photos!</div>
+          <div class="spot-actions">
+            <a class="map-btn" href="https://maps.google.com/?cid=10117955504964711899" target="_blank" rel="noopener">Open in Maps ↗</a>
+            <a class="guide-btn" href="posts/seoul-free-local-spots-guide-2026.html">Read Guide →</a>
+          </div>
+          <div class="spot-foot"><span class="verify-tag">✓ Verified 2026-12-26</span></div>
+        </div>
+      </article>
+      <article class="spot-card" data-id="wat-arun" data-title="Wat Arun (Temple of Dawn)" data-city="Bangkok, TH" data-tags="sights" data-search="wat arun (temple of dawn) bangkok, th se asia travel tips ep. 03 google 4.7 · ~46,165 reviews · daily 8:00 am–6:00 pm · 200 thb cross from tha tien pier by ferry (~5–6 thb cash) instead of private boats. scam alert: ignore strangers saying the temple is closed today! 200 thb">
+        <div class="spot-media">
+          <img src="assets/spots/bangkok-wat-arun-river.jpg" alt="Wat Arun temple on the Chao Phraya River at sunset in Bangkok" width="720" height="450" loading="lazy" decoding="async">
+          <span class="spot-badge price">200 THB</span>
+          <button class="save-btn" type="button" aria-label="Save Wat Arun (Temple of Dawn)">☆</button>
+          <span class="spot-rating" aria-label="Google rating 4.7"><span>★</span>4.7</span>
+          <span class="spot-ep">Ep. 03</span>
+        </div>
+        <div class="spot-body">
+          <div class="spot-cat">Ep. 03 · Bangkok, TH · Travel Tips</div>
+          <h2 class="spot-title">Wat Arun (Temple of Dawn)</h2>
+          <div class="spot-meta">Google 4.7 · ~46,165 reviews · Daily 8:00 AM–6:00 PM · 200 THB</div>
+          <div class="tip-box">Cross from Tha Tien pier by ferry (~5–6 THB cash) instead of private boats. Scam alert: ignore strangers saying the temple is closed today!</div>
+          <div class="spot-actions">
+            <a class="map-btn" href="https://maps.google.com/?cid=9727099538087655581" target="_blank" rel="noopener">Open in Maps ↗</a>
+            <a class="guide-btn" href="posts/bangkok-15-dollar-day-guide-2026.html">Read Guide →</a>
+          </div>
+          <div class="spot-foot"><span class="verify-tag">✓ Verified 2026-12-27</span></div>
+        </div>
+      </article>
+      <article class="spot-card" data-id="chatuchak-market" data-title="Chatuchak Weekend Market" data-city="Bangkok, TH" data-tags="sights free" data-search="chatuchak weekend market bangkok, th se asia activities ep. 03 google 4.4 · ~57,329 reviews · sat–sun 9:00 am–6:00 pm · free full market runs sat–sun only (mon closed; weekdays plants only). take mrt kamphaeng phet exit 2 and arrive by 9 am to beat the heat! sat–sun only">
+        <div class="spot-media">
+          <img src="assets/spots/bangkok-chatuchak-alley.jpg" alt="Chatuchak Weekend Market alley with stalls in Bangkok" width="720" height="450" loading="lazy" decoding="async">
+          <span class="spot-badge info">Sat–Sun only</span>
+          <button class="save-btn" type="button" aria-label="Save Chatuchak Weekend Market">☆</button>
+          <span class="spot-rating" aria-label="Google rating 4.4"><span>★</span>4.4</span>
+          <span class="spot-ep">Ep. 03</span>
+        </div>
+        <div class="spot-body">
+          <div class="spot-cat">Ep. 03 · Bangkok, TH · Activities</div>
+          <h2 class="spot-title">Chatuchak Weekend Market</h2>
+          <div class="spot-meta">Google 4.4 · ~57,329 reviews · Sat–Sun 9:00 AM–6:00 PM · Free</div>
+          <div class="tip-box">Full market runs Sat–Sun only (Mon closed; weekdays plants only). Take MRT Kamphaeng Phet Exit 2 and arrive by 9 AM to beat the heat!</div>
+          <div class="spot-actions">
+            <a class="map-btn" href="https://maps.google.com/?cid=10516346959717498187" target="_blank" rel="noopener">Open in Maps ↗</a>
+            <a class="guide-btn" href="posts/bangkok-15-dollar-day-guide-2026.html">Read Guide →</a>
+          </div>
+          <div class="spot-foot"><span class="verify-tag">✓ Verified 2026-12-27</span></div>
+        </div>
+      </article>
+      <article class="spot-card" data-id="yaowarat-chinatown" data-title="Yaowarat Road (Chinatown)" data-city="Bangkok, TH" data-tags="eats free" data-search="yaowarat road (chinatown) bangkok, th se asia local eats ep. 03 google 4.7 · ~2,374 reviews · 5:00 pm–midnight · 40–80 thb/dish mrt wat mangkon opens right onto the street. bring small thb cash notes, skip monday nights (fewer stalls), and follow lines of locals! 40–80 thb/dish">
+        <div class="spot-media">
+          <img src="assets/spots/bangkok-yaowarat-night.jpg" alt="Yaowarat Road Chinatown neon signs at night in Bangkok" width="720" height="450" loading="lazy" decoding="async">
+          <span class="spot-badge price">40–80 THB/dish</span>
+          <button class="save-btn" type="button" aria-label="Save Yaowarat Road (Chinatown)">☆</button>
+          <span class="spot-rating" aria-label="Google rating 4.7"><span>★</span>4.7</span>
+          <span class="spot-ep">Ep. 03</span>
+        </div>
+        <div class="spot-body">
+          <div class="spot-cat">Ep. 03 · Bangkok, TH · Local Eats</div>
+          <h2 class="spot-title">Yaowarat Road (Chinatown)</h2>
+          <div class="spot-meta">Google 4.7 · ~2,374 reviews · 5:00 PM–Midnight · 40–80 THB/dish</div>
+          <div class="tip-box">MRT Wat Mangkon opens right onto the street. Bring small THB cash notes, skip Monday nights (fewer stalls), and follow lines of locals!</div>
+          <div class="spot-actions">
+            <a class="map-btn" href="https://maps.google.com/?cid=6369365766619019010" target="_blank" rel="noopener">Open in Maps ↗</a>
+            <a class="guide-btn" href="posts/bangkok-15-dollar-day-guide-2026.html">Read Guide →</a>
+          </div>
+          <div class="spot-foot"><span class="verify-tag">✓ Verified 2026-12-27</span></div>
+        </div>
+      </article>
+      <article class="spot-card" data-id="thailand-entry-2026" data-title="Thailand Entry Rules 2026 Checklist" data-city="Thailand (All Airports)" data-tags="rules" data-search="thailand entry rules 2026 checklist thailand (all airports) se asia travel tips ep. 04 30-day visa-free · free tdac · 0 thb fee today us/uk/ca/au &amp; 60 countries now get 30 days max (cut from 60). submit the free tdac within 3 days before arrival at tdac.immigration.go.th (avoid paid scam sites). new 450 thb tourist fee is not active yet (earliest mid-2027). 2026 rules">
+        <div class="spot-media">
+          <img src="assets/spots/thailand-airport-interior.jpg" alt="Suvarnabhumi Airport terminal interior in Bangkok" width="720" height="450" loading="lazy" decoding="async">
+          <span class="spot-badge rules">2026 RULES</span>
+          <button class="save-btn" type="button" aria-label="Save Thailand Entry Rules 2026 Checklist">☆</button>
+          
+          <span class="spot-ep">Ep. 04</span>
+        </div>
+        <div class="spot-body">
+          <div class="spot-cat">Ep. 04 · Thailand (All Airports) · Travel Tips</div>
+          <h2 class="spot-title">Thailand Entry Rules 2026 Checklist</h2>
+          <div class="spot-meta">30-Day Visa-Free · Free TDAC · 0 THB Fee Today</div>
+          <div class="tip-box">US/UK/CA/AU &amp; 60 countries now get 30 days max (cut from 60). Submit the FREE TDAC within 3 days before arrival at tdac.immigration.go.th (avoid paid scam sites). New 450 THB tourist fee is NOT active yet (earliest mid-2027).</div>
+          <div class="spot-actions">
+            <a class="map-btn" href="https://tdac.immigration.go.th" target="_blank" rel="noopener">Official Site ↗</a>
+            <a class="guide-btn" href="posts/thailand-entry-rules-2026.html">Read Guide →</a>
+          </div>
+          <div class="spot-foot"><span class="verify-tag">✓ Verified 2026-12-27</span></div>
+        </div>
+      </article>
+      <article class="spot-card" data-id="japan-taxfree-2026" data-title="Japan Tax-Free Refund Rules (Nov 2026)" data-city="Japan (All Airports)" data-tags="rules" data-search="japan tax-free refund rules (nov 2026) japan (all airports) japan travel tips ep. 06 pay tax first · verify before bag drop · ¥5,000 min effective nov 1, 2026: no instant discount at checkout. pay full tax upfront and verify at the departure lobby kiosk (or visit japan web on customs wi-fi at 7 major airports) before checking bags, within 90 days. sealed bags &amp; ¥500k cap are gone, but opening 1 consumable voids the entire receipt. 2026 rules">
+        <div class="spot-media">
+          <img src="assets/spots/japan-taxfree-shop-sign.jpg" alt="Tax Free Japan tax-free shop sign in Okinawa" width="720" height="450" loading="lazy" decoding="async">
+          <span class="spot-badge rules">2026 RULES</span>
+          <button class="save-btn" type="button" aria-label="Save Japan Tax-Free Refund Rules (Nov 2026)">☆</button>
+          
+          <span class="spot-ep">Ep. 06</span>
+        </div>
+        <div class="spot-body">
+          <div class="spot-cat">Ep. 06 · Japan (All Airports) · Travel Tips</div>
+          <h2 class="spot-title">Japan Tax-Free Refund Rules (Nov 2026)</h2>
+          <div class="spot-meta">Pay Tax First · Verify Before Bag Drop · ¥5,000 Min</div>
+          <div class="tip-box">Effective Nov 1, 2026: no instant discount at checkout. Pay full tax upfront and verify at the departure lobby kiosk (or Visit Japan Web on Customs Wi-Fi at 7 major airports) BEFORE checking bags, within 90 days. Sealed bags &amp; ¥500K cap are gone, but opening 1 consumable voids the entire receipt.</div>
+          <div class="spot-actions">
+            <a class="map-btn" href="https://www.japan.travel/en/plan/tax-free/" target="_blank" rel="noopener">Official Site ↗</a>
+            <a class="guide-btn" href="posts/japan-tax-free-2026.html">Read Guide →</a>
+          </div>
+          <div class="spot-foot"><span class="verify-tag">✓ Verified 2026-12-28</span></div>
+        </div>
+      </article>
+      <article class="spot-card" data-id="raohe-night-market" data-title="Raohe Street Night Market" data-city="Taipei, Taiwan" data-tags="eats" data-search="raohe street night market taipei, taiwan se asia local eats ep. 05 4.3★ (83,093) · daily 5:00 pm–12:00 am · nt$60–70 bun songshan mrt (green line) exit 1, 2–3 min walk. single 600m lantern lane. arrive right at 5 pm for the clay-oven fuzhou black pepper bun (~$2). nt$60–70 bun">
+        <div class="spot-media">
+          <img src="assets/spots/taipei-raohe-gate.jpg" alt="Raohe Street Night Market entrance gate lit at night in Taipei" width="720" height="450" loading="lazy" decoding="async">
+          <span class="spot-badge price">NT$60–70 bun</span>
+          <button class="save-btn" type="button" aria-label="Save Raohe Street Night Market">☆</button>
+          <span class="spot-rating" aria-label="Google rating 4.3"><span>★</span>4.3</span>
+          <span class="spot-ep">Ep. 05</span>
+        </div>
+        <div class="spot-body">
+          <div class="spot-cat">Ep. 05 · Taipei, Taiwan · Local Eats</div>
+          <h2 class="spot-title">Raohe Street Night Market</h2>
+          <div class="spot-meta">4.3★ (83,093) · Daily 5:00 PM–12:00 AM · NT$60–70 bun</div>
+          <div class="tip-box">Songshan MRT (Green Line) Exit 1, 2–3 min walk. Single 600m lantern lane. Arrive right at 5 PM for the clay-oven Fuzhou Black Pepper Bun (~$2).</div>
+          <div class="spot-actions">
+            <a class="map-btn" href="https://maps.google.com/?cid=4441131439049537270" target="_blank" rel="noopener">Open in Maps ↗</a>
+            <a class="guide-btn" href="posts/taipei-night-markets-2026.html">Read Guide →</a>
+          </div>
+          <div class="spot-foot"><span class="verify-tag">✓ Verified 2026-12-28</span></div>
+        </div>
+      </article>
+      <article class="spot-card" data-id="ningxia-night-market" data-title="Ningxia Night Market" data-city="Taipei, Taiwan" data-tags="eats" data-search="ningxia night market taipei, taiwan se asia local eats ep. 05 4.2★ (61,847) · daily 5:00–11:30 pm · michelin stalls zhongshan exit 5 (8 min walk) or shuanglian exit 1. compact foodie pick: oyster omelette nt$70–85 and fried taro balls nt$25–30 (often sell out by 9:30 pm). michelin stalls">
+        <div class="spot-media">
+          <img src="assets/spots/taipei-ningxia-sign.jpg" alt="Ningxia Night Market illuminated sign at night in Taipei" width="720" height="450" loading="lazy" decoding="async">
+          <span class="spot-badge info">Michelin stalls</span>
+          <button class="save-btn" type="button" aria-label="Save Ningxia Night Market">☆</button>
+          <span class="spot-rating" aria-label="Google rating 4.2"><span>★</span>4.2</span>
+          <span class="spot-ep">Ep. 05</span>
+        </div>
+        <div class="spot-body">
+          <div class="spot-cat">Ep. 05 · Taipei, Taiwan · Local Eats</div>
+          <h2 class="spot-title">Ningxia Night Market</h2>
+          <div class="spot-meta">4.2★ (61,847) · Daily 5:00–11:30 PM · Michelin stalls</div>
+          <div class="tip-box">Zhongshan Exit 5 (8 min walk) or Shuanglian Exit 1. Compact foodie pick: Oyster Omelette NT$70–85 and Fried Taro Balls NT$25–30 (often sell out by 9:30 PM).</div>
+          <div class="spot-actions">
+            <a class="map-btn" href="https://maps.google.com/?cid=11738230280794280116" target="_blank" rel="noopener">Open in Maps ↗</a>
+            <a class="guide-btn" href="posts/taipei-night-markets-2026.html">Read Guide →</a>
+          </div>
+          <div class="spot-foot"><span class="verify-tag">✓ Verified 2026-12-28</span></div>
+        </div>
+      </article>
+      <article class="spot-card" data-id="shilin-night-market" data-title="Shilin Night Market" data-city="Taipei, Taiwan" data-tags="eats" data-search="shilin night market taipei, taiwan se asia local eats ep. 05 4.1★ (21,734) · daily 4:00 pm–12:00 am · nt$50–150 snacks jiantan mrt exit 1 (4 min walk). biggest night market in taipei with food, games &amp; clothes. bring small twd bills. nt$50–150">
+        <div class="spot-media">
+          <img src="assets/spots/taipei-shilin-street.jpg" alt="Shilin Night Market street at night in Taipei" width="720" height="450" loading="lazy" decoding="async">
+          <span class="spot-badge price">NT$50–150</span>
+          <button class="save-btn" type="button" aria-label="Save Shilin Night Market">☆</button>
+          <span class="spot-rating" aria-label="Google rating 4.1"><span>★</span>4.1</span>
+          <span class="spot-ep">Ep. 05</span>
+        </div>
+        <div class="spot-body">
+          <div class="spot-cat">Ep. 05 · Taipei, Taiwan · Local Eats</div>
+          <h2 class="spot-title">Shilin Night Market</h2>
+          <div class="spot-meta">4.1★ (21,734) · Daily 4:00 PM–12:00 AM · NT$50–150 snacks</div>
+          <div class="tip-box">Jiantan MRT Exit 1 (4 min walk). Biggest night market in Taipei with food, games &amp; clothes. Bring small TWD bills.</div>
+          <div class="spot-actions">
+            <a class="map-btn" href="https://maps.google.com/?cid=16700031033317783849" target="_blank" rel="noopener">Open in Maps ↗</a>
+            <a class="guide-btn" href="posts/taipei-night-markets-2026.html">Read Guide →</a>
+          </div>
+          <div class="spot-foot"><span class="verify-tag">✓ Verified 2026-12-28</span></div>
+        </div>
+      </article>
+    </div>
+    <div class="empty" id="spotEmpty" hidden>
+      <strong>No spots match your search</strong>
+      Try another city or keyword (for example “ramen”, “free” or “tax-free”), or clear your filters.
+      <button type="button" data-reset>Reset filters</button>
+    </div>
 
     <div class="partner-card">
-      <div class="partner-label">BOOK & SAVE · AFFILIATE PARTNER</div>
-      <h3>Book Tours, Rail Passes & Activities Worldwide</h3>
+      <div class="partner-label">BOOK &amp; SAVE · AFFILIATE PARTNER</div>
+      <h3>Book Tours, Rail Passes &amp; Activities Worldwide</h3>
       <p>Find skip-the-line tickets, city passes, airport transfers, and local experiences across Japan, Korea, SE Asia, Europe, and beyond on Klook.</p>
-      <a class="map-btn" href="https://klook.tpx.lu/HrZ2tep4" target="_blank" rel="noopener sponsored" style="background:var(--accent);text-align:center;">Browse Deals on Klook</a>
+      <a class="map-btn" href="https://klook.tpx.lu/HrZ2tep4" target="_blank" rel="noopener sponsored" style="background:var(--accent);">Browse Deals on Klook</a>
       <div class="note" style="font-size:11px;">Affiliate link: we may earn a small commission if you book, at no extra cost to you.</div>
     </div>
   </section>
@@ -515,52 +744,75 @@
   <!-- GUIDES (SEO ARTICLES) -->
   <section class="section" id="sec-guides">
     <div class="guides-head">
-      <h2>Travel Guides <span>(5 SEO Articles)</span></h2>
+      <h2>Travel Guides <span>(6 SEO Articles)</span></h2>
       <p>In-depth, 2026-verified companion articles for our YouTube Shorts &amp; TikTok episodes — exact hours, prices, maps and scam alerts.</p>
     </div>
-    <div class="article-list">
-      <a class="article-card" href="posts/fukuoka-local-eats-guide-2026.html">
-        <div class="article-meta">Ep. 01 · Japan · Fukuoka, JP · Local Eats · Dec 26, 2026</div>
-        <h3 class="article-title">Skip Ichiran! 3 Local Eats in Fukuoka Worth the Trip (2026 Guide)</h3>
-        <p class="article-excerpt">3 verified local Fukuoka eats — Hagakure Udon, Hakata Issou Honten and Yamanaka Akasaka — with exact hours, ratings, insider tips and Google Maps links. Skip the tourist ramen lines.</p>
-        <span class="article-link">Read the full guide →</span>
+    <div class="article-list" id="guideList">
+      <a class="article-card" href="posts/fukuoka-local-eats-guide-2026.html" data-search="skip ichiran! 3 local eats in fukuoka worth the trip (2026 guide) 3 verified local fukuoka eats — hagakure udon, hakata issou honten and yamanaka akasaka — with exact hours, ratings, insider tips and google maps links. skip the tourist ramen lines. ep. 01 japan fukuoka, jp local eats">
+        <img class="article-thumb" src="assets/posts/hero-ep01-fukuoka.jpg" alt="Nakasu yatai food stall glowing at night in Fukuoka" width="960" height="540" loading="lazy" decoding="async">
+        <div class="article-body">
+          <div class="article-meta">Ep. 01 · Japan · Fukuoka, JP · Local Eats · Dec 26, 2026</div>
+          <h3 class="article-title">Skip Ichiran! 3 Local Eats in Fukuoka Worth the Trip (2026 Guide)</h3>
+          <p class="article-excerpt">3 verified local Fukuoka eats — Hagakure Udon, Hakata Issou Honten and Yamanaka Akasaka — with exact hours, ratings, insider tips and Google Maps links. Skip the tourist ramen lines.</p>
+          <span class="article-link">Read the full guide →</span>
+        </div>
       </a>
-      <a class="article-card" href="posts/seoul-free-local-spots-guide-2026.html">
-        <div class="article-meta">Ep. 02 · Korea · Seoul, KR · Activities · Dec 27, 2026</div>
-        <h3 class="article-title">Skip Tourist Traps! 3 Free &amp; Local Spots in Seoul (2026 Guide)</h3>
-        <p class="article-excerpt">Naksan Park, National Museum of Korea and Ikseon-dong Hanok Village — 3 free, verified local Seoul spots with hours, closures, tips and Google Maps links.</p>
-        <span class="article-link">Read the full guide →</span>
+      <a class="article-card" href="posts/seoul-free-local-spots-guide-2026.html" data-search="skip tourist traps! 3 free &amp; local spots in seoul (2026 guide) naksan park, national museum of korea and ikseon-dong hanok village — 3 free, verified local seoul spots with hours, closures, tips and google maps links. ep. 02 korea seoul, kr activities">
+        <img class="article-thumb" src="assets/posts/hero-ep02-seoul.jpg" alt="Seoul city skyline lit up at night seen from Namsan" width="960" height="540" loading="lazy" decoding="async">
+        <div class="article-body">
+          <div class="article-meta">Ep. 02 · Korea · Seoul, KR · Activities · Dec 27, 2026</div>
+          <h3 class="article-title">Skip Tourist Traps! 3 Free &amp; Local Spots in Seoul (2026 Guide)</h3>
+          <p class="article-excerpt">Naksan Park, National Museum of Korea and Ikseon-dong Hanok Village — 3 free, verified local Seoul spots with hours, closures, tips and Google Maps links.</p>
+          <span class="article-link">Read the full guide →</span>
+        </div>
       </a>
-      <a class="article-card" href="posts/bangkok-15-dollar-day-guide-2026.html">
-        <div class="article-meta">Ep. 03 · SE Asia · Bangkok, TH · Travel Tips · Dec 27, 2026</div>
-        <h3 class="article-title">Bangkok on $15: 3 Iconic Stops, Zero Tourist Scams (2026 Guide)</h3>
-        <p class="article-excerpt">Wat Arun, Chatuchak Weekend Market and Yaowarat Road Chinatown — a full iconic Bangkok day under $15 with exact hours, transit, prices and scam alerts.</p>
-        <span class="article-link">Read the full guide →</span>
+      <a class="article-card" href="posts/bangkok-15-dollar-day-guide-2026.html" data-search="bangkok on $15: 3 iconic stops, zero tourist scams (2026 guide) wat arun, chatuchak weekend market and yaowarat road chinatown — a full iconic bangkok day under $15 with exact hours, transit, prices and scam alerts. ep. 03 se asia bangkok, th travel tips">
+        <img class="article-thumb" src="assets/posts/hero-ep03-bangkok.jpg" alt="Wat Arun temple on the Chao Phraya River at sunset with a long-tail boat in Bangkok" width="960" height="540" loading="lazy" decoding="async">
+        <div class="article-body">
+          <div class="article-meta">Ep. 03 · SE Asia · Bangkok, TH · Travel Tips · Dec 27, 2026</div>
+          <h3 class="article-title">Bangkok on $15: 3 Iconic Stops, Zero Tourist Scams (2026 Guide)</h3>
+          <p class="article-excerpt">Wat Arun, Chatuchak Weekend Market and Yaowarat Road Chinatown — a full iconic Bangkok day under $15 with exact hours, transit, prices and scam alerts.</p>
+          <span class="article-link">Read the full guide →</span>
+        </div>
       </a>
-      <a class="article-card" href="posts/thailand-entry-rules-2026.html">
-        <div class="article-meta">Ep. 04 · SE Asia · Thailand (All Airports) · Travel Tips · Dec 27, 2026</div>
-        <h3 class="article-title">Stop Reading Old Thailand Guides: 3 Entry Rules Changed (2026 Verified)</h3>
-        <p class="article-excerpt">Thailand 2026 entry rules verified: 30-day visa-free stay, the free mandatory TDAC within 3 days of arrival, and the 450 THB tourist fee that is NOT active yet.</p>
-        <span class="article-link">Read the full guide →</span>
+      <a class="article-card" href="posts/thailand-entry-rules-2026.html" data-search="stop reading old thailand guides: 3 entry rules changed (2026 verified) thailand 2026 entry rules verified: 30-day visa-free stay, the free mandatory tdac within 3 days of arrival, and the 450 thb tourist fee that is not active yet. ep. 04 se asia thailand (all airports) travel tips">
+        <img class="article-thumb" src="assets/posts/hero-ep04-thailand.jpg" alt="Suvarnabhumi Airport terminal interior at dusk in Bangkok" width="960" height="540" loading="lazy" decoding="async">
+        <div class="article-body">
+          <div class="article-meta">Ep. 04 · SE Asia · Thailand (All Airports) · Travel Tips · Dec 27, 2026</div>
+          <h3 class="article-title">Stop Reading Old Thailand Guides: 3 Entry Rules Changed (2026 Verified)</h3>
+          <p class="article-excerpt">Thailand 2026 entry rules verified: 30-day visa-free stay, the free mandatory TDAC within 3 days of arrival, and the 450 THB tourist fee that is NOT active yet.</p>
+          <span class="article-link">Read the full guide →</span>
+        </div>
       </a>
-      <a class="article-card" href="posts/taipei-night-markets-2026.html">
-        <div class="article-meta">Ep. 05 · SE Asia · Taipei, Taiwan · Local Eats · Dec 28, 2026</div>
-        <h3 class="article-title">1 Night in Taipei: 3 Night Markets Compared (2026 Hours, Prices &amp; MRT Exits)</h3>
-        <p class="article-excerpt">Raohe Street vs Ningxia vs Shilin night market — exact 2026 hours, MRT exits, must-eat prices and which Taipei night market suits you best.</p>
-        <span class="article-link">Read the full guide →</span>
+      <a class="article-card" href="posts/taipei-night-markets-2026.html" data-search="1 night in taipei: 3 night markets compared (2026 hours, prices &amp; mrt exits) raohe street vs ningxia vs shilin night market — exact 2026 hours, mrt exits, must-eat prices and which taipei night market suits you best. ep. 05 se asia taipei, taiwan local eats">
+        <img class="article-thumb" src="assets/posts/hero-ep05-taipei.jpg" alt="Raohe Street Night Market lantern lane at night in Taipei" width="960" height="540" loading="lazy" decoding="async">
+        <div class="article-body">
+          <div class="article-meta">Ep. 05 · SE Asia · Taipei, Taiwan · Local Eats · Dec 28, 2026</div>
+          <h3 class="article-title">1 Night in Taipei: 3 Night Markets Compared (2026 Hours, Prices &amp; MRT Exits)</h3>
+          <p class="article-excerpt">Raohe Street vs Ningxia vs Shilin night market — exact 2026 hours, MRT exits, must-eat prices and which Taipei night market suits you best.</p>
+          <span class="article-link">Read the full guide →</span>
+        </div>
       </a>
-      <a class="article-card" href="posts/japan-tax-free-2026.html">
-        <div class="article-meta">Ep. 06 · Japan · Japan (All Airports) · Travel Tips · Dec 28, 2026</div>
-        <h3 class="article-title">Japan Tax-Free Changed (Nov 2026): 3 Mistakes That Cost Your Refund</h3>
-        <p class="article-excerpt">Japan switched to a post-departure tax-free refund system on Nov 1, 2026. Official rules: pay tax upfront, verify before bag drop, never open consumables.</p>
-        <span class="article-link">Read the full guide →</span>
+      <a class="article-card" href="posts/japan-tax-free-2026.html" data-search="japan tax-free changed (nov 2026): 3 mistakes that cost your refund japan switched to a post-departure tax-free refund system on nov 1, 2026. official rules: pay tax upfront, verify before bag drop, never open consumables. ep. 06 japan japan (all airports) travel tips">
+        <img class="article-thumb" src="assets/posts/hero-ep06-japan.jpg" alt="Shibuya Crossing in Tokyo lit up at night" width="960" height="540" loading="lazy" decoding="async">
+        <div class="article-body">
+          <div class="article-meta">Ep. 06 · Japan · Japan (All Airports) · Travel Tips · Dec 28, 2026</div>
+          <h3 class="article-title">Japan Tax-Free Changed (Nov 2026): 3 Mistakes That Cost Your Refund</h3>
+          <p class="article-excerpt">Japan switched to a post-departure tax-free refund system on Nov 1, 2026. Official rules: pay tax upfront, verify before bag drop, never open consumables.</p>
+          <span class="article-link">Read the full guide →</span>
+        </div>
       </a>
+    </div>
+    <div class="empty" id="guideEmpty" hidden>
+      <strong>No guides match “<span id="guideEmptyQ"></span>”</strong>
+      Try a city name or a rule keyword, or clear the search.
+      <button type="button" data-reset>Reset search</button>
     </div>
     <div class="partner-card">
       <div class="partner-label">BOOK &amp; SAVE · AFFILIATE PARTNER</div>
       <h3>Planning the Trip? Compare Klook Deals First</h3>
       <p>Tours, rail passes, airport transfers and skip-the-line tickets for Japan, Korea, Thailand, Taiwan and beyond.</p>
-      <a class="map-btn" href="https://klook.tpx.lu/HrZ2tep4" target="_blank" rel="noopener sponsored" style="background:var(--accent);text-align:center;">Browse Deals on Klook</a>
+      <a class="map-btn" href="https://klook.tpx.lu/HrZ2tep4" target="_blank" rel="noopener sponsored" style="background:var(--accent);">Browse Deals on Klook</a>
       <div class="note" style="font-size:11px;">Affiliate link: we may earn a small commission if you book, at no extra cost to you.</div>
     </div>
   </section>
@@ -600,7 +852,7 @@
         <small id="convRateLabel">Approx. reference rate</small>
         <strong id="convOut">$9.75</strong>
       </div>
-      <div class="note">Reference rates are approximate offline estimates for quick menu & price checks worldwide — verify live rates before large payments.</div>
+      <div class="note">Reference rates are approximate offline estimates for quick menu &amp; price checks worldwide — verify live rates before large payments.</div>
     </div>
 
     <div class="card">
@@ -614,12 +866,12 @@
     <div class="card">
       <h3>Booking Partners</h3>
       <div class="note">We only list booking tools we actually use and recommend. Booking through these links supports GOODTRIP at no extra cost to you.</div>
-      <div class="tip-box">
+      <div class="tip-box plain">
         <strong>1. Tours, Passes &amp; Activities (LIVE)</strong><br>
         Connected to Klook via Travelpayouts:<br>
         <a href="https://klook.tpx.lu/HrZ2tep4" target="_blank" rel="noopener sponsored" style="color:#0f766e;font-weight:700;word-break:break-all;">https://klook.tpx.lu/HrZ2tep4</a>
       </div>
-      <div class="tip-box" style="background:#fff1e8;color:#7a3405;">
+      <div class="tip-box warn">
         <strong>2. eSIM &amp; Rail Passes</strong><br>
         Coming soon — Airalo / Ubigi eSIM and JR Pass links for high-intent travelers.
       </div>
@@ -630,264 +882,168 @@
   <footer class="site-footer">
     <div class="footer-brand">GOOD<span>TRIP</span> · goodtriplocal.github.io</div>
     <p>Verified in person against Google Maps, official sites and local listings — last checked December 2026. Hours, prices and entry rules can change; reconfirm before you travel.</p>
+    <p class="photo-credits"><strong>Photo credits:</strong> Photos: real, copyright-safe images from Wikimedia Commons (CC0 · CC BY · CC BY-SA) and the verified spot photos used in our episodes (Ep.01 via Google Maps listings). Individual credits are listed at the bottom of each guide.</p>
     <p><strong>Affiliate disclosure:</strong> Some links on this site (including Klook via Travelpayouts) are affiliate links. If you book through them, we may earn a small commission at no extra cost to you. This never changes our recommendations.</p>
     <p><a href="https://www.youtube.com/@Goodtrip130" target="_blank" rel="noopener">YouTube @Goodtrip130</a> · <a href="https://www.tiktok.com/@goodtrip660" target="_blank" rel="noopener">TikTok @goodtrip660</a> · <a href="sitemap.xml">Sitemap</a></p>
     <p>© 2026 GOODTRIP. All rights reserved.</p>
   </footer>
-</div>
+</main>
 
 <div class="toast" id="toast"></div>
 
 <script>
+
 (() => {
-  const SPOTS = [
-    {
-      id: 'hagakure-udon',
-      region: 'Japan',
-      city: 'Fukuoka, JP',
-      category: 'Local Eats',
-      ep: 'Ep. 01',
-      title: 'Hagakure Udon',
-      meta: 'Google 4.4 · ~2,919 reviews · Mon–Sat 11:00–15:00, 17:00–21:00',
-      tip: 'Famous for super soft hand-kneaded Hakata noodles + crispy burdock tempura. Insider tip: closed Sundays and cash only — bring yen!',
-      mapUrl: 'https://www.google.com/maps/search/?api=1&query=Hagakure+Udon+Fukuoka',
-      verified: 'Verified 2026-12-26'
-    },
-    {
-      id: 'hakata-issou',
-      region: 'Japan',
-      city: 'Fukuoka, JP',
-      category: 'Local Eats',
-      ep: 'Ep. 01',
-      title: 'Hakata Issou Honten',
-      meta: 'Google 4.0 · ~7,431 reviews · Daily 11:00–24:00',
-      tip: 'Called “Tonkotsu Cappuccino” for its velvety micro-foam pork broth. Can close early if sold out — go post-lunch or late evening!',
-      mapUrl: 'https://www.google.com/maps/search/?api=1&query=Hakata+Issou+Honten+Fukuoka',
-      verified: 'Verified 2026-12-26'
-    },
-    {
-      id: 'yamanaka-akasaka',
-      region: 'Japan',
-      city: 'Fukuoka, JP',
-      category: 'Local Eats',
-      ep: 'Ep. 01',
-      title: 'Yamanaka Akasaka',
-      meta: 'Google 4.3 · ~2,077 reviews · Check Thu/Fri closures',
-      tip: 'Rich Kyushu miso motsunabe hot pot. 2-serving minimum — always finish the leftover broth with champon noodles!',
-      mapUrl: 'https://www.google.com/maps/search/?api=1&query=Motsunabe+Yamanaka+Akasaka+Fukuoka',
-      verified: 'Verified 2026-12-26'
-    },
-    {
-      id: 'naksan-park',
-      region: 'Korea',
-      city: 'Seoul, KR',
-      category: 'Activities',
-      ep: 'Ep. 02',
-      title: 'Naksan Park',
-      meta: 'Google 4.6 · ~6,204 reviews · Open 24 hours · Free',
-      tip: 'Walk Seoul’s ancient stone fortress wall completely free. Arrive 30 mins before sunset for glowing city skyline views without ticket lines!',
-      mapUrl: 'https://maps.google.com/?cid=11484851618044523613',
-      verified: 'Verified 2026-12-26'
-    },
-    {
-      id: 'national-museum-korea',
-      region: 'Korea',
-      city: 'Seoul, KR',
-      category: 'Activities',
-      ep: 'Ep. 02',
-      title: 'National Museum of Korea',
-      meta: 'Google 4.7 · ~29,795 reviews · Wed & Sat till 9 PM · Free',
-      tip: 'Permanent galleries & outdoor pagoda garden are free! Closed Jan 1, Lunar New Year, Chuseok & select 1st Mondays — check official hours first.',
-      mapUrl: 'https://maps.google.com/?cid=7017319361445515495',
-      verified: 'Verified 2026-12-26'
-    },
-    {
-      id: 'ikseon-dong',
-      region: 'Korea',
-      city: 'Seoul, KR',
-      category: 'Activities',
-      ep: 'Ep. 02',
-      title: 'Ikseon-dong Hanok Village',
-      meta: 'Google 4.3 · ~8,692 reviews · ~10:00 AM–9:00 PM',
-      tip: '1920s courtyard hanok alleys packed with indie cafes & craft shops. Arrive early around 10 AM on weekdays for crowd-free photos!',
-      mapUrl: 'https://maps.google.com/?cid=10117955504964711899',
-      verified: 'Verified 2026-12-26'
-    },
-    {
-      id: 'wat-arun',
-      region: 'SE Asia',
-      city: 'Bangkok, TH',
-      category: 'Travel Tips',
-      ep: 'Ep. 03',
-      title: 'Wat Arun (Temple of Dawn)',
-      meta: 'Google 4.7 · ~46,165 reviews · Daily 8:00 AM–6:00 PM · 200 THB',
-      tip: 'Cross from Tha Tien pier by ferry (~5–6 THB cash) instead of private boats. Scam alert: ignore strangers saying the temple is closed today!',
-      mapUrl: 'https://maps.google.com/?cid=9727099538087655581',
-      verified: 'Verified 2026-12-27'
-    },
-    {
-      id: 'chatuchak-market',
-      region: 'SE Asia',
-      city: 'Bangkok, TH',
-      category: 'Activities',
-      ep: 'Ep. 03',
-      title: 'Chatuchak Weekend Market',
-      meta: 'Google 4.4 · ~57,329 reviews · Sat–Sun 9:00 AM–6:00 PM · Free',
-      tip: 'Full market runs Sat–Sun only (Mon closed; weekdays plants only). Take MRT Kamphaeng Phet Exit 2 and arrive by 9 AM to beat the heat!',
-      mapUrl: 'https://maps.google.com/?cid=10516346959717498187',
-      verified: 'Verified 2026-12-27'
-    },
-    {
-      id: 'yaowarat-chinatown',
-      region: 'SE Asia',
-      city: 'Bangkok, TH',
-      category: 'Local Eats',
-      ep: 'Ep. 03',
-      title: 'Yaowarat Road (Chinatown)',
-      meta: 'Google 4.7 · ~2,374 reviews · 5:00 PM–Midnight · 40–80 THB/dish',
-      tip: 'MRT Wat Mangkon opens right onto the street. Bring small THB cash notes, skip Monday nights (fewer stalls), and follow lines of locals!',
-      mapUrl: 'https://maps.google.com/?cid=6369365766619019010',
-      verified: 'Verified 2026-12-27'
-    },
-    {
-      id: 'thailand-entry-2026',
-      region: 'SE Asia',
-      city: 'Thailand (All Airports)',
-      category: 'Travel Tips',
-      ep: 'Ep. 04',
-      title: 'Thailand Entry Rules 2026 Checklist',
-      meta: '30-Day Visa-Free · Free TDAC · 0 THB Fee Today',
-      tip: 'US/UK/CA/AU & 60 countries now get 30 days max (cut from 60). Submit the FREE TDAC within 3 days before arrival at tdac.immigration.go.th (avoid paid scam sites). New 450 THB tourist fee is NOT active yet (earliest mid-2027).',
-      mapUrl: 'https://tdac.immigration.go.th',
-      verified: 'Verified 2026-12-27'
-    },
-    {
-      id: 'japan-taxfree-2026',
-      region: 'Japan',
-      city: 'Japan (All Airports)',
-      category: 'Travel Tips',
-      ep: 'Ep. 06',
-      title: 'Japan Tax-Free Refund Rules (Nov 2026)',
-      meta: 'Pay Tax First · Verify Before Bag Drop · ¥5,000 Min',
-      tip: 'Effective Nov 1, 2026: no instant discount at checkout. Pay full tax upfront and verify at the departure lobby kiosk (or Visit Japan Web on Customs Wi-Fi at 7 major airports) BEFORE checking bags, within 90 days. Sealed bags & ¥500K cap are gone, but opening 1 consumable voids the entire receipt.',
-      mapUrl: 'https://www.japan.travel/en/plan/tax-free/',
-      verified: 'Verified 2026-12-28'
-    },
-    {
-      id: 'raohe-night-market',
-      region: 'SE Asia',
-      city: 'Taipei, Taiwan',
-      category: 'Local Eats',
-      ep: 'Ep. 05',
-      title: 'Raohe Street Night Market',
-      meta: '4.3★ (83,093) · Daily 5:00 PM–12:00 AM · NT$60–70 bun',
-      tip: 'Songshan MRT (Green Line) Exit 1, 2–3 min walk. Single 600m lantern lane. Arrive right at 5 PM for the clay-oven Fuzhou Black Pepper Bun (~$2).',
-      mapUrl: 'https://maps.google.com/?cid=4441131439049537270',
-      verified: 'Verified 2026-12-28'
-    },
-    {
-      id: 'ningxia-night-market',
-      region: 'SE Asia',
-      city: 'Taipei, Taiwan',
-      category: 'Local Eats',
-      ep: 'Ep. 05',
-      title: 'Ningxia Night Market',
-      meta: '4.2★ (61,847) · Daily 5:00–11:30 PM · Michelin stalls',
-      tip: 'Zhongshan Exit 5 (8 min walk) or Shuanglian Exit 1. Compact foodie pick: Oyster Omelette NT$70–85 and Fried Taro Balls NT$25–30 (often sell out by 9:30 PM).',
-      mapUrl: 'https://maps.google.com/?cid=11738230280794280116',
-      verified: 'Verified 2026-12-28'
-    },
-    {
-      id: 'shilin-night-market',
-      region: 'SE Asia',
-      city: 'Taipei, Taiwan',
-      category: 'Local Eats',
-      ep: 'Ep. 05',
-      title: 'Shilin Night Market',
-      meta: '4.1★ (21,734) · Daily 4:00 PM–12:00 AM · NT$50–150 snacks',
-      tip: 'Jiantan MRT Exit 1 (4 min walk). Biggest night market in Taipei with food, games & clothes. Bring small TWD bills.',
-      mapUrl: 'https://maps.google.com/?cid=16700031033317783849',
-      verified: 'Verified 2026-12-28'
-    }
-  ];
+  const CHECKS = [{"key": "gt_chk_passport", "label": "Check passport validity (6+ months) & entry rules/eTA"}, {"key": "gt_chk_esim", "label": "Install regional or global eSIM before departure"}, {"key": "gt_chk_cash", "label": "Carry small local bills & a low-fee travel card"}, {"key": "gt_chk_adapter", "label": "Pack universal power adapter & offline Google Maps"}, {"key": "gt_chk_hours", "label": "Double-check holiday closures & booking rules"}];
 
-  const CHECKS = [
-    { key: 'gt_chk_passport', label: 'Check passport validity (6+ months) & entry rules/eTA' },
-    { key: 'gt_chk_esim', label: 'Install regional or global eSIM before departure' },
-    { key: 'gt_chk_cash', label: 'Carry small local bills & a low-fee travel card' },
-    { key: 'gt_chk_adapter', label: 'Pack universal power adapter & offline Google Maps' },
-    { key: 'gt_chk_hours', label: 'Double-check holiday closures & booking rules' }
-  ];
-
+  /* ---------- Saved ---------- */
   const isSaved = (id) => localStorage.getItem('gt_save_' + id) === '1';
-  const toggleSave = (id) => {
-    const next = !isSaved(id);
-    localStorage.setItem('gt_save_' + id, next ? '1' : '0');
-    showToast(next ? 'Saved to your trip list!' : 'Removed from saved list.');
-    renderSpots();
-    renderSaved();
-  };
-
-  let activeRegion = 'all';
-  let activeCat = 'all';
-
   const toastEl = document.getElementById('toast');
   let tTimer = null;
   function showToast(msg) {
     toastEl.textContent = msg;
     toastEl.classList.add('show');
     clearTimeout(tTimer);
-    tTimer = setTimeout(() => toastEl.classList.remove('show'), 2000);
+    tTimer = setTimeout(() => toastEl.classList.remove('show'), 2200);
   }
+  const spotCards = Array.from(document.querySelectorAll('#spotList .spot-card'));
+  const guideCards = Array.from(document.querySelectorAll('#guideList .article-card'));
+  const savedList = document.getElementById('savedList');
 
-  function makeSpotCard(s) {
-    const saved = isSaved(s.id);
-    const el = document.createElement('article');
-    el.className = 'spot-card';
-    el.innerHTML = `
-      <div class="spot-head">
-        <div>
-          <span class="spot-cat">${s.ep} · ${s.city} · ${s.category}</span>
-          <h2 class="spot-title">${s.title}</h2>
-          <div class="spot-meta">${s.meta}</div>
-        </div>
-        <button class="save-btn ${saved ? 'saved' : ''}" type="button" aria-label="Save ${s.title}">${saved ? '★' : '☆'}</button>
-      </div>
-      <div class="tip-box">${s.tip}</div>
-      <div class="spot-actions">
-        <a class="map-btn" href="${s.mapUrl}" target="_blank" rel="noopener">Open in Google Maps</a>
-        <span class="verify-tag">✓ ${s.verified}</span>
-      </div>
-    `;
-    el.querySelector('.save-btn').addEventListener('click', () => toggleSave(s.id));
-    return el;
+  function syncSaveButtons() {
+    document.querySelectorAll('.save-btn').forEach(btn => {
+      const card = btn.closest('.spot-card');
+      if (!card) return;
+      const saved = isSaved(card.dataset.id);
+      btn.classList.toggle('saved', saved);
+      btn.textContent = saved ? '★' : '☆';
+      btn.setAttribute('aria-label', (saved ? 'Remove ' : 'Save ') + card.dataset.title);
+    });
   }
-
-  function renderSpots() {
-    const list = document.getElementById('spotList');
-    list.innerHTML = '';
-    const items = SPOTS.filter(s =>
-      (activeRegion === 'all' || s.region === activeRegion) &&
-      (activeCat === 'all' || s.category === activeCat)
-    );
-    if (!items.length) {
-      list.innerHTML = '<div class="empty">Coming soon! New verified global destinations are added daily with every YouTube & TikTok episode.</div>';
-      return;
-    }
-    items.forEach(s => list.appendChild(makeSpotCard(s)));
-  }
-
   function renderSaved() {
-    const list = document.getElementById('savedList');
-    list.innerHTML = '';
-    const items = SPOTS.filter(s => isSaved(s.id));
-    if (!items.length) {
-      list.innerHTML = '<div class="empty">Tap the ☆ icon on any spot in Guides to save it here for your trip.</div>';
+    savedList.innerHTML = '';
+    const saved = spotCards.filter(c => isSaved(c.dataset.id));
+    if (!saved.length) {
+      savedList.innerHTML = '<div class="empty"><strong>No saved spots yet</strong>Tap the ☆ on any spot to save it here for your trip.</div>';
       return;
     }
-    items.forEach(s => list.appendChild(makeSpotCard(s)));
+    saved.forEach(c => {
+      const clone = c.cloneNode(true);
+      clone.hidden = false;
+      savedList.appendChild(clone);
+    });
+    syncSaveButtons();
   }
+  document.addEventListener('click', (e) => {
+    const btn = e.target.closest('.save-btn');
+    if (!btn) return;
+    const card = btn.closest('.spot-card');
+    if (!card) return;
+    const id = card.dataset.id;
+    const next = !isSaved(id);
+    localStorage.setItem('gt_save_' + id, next ? '1' : '0');
+    showToast(next ? 'Saved to your trip list!' : 'Removed from saved list.');
+    syncSaveButtons();
+    renderSaved();
+  });
 
+  /* ---------- Filters & search ---------- */
+  const state = { city: 'all', tag: 'all', q: '' };
+  const searchInput = document.getElementById('searchInput');
+  const clearBtn = document.getElementById('searchClear');
+  const resultBar = document.getElementById('resultBar');
+  const spotEmpty = document.getElementById('spotEmpty');
+  const guideEmpty = document.getElementById('guideEmpty');
+  const cityBtns = Array.from(document.querySelectorAll('#cityRow .quick-card'));
+  const tagBtns = Array.from(document.querySelectorAll('#catChips .chip'));
+
+  function matchesSpot(c) {
+    if (state.city !== 'all' && c.dataset.city !== state.city) return false;
+    if (state.tag !== 'all' && (' ' + c.dataset.tags + ' ').indexOf(' ' + state.tag + ' ') === -1) return false;
+    if (state.q && c.dataset.search.indexOf(state.q) === -1) return false;
+    return true;
+  }
+  function applyFilters() {
+    let shown = 0;
+    spotCards.forEach(c => { const ok = matchesSpot(c); c.hidden = !ok; if (ok) shown++; });
+    spotEmpty.hidden = shown !== 0;
+
+    let gshown = 0;
+    guideCards.forEach(c => {
+      const ok = !state.q || c.dataset.search.indexOf(state.q) !== -1;
+      c.hidden = !ok; if (ok) gshown++;
+    });
+    guideEmpty.hidden = gshown !== 0;
+    document.getElementById('guideEmptyQ').textContent = state.q;
+
+    const filtered = state.city !== 'all' || state.tag !== 'all' || !!state.q;
+    const bits = [];
+    if (!filtered) {
+      bits.push('Showing all <b>' + spotCards.length + '</b> verified spots · <b>' + guideCards.length + '</b> guides');
+    } else {
+      bits.push('Showing <b>' + shown + '</b> of ' + spotCards.length + ' spots');
+      if (state.q) bits.push('<b>' + gshown + '</b> of ' + guideCards.length + ' guides');
+    }
+    resultBar.innerHTML = bits.join(' · ');
+    if (filtered) {
+      const reset = document.createElement('button');
+      reset.type = 'button'; reset.className = 'rb-btn reset'; reset.textContent = '✕ Reset filters';
+      reset.addEventListener('click', resetFilters);
+      resultBar.appendChild(reset);
+      if (state.q && gshown > 0) {
+        const see = document.createElement('button');
+        see.type = 'button'; see.className = 'rb-btn'; see.textContent = 'See ' + gshown + ' guide' + (gshown > 1 ? 's' : '') + ' →';
+        see.addEventListener('click', () => openTab('guides'));
+        resultBar.appendChild(see);
+      }
+    }
+    clearBtn.hidden = !state.q;
+  }
+  function resetFilters() {
+    state.city = 'all'; state.tag = 'all'; state.q = '';
+    searchInput.value = '';
+    cityBtns.forEach(b => b.classList.toggle('active', false));
+    tagBtns.forEach(b => b.classList.toggle('active', b.dataset.tag === 'all'));
+    applyFilters();
+  }
+  function setCity(city) {
+    state.city = (state.city === city) ? 'all' : city;
+    cityBtns.forEach(b => b.classList.toggle('active', b.dataset.city === state.city));
+    applyFilters();
+    if (state.city !== 'all') document.getElementById('spotList').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  cityBtns.forEach(b => b.addEventListener('click', () => setCity(b.dataset.city)));
+  tagBtns.forEach(b => b.addEventListener('click', () => {
+    state.tag = b.dataset.tag;
+    tagBtns.forEach(x => x.classList.toggle('active', x === b));
+    applyFilters();
+  }));
+  searchInput.addEventListener('input', () => {
+    state.q = searchInput.value.trim().toLowerCase();
+    if (state.q && !document.getElementById('sec-spots').classList.contains('active')) openTab('spots');
+    applyFilters();
+  });
+  clearBtn.addEventListener('click', () => {
+    state.q = ''; searchInput.value = ''; applyFilters(); searchInput.focus();
+  });
+  document.querySelectorAll('[data-reset]').forEach(b => b.addEventListener('click', resetFilters));
+
+  /* ---------- Tabs ---------- */
+  function openTab(name) {
+    const btn = document.querySelector(`.tab[data-tab="${name}"]`);
+    if (!btn) return;
+    document.querySelectorAll('.tab').forEach(t => t.classList.toggle('active', t === btn));
+    document.querySelectorAll('.section').forEach(s => s.classList.toggle('active', s.id === `sec-${name}`));
+    if (name === 'saved') renderSaved();
+    if (name === 'spots' || name === 'guides') window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+  document.querySelectorAll('.tab').forEach(btn => {
+    btn.addEventListener('click', () => openTab(btn.dataset.tab));
+  });
+  if (location.hash === '#guides') openTab('guides');
+  if (location.hash === '#spots') openTab('spots');
+
+  /* ---------- Checklist ---------- */
   function renderChecks() {
     const box = document.getElementById('checkList');
     box.innerHTML = '';
@@ -904,20 +1060,10 @@
     });
   }
 
-  // Global Currency Converter (approximate offline reference rates via USD)
-  const USD_PER = {
-    USD: 1.0,
-    EUR: 1.08,
-    GBP: 1.26,
-    JPY: 0.0065,
-    KRW: 0.00071,
-    THB: 0.029,
-    VND: 0.000039,
-    TWD: 0.031
-  };
+  /* ---------- Currency converter (approximate offline reference rates) ---------- */
+  const USD_PER = { USD: 1.0, EUR: 1.08, GBP: 1.26, JPY: 0.0065, KRW: 0.00071, THB: 0.029, VND: 0.000039, TWD: 0.031 };
   const SYM = { USD: '$', EUR: '€', GBP: '£', JPY: '¥', KRW: '₩', THB: '฿', VND: '₫', TWD: 'NT$' };
   const NO_DEC = new Set(['JPY', 'KRW', 'VND']);
-
   function updateConv() {
     const amt = Number(document.getElementById('amtInput').value) || 0;
     const from = document.getElementById('fromCur').value;
@@ -938,46 +1084,13 @@
   document.getElementById('fromCur').addEventListener('change', updateConv);
   document.getElementById('toCur').addEventListener('change', updateConv);
 
-
-  // Region & Category chips
-  document.querySelectorAll('#regionChips .chip').forEach(chip => {
-    chip.addEventListener('click', () => {
-      activeRegion = chip.dataset.region;
-      document.querySelectorAll('#regionChips .chip').forEach(c => c.classList.toggle('active', c === chip));
-      renderSpots();
-    });
-  });
-  document.querySelectorAll('#catChips .chip').forEach(chip => {
-    chip.addEventListener('click', () => {
-      activeCat = chip.dataset.cat;
-      document.querySelectorAll('#catChips .chip').forEach(c => c.classList.toggle('active', c === chip));
-      renderSpots();
-    });
-  });
-
-  document.querySelectorAll('[data-toast]').forEach(el => {
-    el.addEventListener('click', () => showToast(el.dataset.toast));
-  });
-
-  function openTab(name) {
-    const btn = document.querySelector(`.tab[data-tab="${name}"]`);
-    if (!btn) return;
-    document.querySelectorAll('.tab').forEach(t => t.classList.toggle('active', t === btn));
-    document.querySelectorAll('.section').forEach(s => s.classList.toggle('active', s.id === `sec-${name}`));
-    if (name === 'saved') renderSaved();
-    if (name === 'guides' || name === 'spots') window.scrollTo({ top: 0, behavior: 'smooth' });
-  }
-  document.querySelectorAll('.tab').forEach(btn => {
-    btn.addEventListener('click', () => openTab(btn.dataset.tab));
-  });
-  if (location.hash === '#guides') openTab('guides');
-  if (location.hash === '#spots') openTab('spots');
-
-  renderSpots();
+  applyFilters();
   renderSaved();
+  syncSaveButtons();
   renderChecks();
   updateConv();
 })();
+
 </script>
 </body>
 </html>
