@@ -5,14 +5,15 @@ Live at **https://goodtriplocal.github.io/** (GitHub Pages, `main` branch, root 
 
 ## What's inside
 
-- `index.html` — main guide hub: full-width hero with live search, **14 verified spots** (photo cards with FOOD / SPOT / RULE badges, one-word category chips All · Food · Spots · Hotels · Activities · Rules plus a Free / Budget toggle; empty categories show a Coming soon card with a Klook link), 2026 urgent-rules banner, saved list, currency converter, packing checklist, affiliate partner links, and the **Guides (6 SEO Articles)** tab.
-- `posts/*.html` — 6 long-form SEO articles converted from `goodtrip-app/posts/*.md`, each with a real photo hero and a photo for every numbered section:
+- `index.html` — main guide hub: full-width hero with live search, **17 verified spots** (photo cards with FOOD / SPOT / RULE badges, one-word category chips All · Food · Spots · Hotels · Activities · Rules plus a Free / Budget toggle; empty categories show a Coming soon card with a Klook link), 2026 urgent-rules banner, saved list, currency converter, packing checklist, affiliate partner links, and the **Guides (7 SEO Articles)** tab.
+- `posts/*.html` — 7 long-form SEO articles converted from `goodtrip-app/posts/*.md`, each with a real photo hero and a photo for every numbered section:
 | Ep. 01 | Dec 26, 2026 | Japan | [Skip Ichiran! 3 Local Eats in Fukuoka Worth the Trip (2026 Guide)](posts/fukuoka-local-eats-guide-2026.html) |
 | Ep. 02 | Dec 27, 2026 | Korea | [Skip Tourist Traps! 3 Free & Local Spots in Seoul (2026 Guide)](posts/seoul-free-local-spots-guide-2026.html) |
 | Ep. 03 | Dec 27, 2026 | SE Asia | [Bangkok on $15: 3 Iconic Stops, Zero Tourist Scams (2026 Guide)](posts/bangkok-15-dollar-day-guide-2026.html) |
 | Ep. 04 | Dec 27, 2026 | SE Asia | [Stop Reading Old Thailand Guides: 3 Entry Rules Changed (2026 Verified)](posts/thailand-entry-rules-2026.html) |
 | Ep. 05 | Dec 28, 2026 | SE Asia | [1 Night in Taipei: 3 Night Markets Compared (2026 Hours, Prices & MRT Exits)](posts/taipei-night-markets-2026.html) |
 | Ep. 06 | Dec 28, 2026 | Japan | [Japan Tax-Free Changed (Nov 2026): 3 Mistakes That Cost Your Refund](posts/japan-tax-free-2026.html) |
+| Ep. 07 | Dec 29, 2026 | SE Asia | [El Nido Island Hopping 2026: Tour A vs B vs C (Real Pier Prices & Hidden Fees)](posts/el-nido-island-hopping-2026.html) |
 - `sitemap.xml`, `robots.txt`, `.nojekyll` — GitHub Pages & search-engine basics.
 - `assets/` — favicon, apple-touch-icon and Open Graph image.
 - `assets/spots/` — optimized real spot photos (16:10, <= 720 px wide, JPEG) used by the hub cards and guide sections.
