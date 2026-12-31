@@ -5,8 +5,8 @@ Live at **https://goodtriplocal.github.io/** (GitHub Pages, `main` branch, root 
 
 ## What's inside
 
-- `index.html` — main guide hub: full-width hero with live search, **31 verified spots** (photo cards with FOOD / SPOT / RULE badges, one-word category chips All · Food · Spots · Hotels · Activities · Rules plus a Free / Budget toggle; empty categories show a Coming soon card with a Klook link), 2026 urgent-rules banner, saved list, currency converter, packing checklist, affiliate partner links, and the **Guides (11 SEO Articles)** tab.
-- `posts/*.html` — 11 long-form SEO articles converted from `goodtrip-app/posts/*.md`, each with a real photo hero and a photo for every numbered section:
+- `index.html` — main guide hub: full-width hero with live search, **36 verified spots** (photo cards with FOOD / SPOT / RULE badges, one-word category chips All · Food · Spots · Hotels · Activities · Rules plus a Free / Budget toggle; empty categories show a Coming soon card with a Klook link), 2026 urgent-rules banner, saved list, currency converter, packing checklist, affiliate partner links, and the **Guides (12 SEO Articles)** tab.
+- `posts/*.html` — 12 long-form SEO articles converted from `goodtrip-app/posts/*.md`, each with a real photo hero and a photo for every numbered section:
 | Ep. 01 | Dec 26, 2026 | Japan | [Skip Ichiran! 3 Local Eats in Fukuoka Worth the Trip (2026 Guide)](posts/fukuoka-local-eats-guide-2026.html) |
 | Ep. 02 | Dec 27, 2026 | Korea | [Skip Tourist Traps! 3 Free & Local Spots in Seoul (2026 Guide)](posts/seoul-free-local-spots-guide-2026.html) |
 | Ep. 03 | Dec 27, 2026 | SE Asia | [Bangkok on $15: 3 Iconic Stops, Zero Tourist Scams (2026 Guide)](posts/bangkok-15-dollar-day-guide-2026.html) |
@@ -18,6 +18,7 @@ Live at **https://goodtriplocal.github.io/** (GitHub Pages, `main` branch, root 
 | Ep. 09 | Dec 30, 2026 | Japan | [7 Best Things to Do in Kyoto (2026): Real Prices, Hours & Best Times](posts/kyoto-7-best-things-2026.html) |
 | Ep. 10 | Dec 30, 2026 | Japan | [Japan Hotel Tax Changed (2026–2027): Kyoto's 5 Tiers Now Live, Tokyo 3% From April 2027](posts/japan-hotel-tax-2026-2027.html) |
 | Ep. 11 | Dec 31, 2026 | SE Asia | [5 Insane Views & Pools in Bali (2026): Real Prices, Hours & Best Times](posts/bali-5-views-pools-2026.html) |
+| Ep. 12 | Jan 1, 2027 | SE Asia | [Singapore After Dark: 5 Insane Night Spots (3 Free, Up to S$39) — 2026 Show Times, Prices & Tips](posts/singapore-night-spots-2026.html) |
 - `sitemap.xml`, `robots.txt`, `.nojekyll` — GitHub Pages & search-engine basics.
 - `assets/` — favicon, apple-touch-icon and Open Graph image.
 - `assets/spots/` — optimized real spot photos (16:10, <= 720 px wide, JPEG) used by the hub cards and guide sections.
