@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Trip Budget Calculator — 7 Destinations, Real 2026–27 Prices | GOODTRIP</title>
+<meta name="description" content="Free trip budget calculator for Japan (Kyoto/Tokyo), Bali, Singapore, Bangkok, Seoul, Taipei and El Nido. Real 2026–27 prices, 3 travel styles, 5 currencies — plus budget-matched stays, spots, food and tours.">
+<meta name="author" content="GOODTRIP">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0a3d43">
+<meta name="google-site-verification" content="x1Jj5Cf0f5Gr0nLOlxYplE8avnkLO3nSQpZoFnucMwQ">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WHC6BCPJ2F"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-WHC6BCPJ2F');
+</script>
+<link rel="canonical" href="https://goodtriplocal.github.io/calculator.html">
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GOODTRIP">
+<meta property="og:title" content="Trip Budget Calculator — 7 Destinations, Real 2026–27 Prices | GOODTRIP">
+<meta property="og:description" content="Free trip budget calculator for Japan (Kyoto/Tokyo), Bali, Singapore, Bangkok, Seoul, Taipei and El Nido. Real 2026–27 prices, 3 travel styles, 5 currencies — plus budget-matched stays, spots, food and tours.">
+<meta property="og:url" content="https://goodtriplocal.github.io/calculator.html">
+<meta property="og:image" content="https://goodtriplocal.github.io/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GOODTRIP Trip Budget Calculator (2026–27 Real Prices)">
+<meta name="twitter:description" content="Free trip budget calculator for Japan (Kyoto/Tokyo), Bali, Singapore, Bangkok, Seoul, Taipei and El Nido. Real 2026–27 prices, 3 travel styles, 5 currencies — plus budget-matched stays, spots, food and tours.">
+<meta name="twitter:image" content="https://goodtriplocal.github.io/assets/og-image.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "GOODTRIP Trip Budget Calculator", "url": "https://goodtriplocal.github.io/calculator.html", "description": "Free trip budget calculator for Japan (Kyoto/Tokyo), Bali, Singapore, Bangkok, Seoul, Taipei and El Nido — real 2026–27 prices, 3 travel styles, 5 currencies and budget-matched stays, spots, food and tours.", "applicationCategory": "TravelApplication", "operatingSystem": "Any", "inLanguage": "en", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "GOODTRIP", "url": "https://goodtriplocal.github.io/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "GOODTRIP", "item": "https://goodtriplocal.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Trip Budget Calculator", "item": "https://goodtriplocal.github.io/calculator.html"}]}]}</script>
+<style>
+  :root {
+    --bg: #f6f4ef; --surface: #ffffff; --surface-2: #efece5; --ink: #17202a;
+    --muted: #5c6773; --line: #e4dfd4; --accent: #e85d04; --accent-soft: #fff1e8;
+    --teal: #0f766e; --teal-soft: #e6f5f3; --gold: #b45309;
+    --deep: #0a3d43; --deep-2: #0f5157; --gold-bright: #ffd166;
+    --font: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  [hidden] { display: none !important; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); font-family: var(--font); overflow-x: clip; }
+  button { font-family: var(--font); }
+  button:focus-visible, a:focus-visible, input:focus-visible { outline: 2.5px solid var(--accent); outline-offset: 2px; }
+
+  /* ---------- Hero ---------- */
+  .hero { position: relative; overflow: hidden; background: var(--deep); color: #fff; }
+  .hero-bg { position: absolute; inset: 0; background-size: cover; background-position: center 48%; opacity: 0.5; transform: scale(1.02); }
+  .hero-veil {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(circle at 88% 8%, rgba(255, 209, 102, 0.38), rgba(255, 209, 102, 0) 46%),
+      linear-gradient(155deg, rgba(10, 61, 67, 0.97) 0%, rgba(10, 61, 67, 0.89) 42%, rgba(10, 61, 67, 0.56) 100%);
+  }
+  .hero-inner {
+    position: relative; z-index: 1; max-width: 760px; margin: 0 auto;
+    padding: max(18px, env(safe-area-inset-top)) 16px 22px;
+    display: flex; flex-direction: column; gap: 11px;
+  }
+  .hero-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+  .logo { font-size: 21px; font-weight: 800; letter-spacing: 0.6px; color: #fff; text-decoration: none; }
+  .logo span { color: var(--gold-bright); }
+  .ep-badge {
+    font-size: 11px; font-weight: 700; background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 209, 102, 0.38); padding: 5px 10px; border-radius: 999px;
+    white-space: nowrap; color: #fff3d1;
+  }
+  .hero h1 { margin: 6px 0 0; font-size: 33px; line-height: 1.12; letter-spacing: -0.8px; font-weight: 800; text-shadow: 0 2px 18px rgba(0, 0, 0, 0.35); }
+  .hero h1 span { color: var(--gold-bright); }
+  .hero-lede { margin: 0; font-size: 14px; line-height: 1.5; color: rgba(255,255,255,0.9); max-width: 580px; }
+  .hero-stats { display: flex; flex-wrap: wrap; gap: 6px; }
+  .stat {
+    display: inline-flex; align-items: baseline; gap: 4px; font-size: 11.5px; font-weight: 700;
+    background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 255, 255, 0.18);
+    padding: 5px 10px; border-radius: 999px; color: rgba(255,255,255,0.92);
+  }
+  .stat b { font-size: 13.5px; font-weight: 800; color: var(--gold-bright); }
+  .hero-nav { display: flex; flex-wrap: wrap; gap: 8px; }
+  .hero-link {
+    display: inline-flex; align-items: center; gap: 6px; min-height: 34px; padding: 0 12px;
+    border-radius: 999px; background: rgba(255,255,255,0.1); color: #fff; text-decoration: none;
+    font-size: 12px; font-weight: 700; border: 1px solid rgba(255,255,255,0.18);
+  }
+  .hero-link.gold { background: var(--gold-bright); border-color: var(--gold-bright); color: #33260a; font-weight: 800; }
+
+  /* ---------- Wrap ---------- */
+  .wrap {
+    max-width: 760px; margin: 0 auto;
+    padding: 14px 16px max(36px, env(safe-area-inset-bottom));
+    display: flex; flex-direction: column; gap: 14px;
+  }
+  .card {
+    background: var(--surface); border: 1.5px solid var(--line); border-radius: 16px;
+    padding: 15px; display: flex; flex-direction: column; gap: 12px; min-width: 0;
+  }
+  .step-label { font-size: 10.5px; font-weight: 800; letter-spacing: 0.7px; text-transform: uppercase; color: var(--accent); display: flex; align-items: center; gap: 6px; }
+  .card h2 { margin: 0; font-size: 17px; letter-spacing: -0.2px; }
+
+  /* ---------- Destination ---------- */
+  .dest-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .dest-btn {
+    display: flex; align-items: center; gap: 8px; text-align: left; padding: 9px 10px;
+    min-height: 56px; border-radius: 13px; border: 1.5px solid var(--line);
+    background: #faf9f6; cursor: pointer; color: var(--ink); min-width: 0;
+  }
+  .dest-btn .flag { font-size: 20px; line-height: 1; flex-shrink: 0; }
+  .dest-btn .txt { min-width: 0; display: flex; flex-direction: column; gap: 1px; }
+  .dest-btn b { font-size: 13px; font-weight: 800; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+  .dest-btn small { font-size: 10.5px; color: var(--muted); font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .dest-btn.active { border-color: var(--deep); background: var(--deep); color: #fff; box-shadow: 0 4px 12px rgba(10, 61, 67, 0.22); }
+  .dest-btn.active small { color: rgba(255, 255, 255, 0.78); }
+  .area-box { background: #faf9f6; border: 1px solid var(--line); border-radius: 12px; padding: 9px 10px; display: flex; flex-direction: column; gap: 7px; }
+  .area-head { font-size: 11px; font-weight: 800; color: var(--muted); letter-spacing: 0.3px; text-transform: uppercase; }
+  .area-row { display: flex; gap: 6px; flex-wrap: wrap; }
+  .area-chip {
+    min-height: 38px; padding: 0 14px; border-radius: 999px; border: 1.5px solid var(--line);
+    background: var(--surface); font-weight: 700; font-size: 12.5px; color: var(--muted); cursor: pointer;
+  }
+  .area-chip.active { border-color: var(--gold); background: #fff6da; color: #6b4200; }
+  .area-note { font-size: 11.5px; color: var(--muted); line-height: 1.4; font-weight: 600; }
+
+  /* ---------- Trip details ---------- */
+  .detail-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .stepper-box { border: 1.5px solid var(--line); border-radius: 13px; padding: 9px 10px 10px; background: #faf9f6; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+  .stepper-box .lab { font-size: 10.5px; font-weight: 800; color: var(--muted); letter-spacing: 0.4px; text-transform: uppercase; }
+  .stepper-row { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+  .step-btn {
+    width: 40px; height: 40px; border-radius: 11px; border: 1.5px solid var(--line); background: #fff;
+    font-size: 22px; font-weight: 800; color: var(--deep); cursor: pointer; line-height: 1; flex-shrink: 0;
+  }
+  .step-btn:disabled { opacity: 0.35; cursor: default; }
+  .step-val { font-size: 21px; font-weight: 800; text-align: center; min-width: 46px; line-height: 1; }
+  .step-val small { font-size: 11px; color: var(--muted); font-weight: 700; display: block; margin-top: 2px; }
+  .slider-wrap { grid-column: 1 / -1; border: 1.5px solid var(--line); border-radius: 13px; padding: 8px 12px 6px; background: #faf9f6; display: flex; flex-direction: column; gap: 2px; }
+  .slider-wrap .lab { font-size: 10.5px; font-weight: 800; color: var(--muted); letter-spacing: 0.4px; text-transform: uppercase; display: flex; justify-content: space-between; }
+  .slider-wrap .lab b { color: var(--teal); }
+  input[type=range] { width: 100%; accent-color: var(--teal); height: 30px; margin: 0; }
+  .seg { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+  .seg-btn {
+    padding: 10px 5px; border-radius: 12px; border: 1.5px solid var(--line); background: #faf9f6;
+    cursor: pointer; color: var(--ink); text-align: center; min-width: 0;
+  }
+  .seg-btn b { display: block; font-size: 13px; font-weight: 800; line-height: 1.2; }
+  .seg-btn small { display: block; font-size: 10px; color: var(--muted); font-weight: 600; line-height: 1.3; margin-top: 3px; }
+  .seg-btn.active { border-color: var(--teal); background: var(--teal); color: #fff; box-shadow: 0 4px 12px rgba(15, 118, 110, 0.25); }
+  .seg-btn.active small { color: rgba(255, 255, 255, 0.85); }
+  .cur-row { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
+  .cur-btn {
+    min-height: 42px; border-radius: 11px; border: 1.5px solid var(--line); background: #faf9f6;
+    font-weight: 800; font-size: 12.5px; cursor: pointer; color: var(--muted);
+  }
+  .cur-btn.active { background: var(--deep); border-color: var(--deep); color: #fff; }
+  .toggles { display: flex; flex-direction: column; gap: 6px; }
+  .toggle {
+    display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; padding: 9px 11px;
+    border-radius: 11px; border: 1.5px solid var(--line); background: #faf9f6;
+    cursor: pointer; font-size: 13px; font-weight: 700; color: var(--ink);
+  }
+  .toggle .box {
+    width: 22px; height: 22px; border-radius: 6px; border: 2px solid #9aa4b2; background: #fff;
+    display: inline-flex; align-items: center; justify-content: center; font-size: 13px; color: transparent; flex-shrink: 0;
+  }
+  .toggle[aria-pressed="true"] .box { background: var(--teal); border-color: var(--teal); color: #fff; }
+  .toggle .t { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+  .toggle small { font-weight: 600; font-size: 11px; color: var(--muted); line-height: 1.35; }
+
+  /* ---------- Result ---------- */
+  .result {
+    position: relative; overflow: hidden; border-radius: 20px;
+    background: linear-gradient(150deg, #0a3d43 0%, #0f5157 68%, #155f66 100%);
+    color: #fff; padding: 16px; box-shadow: 0 10px 30px rgba(10, 61, 67, 0.25);
+    display: flex; flex-direction: column; gap: 11px;
+  }
+  .result::after {
+    content: ""; position: absolute; top: -70px; right: -55px; width: 200px; height: 200px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(255, 209, 102, 0.32) 0%, rgba(255, 209, 102, 0) 70%); pointer-events: none;
+  }
+  .res-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; position: relative; z-index: 1; }
+  .res-kicker { font-size: 11px; font-weight: 800; letter-spacing: 0.9px; color: var(--gold-bright); white-space: nowrap; }
+  .res-meta { font-size: 11px; font-weight: 600; color: rgba(255, 255, 255, 0.8); text-align: right; line-height: 1.4; }
+  .res-total { font-size: 46px; font-weight: 800; color: var(--gold-bright); line-height: 1; letter-spacing: -1.2px; position: relative; z-index: 1; overflow-wrap: anywhere; }
+  .res-sub { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; position: relative; z-index: 1; }
+  .res-sub div { background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 255, 255, 0.18); border-radius: 12px; padding: 8px 11px; min-width: 0; }
+  .res-sub small { display: block; font-size: 10px; color: rgba(255, 255, 255, 0.75); font-weight: 700; letter-spacing: 0.4px; text-transform: uppercase; }
+  .res-sub strong { font-size: 20px; font-weight: 800; display: block; margin-top: 1px; overflow-wrap: anywhere; }
+  .res-rate { font-size: 10.5px; color: rgba(255, 255, 255, 0.65); line-height: 1.5; position: relative; z-index: 1; }
+
+  /* ---------- Breakdown ---------- */
+  .bd-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+  .bd-head h2 { font-size: 16px; margin: 0; }
+  .bd-head span { font-size: 11.5px; color: var(--muted); font-weight: 700; }
+  .bd-list { display: flex; flex-direction: column; gap: 10px; }
+  .bd-row { display: flex; flex-direction: column; gap: 5px; }
+  .bd-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; font-size: 13px; font-weight: 700; }
+  .bd-name { display: inline-flex; align-items: center; gap: 6px; min-width: 0; }
+  .bd-name i { font-style: normal; font-size: 14px; }
+  .bd-val { font-weight: 800; white-space: nowrap; }
+  .bd-pct { font-size: 11px; color: var(--muted); font-weight: 700; margin-left: 5px; }
+  .bd-track { height: 9px; border-radius: 999px; background: var(--surface-2); overflow: hidden; }
+  .bd-fill { height: 100%; border-radius: 999px; transition: width 0.28s ease; min-width: 2px; }
+  .bd-row.off .bd-top { color: var(--muted); font-weight: 600; }
+  .bd-row.off .bd-fill { width: 0 !important; min-width: 0; }
+  .bd-tag { font-size: 10px; font-weight: 800; letter-spacing: 0.3px; padding: 1px 6px; border-radius: 999px; background: var(--surface-2); color: var(--muted); text-transform: uppercase; margin-left: 4px; }
+  .tax-detail { background: var(--teal-soft); color: #0b4d47; border-radius: 10px; padding: 9px 11px; font-size: 12.5px; line-height: 1.5; }
+  .tax-detail.off { background: var(--surface-2); color: var(--muted); }
+
+  /* ---------- Recommendations ---------- */
+  .rec-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; padding: 4px 2px 0; flex-wrap: wrap; }
+  .rec-head h2 { margin: 0; font-size: 19px; letter-spacing: -0.2px; }
+  .rec-head span { font-size: 12px; color: var(--muted); font-weight: 700; }
+  .rec-grid { display: flex; flex-direction: column; gap: 10px; }
+  .rec-card {
+    background: var(--surface); border: 1.5px solid var(--line); border-radius: 16px;
+    padding: 12px 14px 13px; display: flex; flex-direction: column; gap: 7px;
+    box-shadow: 0 3px 12px rgba(10, 61, 67, 0.05); min-width: 0;
+  }
+  .rec-pill { align-self: flex-start; font-size: 9.5px; font-weight: 800; letter-spacing: 0.7px; padding: 3px 8px; border-radius: 999px; text-transform: uppercase; }
+  .rec-pill.stay { background: #fff1c9; color: #8a5a00; }
+  .rec-pill.spot { background: var(--teal-soft); color: var(--teal); }
+  .rec-pill.food { background: var(--accent-soft); color: #c2410c; }
+  .rec-pill.act { background: #ede9fe; color: #5b21b6; }
+  .rec-card h3 { margin: 0; font-size: 15px; font-weight: 800; line-height: 1.32; letter-spacing: -0.1px; }
+  .rec-meta { align-self: flex-start; font-size: 12px; font-weight: 800; color: #8a5a00; background: #fff8ea; border: 1px solid #f3e0bc; border-radius: 8px; padding: 4px 8px; line-height: 1.4; }
+  .rec-tip { margin: 0; font-size: 12.5px; color: var(--muted); line-height: 1.5; }
+  .rec-link { margin-top: auto; padding-top: 3px; font-size: 12px; font-weight: 800; color: var(--teal); text-decoration: none; }
+  .rec-link:hover { text-decoration: underline; }
+  .rec-note { font-size: 11px; color: var(--muted); line-height: 1.55; padding: 0 2px; }
+
+  /* ---------- Tip / share ---------- */
+  .tipcard {
+    background: linear-gradient(135deg, #f0f8f7 0%, #e6f5f3 100%); border: 1.5px solid #bfe0dc;
+    border-radius: 16px; padding: 14px 15px; display: flex; flex-direction: column; gap: 9px;
+  }
+  .tipcard .kicker { font-size: 11px; font-weight: 800; letter-spacing: 0.7px; color: var(--teal); }
+  .tipcard p { margin: 0; font-size: 13.5px; line-height: 1.55; color: #0b3d3a; }
+  .guide-row { display: flex; flex-wrap: wrap; gap: 8px; }
+  .guide-btn {
+    min-height: 42px; display: inline-flex; align-items: center; justify-content: center;
+    border-radius: 11px; border: 1.5px solid var(--teal); color: var(--teal); background: #fff;
+    text-decoration: none; font-size: 12.5px; font-weight: 800; padding: 0 12px;
+  }
+  .copy-btn {
+    min-height: 48px; border-radius: 12px; border: none; background: var(--accent); color: #fff;
+    font-size: 14px; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    width: 100%; transition: background 0.15s ease;
+  }
+  .copy-btn.copied { background: var(--teal); }
+
+  /* ---------- Partner ---------- */
+  .partner-card {
+    background: linear-gradient(135deg, #fffaf3 0%, #fff1e0 100%);
+    border: 1.5px dashed #e59a47; border-radius: 16px; padding: 15px;
+    display: flex; flex-direction: column; gap: 8px;
+  }
+  .partner-label { font-size: 11px; font-weight: 800; color: var(--gold); letter-spacing: 0.3px; }
+  .partner-card h3 { margin: 0; font-size: 16px; color: var(--ink); }
+  .partner-card p { margin: 0; font-size: 13px; color: var(--muted); line-height: 1.5; }
+  .map-btn {
+    min-height: 44px; display: inline-flex; align-items: center; justify-content: center;
+    border-radius: 11px; background: var(--accent); color: #fff; text-decoration: none;
+    font-size: 13.5px; font-weight: 800; padding: 0 14px; text-align: center;
+  }
+  .note { font-size: 11px; color: var(--muted); line-height: 1.5; }
+
+  /* ---------- Footer ---------- */
+  .site-footer { display: flex; flex-direction: column; gap: 8px; padding: 6px 2px 0; font-size: 12px; color: var(--muted); line-height: 1.55; }
+  .site-footer p { margin: 0; }
+  .site-footer a { color: var(--teal); font-weight: 600; text-decoration: none; }
+  .footer-brand { font-size: 15px; font-weight: 800; color: var(--ink); letter-spacing: 0.3px; }
+  .footer-brand span { color: var(--accent); }
+
+  .toast {
+    position: fixed; left: 50%; bottom: max(20px, env(safe-area-inset-bottom));
+    transform: translateX(-50%) translateY(18px); background: var(--deep); color: #fff;
+    font-size: 13px; font-weight: 600; padding: 10px 16px; border-radius: 999px;
+    opacity: 0; pointer-events: none; transition: all 0.2s ease; white-space: nowrap; z-index: 50;
+  }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+  @media (min-width: 640px) {
+    .hero h1 { font-size: 42px; }
+    .hero-lede { font-size: 15px; }
+    .dest-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .rec-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; align-items: stretch; }
+    .res-total { font-size: 54px; }
+  }
+  @media (max-width: 380px) {
+    .dest-btn { padding: 8px 8px; gap: 6px; }
+    .dest-btn b { font-size: 12px; }
+    .seg-btn small { font-size: 9.5px; }
+    .detail-grid { gap: 8px; }
+  }
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+  <div class="hero-bg" style="background-image:url('assets/hero-bg.jpg')" role="img" aria-label="Wat Arun temple on the Chao Phraya River at sunset"></div>
+  <div class="hero-veil"></div>
+  <div class="hero-inner">
+    <div class="hero-top">
+      <a class="logo" href="index.html">GOOD<span>TRIP</span></a>
+      <div class="ep-badge">Trip Budget Calculator · 2026–27</div>
+    </div>
+    <h1>Know the Cost.<br><span>Then Pick Your Stay.</span></h1>
+    <p class="hero-lede">Real 2026–27 prices for 7 destinations — estimate your trip in seconds, then get stays, spots, food and tours that fit your exact budget.</p>
+    <div class="hero-stats" aria-label="Calculator summary">
+      <span class="stat"><b>7</b> Destinations</span>
+      <span class="stat"><b>3</b> Travel Styles</span>
+      <span class="stat"><b>5</b> Currencies</span>
+      <span class="stat"><b>Jan 2027</b> Reference Rates</span>
+    </div>
+    <div class="hero-nav">
+      <a class="hero-link" href="index.html">← All guides</a>
+      <a class="hero-link gold" href="#calculator">Start calculating ↓</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="calculator">
+
+  <!-- START -->
+  <section class="card" id="panel" aria-label="Trip details">
+    <div>
+      <div class="step-label">Step 1 · Destination</div>
+      <h2 style="margin-top:3px;">Where are you going?</h2>
+    </div>
+    <div class="dest-grid" id="destGrid" role="group" aria-label="Choose a destination"></div>
+    <div class="area-box" id="areaBox" hidden>
+      <div class="area-head">Area / city</div>
+      <div class="area-row" id="areaRow" role="group" aria-label="Choose an area"></div>
+      <div class="area-note" id="areaNote"></div>
+    </div>
+
+    <div class="step-label" style="margin-top:4px;">Step 2 · Trip details</div>
+    <div class="detail-grid">
+      <div class="stepper-box">
+        <span class="lab">Nights</span>
+        <div class="stepper-row">
+          <button type="button" class="step-btn" id="nightsMinus" aria-label="One night fewer">−</button>
+          <span class="step-val" id="nightsVal">3</span>
+          <button type="button" class="step-btn" id="nightsPlus" aria-label="One night more">+</button>
+        </div>
+      </div>
+      <div class="stepper-box">
+        <span class="lab">Travelers</span>
+        <div class="stepper-row">
+          <button type="button" class="step-btn" id="peopleMinus" aria-label="One traveler fewer">−</button>
+          <span class="step-val" id="peopleVal">2</span>
+          <button type="button" class="step-btn" id="peoplePlus" aria-label="One traveler more">+</button>
+        </div>
+      </div>
+      <div class="slider-wrap">
+        <span class="lab">Trip length <b id="nightsSliderLabel">3 nights · 4 days</b></span>
+        <input type="range" id="nightsSlider" min="1" max="14" step="1" value="3" aria-label="Nights (1 to 14)">
+      </div>
+    </div>
+
+    <div>
+      <div class="step-label">Step 3 · Travel style</div>
+      <div class="seg" id="styleSeg" style="margin-top:6px;" role="group" aria-label="Travel style">
+        <button type="button" class="seg-btn" data-style="budget" aria-pressed="false"><b>Budget</b><small>Hostels &amp; street food</small></button>
+        <button type="button" class="seg-btn active" data-style="mid" aria-pressed="true"><b>Mid-Range</b><small>3★ hotel &amp; local mix</small></button>
+        <button type="button" class="seg-btn" data-style="comfort" aria-pressed="false"><b>Comfort</b><small>4★, villas &amp; tours</small></button>
+      </div>
+      <div class="note" id="styleHint" style="margin-top:6px;">~$117 per person/day before SIM &amp; tax</div>
+    </div>
+
+    <div>
+      <div class="step-label">Step 4 · Display currency</div>
+      <div class="cur-row" id="curRow" style="margin-top:6px;" role="group" aria-label="Display currency">
+        <button type="button" class="cur-btn active" data-cur="USD" aria-pressed="true">USD $</button>
+        <button type="button" class="cur-btn" data-cur="EUR" aria-pressed="false">EUR €</button>
+        <button type="button" class="cur-btn" data-cur="GBP" aria-pressed="false">GBP £</button>
+        <button type="button" class="cur-btn" data-cur="JPY" aria-pressed="false">JPY ¥</button>
+        <button type="button" class="cur-btn" data-cur="KRW" aria-pressed="false">KRW ₩</button>
+      </div>
+      <div class="note" style="margin-top:6px;">Reference rates as of Jan 2027 — estimates only. Actual prices vary by season and booking date.</div>
+    </div>
+
+    <div>
+      <div class="step-label">Step 5 · Include in total</div>
+      <div class="toggles" style="margin-top:6px;">
+        <button type="button" class="toggle" id="tgSim" aria-pressed="true"><span class="box" aria-hidden="true">✓</span><span class="t">Airport / local SIM &amp; eSIM<small>One-time per person · tourist eSIM or local SIM</small></span></button>
+        <button type="button" class="toggle" id="tgTours" aria-pressed="true"><span class="box" aria-hidden="true">✓</span><span class="t">Tours &amp; Activities<small>Temple entries, island tours, tours &amp; tickets</small></span></button>
+        <button type="button" class="toggle" id="tgTax" aria-pressed="true"><span class="box" aria-hidden="true">✓</span><span class="t">Local taxes &amp; fees (auto-calculated)<small>Kyoto / Tokyo hotel tax · Bali levy · El Nido ETDF</small></span></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULT -->
+  <section class="result" id="resultCard" aria-live="polite" aria-label="Estimated trip cost">
+    <div class="res-top">
+      <span class="res-kicker">ESTIMATED TOTAL</span>
+      <span class="res-meta" id="resMeta">Japan · Kyoto · Mid-Range</span>
+    </div>
+    <div class="res-total" id="totalOut">$0</div>
+    <div class="res-sub">
+      <div><small>Per person</small><strong id="ppOut">$0</strong></div>
+      <div><small>Per person / day</small><strong id="pdOut">$0</strong></div>
+    </div>
+    <div class="res-rate" id="resRate"></div>
+  </section>
+
+  <!-- BREAKDOWN -->
+  <section class="card" id="breakdownCard" aria-label="Cost breakdown">
+    <div class="bd-head"><h2>Where the money goes</h2><span id="bdMeta"></span></div>
+    <div class="bd-list" id="bars"></div>
+    <div class="tax-detail" id="taxDetail"></div>
+  </section>
+
+  <!-- MATCHED RECOMMENDATIONS -->
+  <section id="recSection" aria-label="Matched to your budget">
+    <div class="rec-head">
+      <h2>Matched to Your Budget</h2>
+      <span id="recSub"></span>
+    </div>
+    <div class="rec-grid" id="recGrid" style="margin-top:10px;"></div>
+    <div class="rec-note" style="margin-top:10px;">Stays are area- and style-based estimates (we never list a hotel we haven't verified in person). Spots, food and tours are real places and prices checked for our 2026–27 GOODTRIP guides. Some activity links are affiliate links: we may earn a small commission if you book, at no extra cost to you.</div>
+  </section>
+
+  <!-- TIP + COPY -->
+  <section class="tipcard" id="tipCard" aria-label="Local tip and share">
+    <span class="kicker">💡 LOCAL TIP FOR THIS TRIP</span>
+    <p id="tipText"></p>
+    <div class="guide-row" id="guideLinks"></div>
+    <button type="button" class="copy-btn" id="copyBtn">📋 Copy Summary + Link</button>
+  </section>
+
+  <!-- ONE CLEAN AFFILIATE PLACE -->
+  <div class="partner-card">
+    <div class="partner-label">BOOK &amp; SAVE · KLOOK AFFILIATE PARTNER</div>
+    <h3>Book Tours, Tickets &amp; Transfers for This Trip</h3>
+    <p>Tours, rail passes, airport transfers and skip-the-line tickets for Japan, Korea, Thailand, Taiwan, Singapore, Bali and the Philippines — compare prices on Klook before you fly.</p>
+    <a class="map-btn" href="https://klook.tpx.lu/HrZ2tep4" target="_blank" rel="noopener sponsored">Browse Deals on Klook</a>
+    <div class="note">Affiliate link: we may earn a small commission if you book, at no extra cost to you.</div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-brand">GOOD<span>TRIP</span> · goodtriplocal.github.io</div>
+    <p>Estimated ranges based on 2026–2027 GOODTRIP research; actual prices vary by season and booking date. Hotel taxes and fees are recalculated automatically from verified 2026–27 rules (Kyoto 5 tiers, Tokyo 3% from Apr 1, 2027, Bali tourist levy, El Nido ETDF).</p>
+    <p><strong>Affiliate disclosure:</strong> Some links on this site (including Klook via Travelpayouts) are affiliate links. If you book through them, we may earn a small commission at no extra cost to you. This never changes our recommendations.</p>
+    <p><a href="index.html">All guides</a> · <a href="https://www.youtube.com/@Goodtrip130" target="_blank" rel="noopener">YouTube @Goodtrip130</a> · <a href="https://www.tiktok.com/@goodtrip660" target="_blank" rel="noopener">TikTok @goodtrip660</a> · <a href="sitemap.xml">Sitemap</a></p>
+    <p>© 2026 GOODTRIP. All rights reserved.</p>
+  </footer>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>window.__CALC_DATA__ = {"currencies": [{"code": "USD", "symbol": "$", "rate": 1.0}, {"code": "EUR", "symbol": "€", "rate": 0.936}, {"code": "GBP", "symbol": "£", "rate": 0.784}, {"code": "JPY", "symbol": "¥", "rate": 161.8}, {"code": "KRW", "symbol": "₩", "rate": 1339.0}], "fx": {"jpy": 161.8, "idr": 17900.0, "php": 57.7, "sgd": 1.3, "thb": 33.3, "twd": 32.5}, "dests": [{"id": "japan", "flag": "🇯🇵", "name": "Japan", "sub": "Kyoto · Tokyo", "guides": [{"label": "7 Best Things to Do in Kyoto", "href": "posts/kyoto-7-best-things-2026.html"}, {"label": "Japan Hotel Tax 2026–2027", "href": "posts/japan-hotel-tax-2026-2027.html"}], "variants": [{"id": "kyoto", "label": "Kyoto", "note": "Temples, machiya lanes & the 5-tier lodging tax", "tax": "kyoto", "tip": "Only two headline sights charge: Kiyomizu-dera and Kinkaku-ji (¥500 each). Fushimi Inari, Arashiyama, Ninenzaka and Pontocho are free — go before 8 AM.", "recs": {"budget": [{"pill": "stay", "title": "Hostel dorm or capsule near Kyoto Station", "meta": "Est. ¥3,000–5,500 pp / night (~$28–34)", "tip": "Dorm beds and capsules run ¥3,000–5,000; staying near Kyoto Station or Shijo-Omiya keeps bus and train costs low.", "link": null, "sponsored": false}, {"pill": "spot", "title": "Fushimi Inari Taisha", "meta": "FREE · open 24 hours", "tip": "Thousands of vermilion torii gates climb Mount Inari — go before 8 AM; by 10 AM the lower tunnel is shoulder to shoulder.", "link": {"label": "Read the Kyoto guide →", "href": "posts/kyoto-7-best-things-2026.html"}, "sponsored": false}, {"pill": "food", "title": "Nishiki Market", "meta": "Free entry · snacks ¥200–600", "tip": "Takoyaki ~¥280 a pack, soy-milk doughnuts ¥200–300. Shops open around 9:00–10:30 AM — many close Wed or Sun.", "link": {"label": "See all 7 Kyoto spots →", "href": "posts/kyoto-7-best-things-2026.html"}, "sponsored": false}, {"pill": "act", "title": "Free Kyoto temple circuit", "meta": "Fushimi Inari + Arashiyama Bamboo Grove + Ninenzaka = ¥0", "tip": "Only two headline sights charge admission (¥500 each) — a full walking day of Kyoto's classics costs nothing.", "link": {"label": "Add a Kyoto day tour on Klook →", "href": "https://klook.tpx.lu/HrZ2tep4"}, "sponsored": true}], "mid": [{"pill": "stay", "title": "Business hotel near Kyoto Station or Karasuma", "meta": "Est. $50–65 pp / night (twin split)", "tip": "A twin room for two runs about ¥11,000–20,000 per night → ~¥8,900 pp, which sits in Kyoto's ¥400 lodging-tax bracket.", "link": null, "sponsored": false}, {"pill": "spot", "title": "Kiyomizu-dera", "meta": "¥500 adult / ¥200 student · 6:00–18:00", "tip": "Opens at 6:00 AM daily — arrive 6:00–8:00 AM, then walk downhill through Sannenzaka and Ninenzaka to Yasaka Pagoda.", "link": {"label": "Read the Kyoto guide →", "href": "posts/kyoto-7-best-things-2026.html"}, "sponsored": false}, {"pill": "food", "title": "Nishiki Market breakfast + teishoku lunch", "meta": "Snacks ¥200–600 · teishoku lunch ~¥1,000–1,500", "tip": "Graze Nishiki Market from 9:00–10:30 AM, then sit down for a lunch set — this style budgets ~$40/day for food.", "link": {"label": "Nishiki Market details →", "href": "posts/kyoto-7-best-things-2026.html"}, "sponsored": false}, {"pill": "act", "title": "Kiyomizu-dera + Kinkaku-ji", "meta": "¥500 + ¥500 = ¥1,000 total per person", "tip": "The only two paid headline sights. Do one at opening and the other after 3:30 PM to dodge the tour buses.", "link": {"label": "Book Kyoto tours & passes on Klook →", "href": "https://klook.tpx.lu/HrZ2tep4"}, "sponsored": true}], "comfort": [{"pill": "stay", "title": "Ryokan or 4★ hotel in Higashiyama", "meta": "Est. $125–140 pp / night (¥20,000+ pp)", "tip": "Rooms at ¥20,000+ per person/night move Kyoto's lodging tax to ¥1,000; ¥50,000+ rooms pay ¥4,000 and up.", "link": null, "sponsored": false}, {"pill": "spot", "title": "Kinkaku-ji (Golden Pavilion)", "meta": "¥500 adult / ¥300 student · 9:00–17:00", "tip": "Gate tickets only — go at 9:00 AM sharp or after 3:30 PM. Pair it with the Tenryu-ji garden (¥500) in Arashiyama.", "link": {"label": "Read the Kyoto guide →", "href": "posts/kyoto-7-best-things-2026.html"}, "sponsored": false}, {"pill": "food", "title": "Nishiki Market → Pontocho Alley dinner", "meta": "Market snacks ¥200–600 · izakaya dinner ¥3,000–5,000+ pp", "tip": "After dinner, buy a drink from a convenience store and sit on the Kamo River bank — the locals' evening hang-out.", "link": {"label": "Pontocho & Kamogawa tips →", "href": "posts/kyoto-7-best-things-2026.html"}, "sponsored": false}, {"pill": "act", "title": "Tenryu-ji garden + private Kyoto day guide", "meta": "Garden ¥500 · private guide booked via Klook", "tip": "Pair Kinkaku-ji with the Tenryu-ji garden (¥500, 8:30 AM–5:00 PM) — the bamboo grove next door is free at dawn.", "link": {"label": "Compare Kyoto private tours on Klook →", "href": "https://klook.tpx.lu/HrZ2tep4"}, "sponsored": true}]}}, {"id": "tokyo", "label": "Tokyo", "note": "Big-city metro · 3% hotel tax from Apr 1, 2027", "tax": "tokyo", "tip": "From April 1, 2027 Tokyo's hotel tax is 3% of the room rate (exempt under ¥13,000 per person/night). A metro 24-hour pass is ¥800; single rides ¥170–310.", "recs": {"budget": [{"pill": "stay", "title": "Capsule hotel or hostel in Shinjuku / Ueno", "meta": "Est. ¥3,500–6,000 pp / night (~$28–34)", "tip": "Hostel dorms ¥3,000–4,500, capsules ¥3,500–6,000. Stay within a short walk of a JR or metro station.", "link": null, "sponsored": false}, {"pill": "spot", "title": "Tokyo Metro 24-hour pass", "meta": "¥800 · unlimited metro rides", "tip": "Single rides cost ¥170–310 — the pass pays off at about four rides a day. Haneda monorail is ¥500.", "link": {"label": "Japan tax-free rules 2026 →", "href": "posts/japan-tax-free-2026.html"}, "sponsored": false}, {"pill": "food", "title": "Konbini breakfast + ramen lunch + standing noodles", "meta": "Konbini meal ¥500–900 · ramen ¥800–1,200", "tip": "A konbini onigiri-and-bento breakfast, a ramen lunch and a cheap dinner keeps food near ¥3,000–4,000 a day.", "link": null, "sponsored": false}, {"pill": "act", "title": "Airport transfer + day-trip tickets on Klook", "meta": "Haneda monorail ¥500 · Narita Express ¥3,070 one way", "tip": "Compare airport transfers, rail passes and day tours on Klook — Tokyo's best free sights cost nothing.", "link": {"label": "Compare Tokyo passes & transfers on Klook →", "href": "https://klook.tpx.lu/HrZ2tep4"}, "sponsored": true}], "mid": [{"pill": "stay", "title": "Business hotel (Toyoko Inn / APA) near a JR station", "meta": "Est. $50–65 pp / night (twin split)", "tip": "From Apr 1, 2027 Tokyo's hotel tax becomes 3% — a ¥8,900 pp/night room is still exempt (under ¥13,000).", "link": null, "sponsored": false}, {"pill": "spot", "title": "Tokyo–Kyoto Shinkansen day trip", "meta": "~¥14,000 one way (Hikari, ~2 h 20–40 min)", "tip": "Only add it if you have four spare days — otherwise keep it for a one-way transfer and do Kyoto on the way.", "link": {"label": "Kyoto 7 best things →", "href": "posts/kyoto-7-best-things-2026.html"}, "sponsored": false}, {"pill": "food", "title": "Teishoku lunch + izakaya dinner", "meta": "Teishoku lunch ¥1,000–1,500 · izakaya dinner ¥3,000–5,000 pp", "tip": "Department-store food halls (depachika) discount bento near closing time — an excellent, cheap dinner.", "link": null, "sponsored": false}, {"pill": "act", "title": "Tokyo Metro 24h pass + one paid attraction a day", "meta": "¥800 metro pass · budget ~$18/day for activities", "tip": "Combine the metro pass with one museum, observatory or temple garden per day to stay inside this tier.", "link": {"label": "Book Tokyo attractions on Klook →", "href": "https://klook.tpx.lu/HrZ2tep4"}, "sponsored": true}], "comfort": [{"pill": "stay", "title": "4★ hotel in Shinjuku, Ginza or Tokyo Station", "meta": "Est. $125–140 pp / night (¥20,000+ pp)", "tip": "A ¥21,000 pp/night room attracts about ¥630 per person, per night in Tokyo's new 3% hotel tax (from Apr 1, 2027).", "link": null, "sponsored": false}, {"pill": "spot", "title": "Tokyo–Kyoto Shinkansen, reserved seat", "meta": "~¥14,000 one way (base fare)", "tip": "Reserved seats sell out for cherry-blossom and autumn dates — book ahead and ride the Hikari (~2 h 40 min).", "link": {"label": "Japan Hotel Tax 2026–2027 →", "href": "posts/japan-hotel-tax-2026-2027.html"}, "sponsored": false}, {"pill": "food", "title": "Izakaya dinner with a drink", "meta": "Izakaya ¥3,000–5,000 pp · sushi counter ¥10,000+", "tip": "Order small plates to share — skewers, sashimi, a beer — then finish the night with a bowl of ramen.", "link": null, "sponsored": false}, {"pill": "act", "title": "Private day tour or skip-the-line tickets", "meta": "Private guide / timed tickets via Klook", "tip": "Skip the hotel concierge markup — compare a private guide or timed ticket on Klook before you fly.", "link": {"label": "See Tokyo tours on Klook →", "href": "https://klook.tpx.lu/HrZ2tep4"}, "sponsored": true}]}}], "costs": {"budget": {"stay": 30, "food": 20, "transport": 7, "act": 8, "sim": 7}, "mid": {"stay": 55, "food": 40, "transport": 14, "act": 18, "sim": 13}, "comfort": {"stay": 130, "food": 70, "transport": 25, "act": 40, "sim": 24}}}, {"id": "bali", "flag": "🇮🇩", "name": "Indonesia", "sub": "Bali", "guides": [{"label": "5 Insane Views & Pools in Bali", "href": "posts/bali-5-views-pools-2026.html"}], "variants": [{"id": "ubud", "label": "Bali · Ubud", "note": "Rice terraces, temples & cool highlands", "tax": "bali", "tip": "Bali's IDR 150,000 tourist levy is paid once per trip on the official Love Bali portal. Tegallalang is IDR 25,000 cash — go 7:00–9:00 AM; Cretya Ubud's IDR 220,000 first-drink charge includes pool access and one drink.", "recs": {"budget": [{"pill": "stay", "title": "Guesthouse or homestay in Ubud / Canggu", "meta": "Est. $12–16 pp / night (IDR 150k–390k)", "tip": "Fan room or simple double runs IDR 150,000–390,000; Ubud homestays often include breakfast.", "link": null, "sponsored": false}, {"pill": "spot", "title": "Tegallalang Rice Terrace", "meta": "IDR 25,000 pp · cash only · ~7:00–18:00", "tip": "Pay at the official booth (not touts) — go 7:00–9:00 AM before the buses and heat.", "link": {"label": "Read the Bali guide →", "href": "posts/bali-5-views-pools-2026.html"}, "sponsored": false}, {"pill": "food", "title": "Warung meals (nasi campur)", "meta": "IDR 25,000–50,000 per plate (~$1.50–3)", "tip": "Three warung meals a day lands around $9; fruit juice at a warung is IDR 10,000–20,000.", "link": {"label": "Bali prices & hours →", "href": "posts/bali-5-views-pools-2026.html"}, "sponsored": false}, {"pill": "act", "title": "Uluwatu Temple at sunset", "meta": "IDR 60,000 foreign adult · 7:00–19:00", "tip": "A sarong is lent free — come 16:30–18:30, and watch the macaques because they grab anything shiny.", "link": {"label": "Add a Bali day tour on Klook →", "href": "https://klook.tpx.lu/HrZ2tep4"}, "sponsored": true}], "mid": [{"pill": "stay", "title": "Hotel with a pool (Ubud / Seminyak)", "meta": "Est. $31–45 pp / night", "tip": "3★ hotel with pool IDR 800,000–1,200,000 per room; guesthouses with AC IDR 400,000–800,000.", "link": null, "sponsored": false}, {"pill": "spot", "title": "Cretya Ubud (Alas Harum)", "meta": "IDR 220,000 first-drink charge (18+)", "tip": "The charge includes pool access + one first drink + Alas Harum grounds. Weekday mornings are calmest.", "link": {"label": "Read the Bali guide →", "href": "posts/bali-5-views-pools-2026.html"}, "sponsored": false}, {"pill": "food", "title": "Warung breakfast + one restaurant meal", "meta": "Mid-range restaurant meal IDR 80,000–150,000", "tip": "One warung breakfast, a casual lunch and a restaurant dinner keeps food near $18 a day.", "link": {"label": "Bali views & pool prices →", "href": "posts/bali-5-views-pools-2026.html"}, "sponsored": false}, {"pill": "act", "title": "Kelingking Beach, Nusa Penida", "meta": "IDR 25,000 adult (cashless) + IDR 25,000 island levy", "tip": "Book the fast boat from Sanur (30–45 min) early and arrive before 9:00 AM for clear water and no queue.", "link": {"label": "Book Nusa Penida tours on Klook →", "href": "https://klook.tpx.lu/HrZ2tep4"}, "sponsored": true}], "comfort": [{"pill": "stay", "title": "Private pool villa (Canggu, Ubud or Uluwatu)", "meta": "Est. $90–130 pp / night", "tip": "1-bedroom private pool villas run IDR 1.5–3.5M per night; rates jump 30–50% in Jul–Aug and over Christmas.", "link": null, "sponsored": false}, {"pill": "spot", "title": "Ulun Danu Beratan Temple", "meta": "IDR 100,000 foreign adult (from Jul 1, 2026)", "tip": "Lake temple in Bedugul, 1.5–2 h from Ubud — arrive 7:00–9:00 AM for the lake mist before the tour buses.", "link": {"label": "Read the Bali guide →", "href": "posts/bali-5-views-pools-2026.html"}, "sponsored": false}, {"pill": "food", "title": "Café brunch + seafood dinner", "meta": "Café brunch IDR 120,000–180,000 · beach seafood dinner IDR 250,000–500,000", "tip": "Canggu and Seminyak cafés charge IDR 120,000–180,000 for a dish plus coffee — book beach seafood tables ahead.", "link": null, "sponsored": false}, {"pill": "act", "title": "Uluwatu Temple + Kecak dance", "meta": "Uluwatu IDR 60,000 + Kecak IDR 150,000", "tip": "Kecak runs 18:00–19:00 daily on the open-air cliff stage — arrive early in peak season, it sells out.", "link": {"label": "Book Uluwatu & Kecak tickets on Klook →", "href": "https://klook.tpx.lu/HrZ2tep4"}, "sponsored": true}]}}, {"id": "canggu", "label": "Bali · Canggu", "note": "Cafés, surf & beach clubs", "tax": "bali", "tip": "Bali's IDR 150,000 tourist levy is paid once per trip on the official Love Bali portal. Warung plates cost IDR 25,000–50,000 and Uluwatu Temple (IDR 60,000) is about an hour south.", "recs": {"budget": [{"pill": "stay", "title": "Guesthouse or homestay in Ubud / Canggu", "meta": "Est. $12–16 pp / night (IDR 150k–390k)", "tip": "Fan room or simple double runs IDR 150,000–390,000; Ubud homestays often include breakfast.", "link": null, "sponsored": false}, {"pill": "spot", "title": "Tegallalang Rice Terrace", "meta": "IDR 25,000 pp · cash only · ~7:00–18:00", "tip": "Pay at the official booth (not touts) — go 7:00–9:00 AM before the buses and heat.", "link": {"label": "Read the Bali guide →", "href": "posts/bali-5-views-pools-2026.html"}, "sponsored": false}, {"pill": "food", "title": "Warung meals (nasi campur)", "meta": "IDR 25,000–50,000 per plate (~$1.50–3)", "tip": "Three warung meals a day lands around $9; fruit juice at a warung is IDR 10,000–20,000.", "link": {"label": "Bali prices & hours →", "href": "posts/bali-5-views-pools-2026.html"}, "sponsored": false}, {"pill": "act", "title": "Uluwatu Temple at sunset", "meta": "IDR 60,000 foreign adult · 7:00–19:00", "tip": "A sarong is lent free — come 16:30–18:30, and watch the macaques because they grab anything shiny.", "link": {"label": "Add a Bali day tour on Klook →", "href": "https://klook.tpx.lu/HrZ2tep4"}, "sponsored": true}], "mid": [{"pill": "stay", "title": "Hotel with a pool (Ubud / Seminyak)", "meta": "Est. $31–45 pp / night", "tip": "3★ hotel with pool IDR 800,000–1,200,000 per room; guesthouses with AC IDR 400,000–800,000.", "link": null, "sponsored": false}, {"pill": "spot", "title": "Cretya Ubud (Alas Harum)", "meta": "IDR 220,000 first-drink charge (18+)", "tip": "The charge includes pool access + one first drink + Alas Harum grounds. Weekday mornings are calmest.", "link": {"label": "Read the Bali guide →", "href": "posts/bali-5-views-pools-2026.html"}, "sponsored": false}, {"pill": "food", "title": "Warung breakfast + one restaurant meal", "meta": "Mid-range restaurant meal IDR 80,000–150,000", "tip": "One warung breakfast, a casual lunch and a restaurant dinner keeps food near $18 a day.", "link": {"label": "Bali views & pool prices →", "href": "posts/bali-5-views-pools-2026.html"}, "sponsored": false}, {"pill": "act", "title": "Kelingking Beach, Nusa Penida", "meta": "IDR 25,000 adult (cashless) + IDR 25,000 island levy", "tip": "Book the fast boat from Sanur (30–45 min) early and arrive before 9:00 AM for clear water and no queue.", "link": {"label": "Book Nusa Penida tours on Klook →", "href": "https://klook.tpx.lu/HrZ2tep4"}, "sponsored": true}], "comfort": [{"pill": "stay", "title": "Private pool villa (Canggu, Ubud or Uluwatu)", "meta": "Est. $90–130 pp / night", "tip": "1-bedroom private pool villas run IDR 1.5–3.5M per night; rates jump 30–50% in Jul–Aug and over Christmas.", "link": null, "sponsored": false}, {"pill": "spot", "title": "Ulun Danu Beratan Temple", "meta": "IDR 100,000 foreign adult (from Jul 1, 2026)", "tip": "Lake temple in Bedugul, 1.5–2 h from Ubud — arrive 7:00–9:00 AM for the lake mist before the tour buses.", "link": {"label": "Read the Bali guide →", "href": "posts/bali-5-views-pools-2026.html"}, "sponsored": false}, {"pill": "food", "title": "Café brunch + seafood dinner", "meta": "Café brunch IDR 120,000–180,000 · beach seafood dinner IDR 250,000–500,000", "tip": "Canggu and Seminyak cafés charge IDR 120,000–180,000 for a dish plus coffee — book beach seafood tables ahead.", "link": null, "sponsored": false}, {"pill": "act", "title": "Uluwatu Temple + Kecak dance", "meta": "Uluwatu IDR 60,000 + Kecak IDR 150,000", "tip": "Kecak runs 18:00–19:00 daily on the open-air cliff stage — arrive early in peak season, it sells out.", "link": {"label": "Book Uluwatu & Kecak tickets on Klook →", "href": "https://klook.tpx.lu/HrZ2tep4"}, "sponsored": true}]}}, {"id": "uluwatu", "label": "Bali · Uluwatu", "note": "Cliff temple, sunsets & surf", "tax": "bali", "tip": "Uluwatu Temple is IDR 60,000 for foreign adults (16:30–18:30 for sunset); the Kecak dance is a separate IDR 150,000. The IDR 150,000 Bali levy is paid once per trip.", "recs": {"budget": [{"pill": "stay", "title": "Guesthouse or homestay in Ubud / Canggu", "meta": "Est. $12–16 pp / night (IDR 150k–390k)", "tip": "Fan room or simple double runs IDR 150,000–390,000; Ubud homestays often include breakfast.", "link": null, "sponsored": false}, {"pill": "spot", "title": "Tegallalang Rice Terrace", "meta": "IDR 25,000 pp · cash only · ~7:00–18:00", "tip": "Pay at the official booth (not touts) — go 7:00–9:00 AM before the buses and heat.", "link": {"label": "Read the Bali guide →", "href": "posts/bali-5-views-pools-2026.html"}, "sponsored": false}, {"pill": "food", "title": "Warung meals (nasi campur)", "meta": "IDR 25,000–50,000 per plate (~$1.50–3)", "tip": "Three warung meals a day lands around $9; fruit juice at a warung is IDR 10,000–20,000.", "link": {"label": "Bali prices & hours →", "href": "posts/bali-5-views-pools-2026.html"}, "sponsored": false}, {"pill": "act", "title": "Uluwatu Temple at sunset", "meta": "IDR 60,000 foreign adult · 7:00–19:00", "tip": "A sarong is lent free — come 16:30–18:30, and watch the macaques because they grab anything shiny.", "link": {"label": "Add a Bali day tour on Klook →", "href": "https://klook.tpx.lu/HrZ2tep4"}, "sponsored": true}], "mid": [{"pill": "stay", "title": "Hotel with a pool (Ubud / Seminyak)", "meta": "Est. $31–45 pp / night", "tip": "3★ hotel with pool IDR 800,000–1,200,000 per room; guesthouses with AC IDR 400,000–800,000.", "link": null, "sponsored": false}, {"pill": "spot", "title": "Cretya Ubud (Alas Harum)", "meta": "IDR 220,000 first-drink charge (18+)", "tip": "The charge includes pool access + one first drink + Alas Harum grounds. Weekday mornings are calmest.", "link": {"label": "Read the Bali guide →", "href": "posts/bali-5-views-pools-2026.html"}, "sponsored": false}, {"pill": "food", "title": "Warung breakfast + one restaurant meal", "meta": "Mid-range restaurant meal IDR 80,000–150,000", "tip": "One warung breakfast, a casual lunch and a restaurant dinner keeps food near $18 a day.", "link": {"label": "Bali views & pool prices →", "href": "posts/bali-5-views-pools-2026.html"}, "sponsored": false}, {"pill": "act", "title": "Kelingking Beach, Nusa Penida", "meta": "IDR 25,000 adult (cashless) + IDR 25,000 island levy", "tip": "Book the fast boat from Sanur (30–45 min) early and arrive before 9:00 AM for clear water and no queue.", "link": {"label": "Book Nusa Penida tours on Klook →", "href": "https://klook.tpx.lu/HrZ2tep4"}, "sponsored": true}], "comfort": [{"pill": "stay", "title": "Private pool villa (Canggu, Ubud or Uluwatu)", "meta": "Est. $90–130 pp / night", "tip": "1-bedroom private pool villas run IDR 1.5–3.5M per night; rates jump 30–50% in Jul–Aug and over Christmas.", "link": null, "sponsored": false}, {"pill": "spot", "title": "Ulun Danu Beratan Temple", "meta": "IDR 100,000 foreign adult (from Jul 1, 2026)", "tip": "Lake temple in Bedugul, 1.5–2 h from Ubud — arrive 7:00–9:00 AM for the lake mist before the tour buses.", "link": {"label": "Read the Bali guide →", "href": "posts/bali-5-views-pools-2026.html"}, "sponsored": false}, {"pill": "food", "title": "Café brunch + seafood dinner", "meta": "Café brunch IDR 120,000–180,000 · beach seafood dinner IDR 250,000–500,000", "tip": "Canggu and Seminyak cafés charge IDR 120,000–180,000 for a dish plus coffee — book beach seafood tables ahead.", "link": null, "sponsored": false}, {"pill": "act", "title": "Uluwatu Temple + Kecak dance", "meta": "Uluwatu IDR 60,000 + Kecak IDR 150,000", "tip": "Kecak runs 18:00–19:00 daily on the open-air cliff stage — arrive early in peak season, it sells out.", "link": {"label": "Book Uluwatu & Kecak tickets on Klook →", "href": "https://klook.tpx.lu/HrZ2tep4"}, "sponsored": true}]}}], "costs": {"budget": {"stay": 12, "food": 9, "transport": 5, "act": 6, "sim": 6}, "mid": {"stay": 35, "food": 18, "transport": 12, "act": 18, "sim": 11}, "comfort": {"stay": 90, "food": 35, "transport": 25, "act": 35, "sim": 20}}}, {"id": "singapore", "flag": "🇸🇬", "name": "Singapore", "sub": "Marina Bay", "guides": [{"label": "Singapore After Dark: 5 Night Spots", "href": "posts/singapore-night-spots-2026.html"}], "variants": [{"id": "sg", "label": "Singapore", "note": "Marina Bay, hawker centres & free night shows", "tax": "none", "taxNote": "No separate tourist tax — 9% GST + 10% service charge are usually already included in listed prices.", "tip": "Three of the best nights are free — Garden Rhapsody (7:45 & 8:45pm), Spectra and Clarke Quay. Hawker meals cost S$4–8; MRT rides S$1.30–2.60 with a contactless card.", "recs": {"budget": [{"pill": "stay", "title": "Hostel dorm in Little India / Chinatown / Bugis", "meta": "Est. S$30–45 pp / night (~$23–35)", "tip": "Capsule beds run S$45–80; private hotel rooms start around S$100–170 incl. taxes. Most booking sites include the 10% service + 9% GST.", "link": null, "sponsored": false}, {"pill": "spot", "title": "Gardens by the Bay — Garden Rhapsody", "meta": "FREE · 7:45pm & 8:45pm daily", "tip": "Arrive 7:20pm for the 7:45pm show and lie down under a Supertree — the lights switch off at 11:30pm.", "link": {"label": "Read the Singapore guide →", "href": "posts/singapore-night-spots-2026.html"}, "sponsored": false}, {"pill": "food", "title": "Satay Street @ Lau Pa Sat", "meta": "S$0.60–1.20 a stick · ~10-stick minimum", "tip": "10 sticks ≈ S$6–12; Best Satay No. 7 & 8 Set A (S$31.20) feeds three. Go 7:30–9:00pm.", "link": {"label": "Singapore night guide →", "href": "posts/singapore-night-spots-2026.html"}, "sponsored": false}, {"pill": "act", "title": "Spectra + Clarke Quay free night", "meta": "FREE · Spectra Sun–Thu 8 & 9pm · Fri–Sat 8, 9 & 10pm", "tip": "Spectra at Event Plaza (no ticket, arrive 10–15 min early), then walk the Clarke Quay riverside for S$0.", "link": {"label": "Add a Singapore tour on Klook →", "href": "https://klook.tpx.lu/HrZ2tep4"}, "sponsored": true}], "mid": [{"pill": "stay", "title": "3★ or boutique hotel (Bugis / Little India)", "meta": "Est. $55–70 pp / night", "tip": "A good shophouse boutique hotel runs S$180–320 per room; budget chains (Hotel 81, Ibis Budget) S$100–170 with taxes.", "link": null, "sponsored": false}, {"pill": "spot", "title": "SkyPark Observation Deck, Level 56", "meta": "S$39 peak · S$35 non-peak (adult)", "tip": "Go 6:30–7:30pm for dusk, then catch the 8pm Spectra from above. From 1 Jan 2027 open 9am–11pm daily.", "link": {"label": "Read the Singapore guide →", "href": "posts/singapore-night-spots-2026.html"}, "sponsored": false}, {"pill": "food", "title": "Hawker lunch + casual restaurant dinner", "meta": "Hawker S$4–8 a plate · casual restaurant S$20–40 pp", "tip": "Restaurants add 10% service + 9% GST — 'nett' on the menu means tax is included.", "link": null, "sponsored": false}, {"pill": "act", "title": "SkyPark → Garden Rhapsody → Spectra route", "meta": "S$39 SkyPark + S$0 shows", "tip": "SkyPark 6:30pm, Garden Rhapsody 7:45pm, then MRT to Bayfront for Spectra at 9pm — one paid ticket, three shows.", "link": {"label": "Book Singapore attraction tickets on Klook →", "href": "https://klook.tpx.lu/HrZ2tep4"}, "sponsored": true}], "comfort": [{"pill": "stay", "title": "5★ hotel on Orchard Road or Marina Bay", "meta": "Est. S$350–650 per room / night (~$140–170 pp)", "tip": "Marina Bay Sands starts around S$600–700 midweek and passes S$1,000 on event weekends — book early.", "link": null, "sponsored": false}, {"pill": "spot", "title": "Supertree Grove + OCBC Skyway / Supertree Observatory", "meta": "Grove free · Skyway & Observatory ticketed separately", "tip": "Watch Garden Rhapsody from under the Supertrees, then climb the Skyway or Observatory for the skyline.", "link": {"label": "Read the Singapore guide →", "href": "posts/singapore-night-spots-2026.html"}, "sponsored": false}, {"pill": "food", "title": "Restaurant dinner with a drink", "meta": "Mid-range dinner S$60–100 pp · chilli crab S$120–180 for two", "tip": "Chilli crab is priced by weight (about S$100–130 per kg) — Jumbo and Long Beach on the East Coast are the classics.", "link": null, "sponsored": false}, {"pill": "act", "title": "SkyPark at dusk + bumboat ride from Clarke Quay", "meta": "SkyPark S$39 peak · riverside drinks S$15–25 each", "tip": "Book a timed SkyPark ticket online; a ~40-minute bumboat from the Clarke Quay jetty is the one paid ride worth it.", "link": {"label": "Compare Singapore night tours on Klook →", "href": "https://klook.tpx.lu/HrZ2tep4"}, "sponsored": true}]}}], "costs": {"budget": {"stay": 28, "food": 14, "transport": 5, "act": 5, "sim": 7}, "mid": {"stay": 65, "food": 32, "transport": 12, "act": 25, "sim": 12}, "comfort": {"stay": 150, "food": 70, "transport": 30, "act": 55, "sim": 22}}}, {"id": "thailand", "flag": "🇹🇭", "name": "Thailand", "sub": "Bangkok", "guides": [{"label": "Bangkok on $15: 3 Iconic Stops", "href": "posts/bangkok-15-dollar-day-guide-2026.html"}], "variants": [{"id": "bkk", "label": "Bangkok", "note": "Temples, Yaowarat street food & Chatuchak", "tax": "none", "taxNote": "No separate tourist tax — 7% VAT is usually already included in listed prices.", "tip": "Yaowarat street food runs 40–80 THB a dish; Wat Arun is 200 THB — cross from Tha Tien pier on the 5–6 THB public ferry, not a private boat.", "recs": {"budget": [{"pill": "stay", "title": "Hostel or budget guesthouse near a BTS/MRT station", "meta": "Est. $12–16 pp / night", "tip": "Dorm beds and private fan rooms cluster around Khaosan and the BTS line — stay near a station to cut taxi costs.", "link": null, "sponsored": false}, {"pill": "spot", "title": "Wat Arun (Temple of Dawn)", "meta": "200 THB (~$6) · 8:00 AM–6:00 PM", "tip": "Cross from Tha Tien pier on the 5–6 THB public ferry, not a private boat — and ignore anyone saying the temple is closed today.", "link": {"label": "Read the Bangkok guide →", "href": "posts/bangkok-15-dollar-day-guide-2026.html"}, "sponsored": false}, {"pill": "food", "title": "Yaowarat Road (Chinatown) street food", "meta": "40–80 THB (~$1–2) per dish · 5:00 PM–midnight", "tip": "Bring small notes, skip Monday nights (fewer stalls) and follow the lines of locals. Take the MRT to Wat Mangkon.", "link": {"label": "Bangkok on $15 a day →", "href": "posts/bangkok-15-dollar-day-guide-2026.html"}, "sponsored": false}, {"pill": "act", "title": "Chatuchak Weekend Market", "meta": "FREE entry · Sat–Sun 9:00 AM–6:00 PM", "tip": "MRT Kamphaeng Phet Exit 2 — arrive by 9 AM to beat the heat. Weekdays are plants only.", "link": {"label": "Add a Bangkok tour on Klook →", "href": "https://klook.tpx.lu/HrZ2tep4"}, "sponsored": true}], "mid": [{"pill": "stay", "title": "3★ hotel near BTS Asok / Silom", "meta": "Est. $35–45 pp / night", "tip": "Twin rooms with a pool and breakfast are the sweet spot — the BTS and MRT keep daily transport around $9.", "link": null, "sponsored": false}, {"pill": "spot", "title": "Wat Arun + Tha Tien pier crossing", "meta": "200 THB entry · 5–6 THB ferry", "tip": "Come in the late afternoon for river light, then ferry back and take the MRT to Yaowarat for dinner.", "link": {"label": "Read the Bangkok guide →", "href": "posts/bangkok-15-dollar-day-guide-2026.html"}, "sponsored": false}, {"pill": "food", "title": "Yaowarat street-food dinner + market snacks", "meta": "Street dish 40–80 THB · sit-down dinner ~$8–12 pp", "tip": "Start with a few street dishes on Yaowarat and finish with one sit-down Thai dinner with a drink.", "link": {"label": "Yaowarat food tips →", "href": "posts/bangkok-15-dollar-day-guide-2026.html"}, "sponsored": false}, {"pill": "act", "title": "Chatuchak + Wat Arun + river ferry day", "meta": "200 THB entry + free market + 5–6 THB ferry", "tip": "Do Chatuchak at 9 AM on Saturday, Wat Arun in golden hour and Yaowarat after dark — all for under $10 in tickets.", "link": {"label": "Book Bangkok day tours on Klook →", "href": "https://klook.tpx.lu/HrZ2tep4"}, "sponsored": true}], "comfort": [{"pill": "stay", "title": "4★ riverside or Sukhumvit hotel", "meta": "Est. $90–110 pp / night", "tip": "Riverside pool hotels often run free shuttle boats — check whether breakfast and the airport transfer are included.", "link": null, "sponsored": false}, {"pill": "spot", "title": "Wat Arun at golden hour", "meta": "200 THB entry", "tip": "Cross from Tha Tien on the public ferry at sunset — private long-tail boats from the pier cost many times more.", "link": {"label": "Read the Bangkok guide →", "href": "posts/bangkok-15-dollar-day-guide-2026.html"}, "sponsored": false}, {"pill": "food", "title": "Yaowarat street-food crawl + riverside dinner", "meta": "Street dishes 40–80 THB · riverside table ~$20–30 pp", "tip": "Dishes stay 40–80 THB even on a full crawl — spend the difference on a riverside table with a view.", "link": {"label": "Bangkok food guide →", "href": "posts/bangkok-15-dollar-day-guide-2026.html"}, "sponsored": false}, {"pill": "act", "title": "Guided day tour or airport transfer", "meta": "Private guide / transfer via Klook", "tip": "Skip the private-boat touts at the pier — compare a guided day tour or airport transfer on Klook first.", "link": {"label": "Compare Bangkok tours & transfers on Klook →", "href": "https://klook.tpx.lu/HrZ2tep4"}, "sponsored": true}]}}], "costs": {"budget": {"stay": 14, "food": 10, "transport": 4, "act": 6, "sim": 5}, "mid": {"stay": 40, "food": 22, "transport": 9, "act": 16, "sim": 10}, "comfort": {"stay": 95, "food": 45, "transport": 20, "act": 35, "sim": 18}}}, {"id": "korea", "flag": "🇰🇷", "name": "South Korea", "sub": "Seoul", "guides": [{"label": "3 Free & Local Spots in Seoul", "href": "posts/seoul-free-local-spots-guide-2026.html"}, {"label": "K-ETA 2027 Exemption (22 Countries)", "href": "posts/korea-k-eta-2027.html"}], "variants": [{"id": "seoul", "label": "Seoul", "note": "Free fortress walls, hanok alleys & museums", "tax": "none", "taxNote": "No separate city tourist tax — 10% VAT is usually already included in listed prices.", "tip": "Naksan Park, the National Museum of Korea and Ikseon-dong are all free — skip paid observation decks. K-ETA is exempt for 22 countries through Dec 31, 2027.", "recs": {"budget": [{"pill": "stay", "title": "Guesthouse or hostel near Hongdae / Seoul Station", "meta": "Est. $20–25 pp / night", "tip": "Dorm beds and guesthouse rooms on major subway lines keep both lodging and transport cheap.", "link": null, "sponsored": false}, {"pill": "spot", "title": "Naksan Park (Free 24/7)", "meta": "FREE · open 24 hours", "tip": "Walk the ancient fortress wall 30 minutes before sunset for skyline views with no ticket line.", "link": {"label": "Read the Seoul guide →", "href": "posts/seoul-free-local-spots-guide-2026.html"}, "sponsored": false}, {"pill": "food", "title": "Street stalls & bunsik (budget meals)", "meta": "Est. ₩5,000–9,000 per meal (~$4–7)", "tip": "Gimbap, tteokbokki and a convenience-store lunch keep Seoul food near $16 a day.", "link": {"label": "Seoul free spots guide →", "href": "posts/seoul-free-local-spots-guide-2026.html"}, "sponsored": false}, {"pill": "act", "title": "National Museum of Korea", "meta": "FREE permanent galleries · Wed & Sat till 9 PM", "tip": "Closed Jan 1, Lunar New Year, Chuseok & select first Mondays — check official hours before you go.", "link": {"label": "Add a Seoul tour on Klook →", "href": "https://klook.tpx.lu/HrZ2tep4"}, "sponsored": true}], "mid": [{"pill": "stay", "title": "3★ hotel near Myeongdong / Jongno / Hongdae", "meta": "Est. $50–60 pp / night", "tip": "A clean twin room within a 5-minute walk of a subway line — check whether breakfast is included.", "link": null, "sponsored": false}, {"pill": "spot", "title": "Ikseon-dong Hanok Village", "meta": "FREE · ~10:00 AM–9:00 PM", "tip": "1920s courtyard hanok alleys packed with indie cafés and craft shops — go around 10 AM on a weekday.", "link": {"label": "Read the Seoul guide →", "href": "posts/seoul-free-local-spots-guide-2026.html"}, "sponsored": false}, {"pill": "food", "title": "Café stop + Korean BBQ dinner", "meta": "Est. $25–35 food / day", "tip": "One hanok café stop plus a dinner of BBQ or stew keeps food around $32 a day in this tier.", "link": {"label": "Seoul spots & tips →", "href": "posts/seoul-free-local-spots-guide-2026.html"}, "sponsored": false}, {"pill": "act", "title": "Naksan Park + National Museum + Ikseon-dong day", "meta": "All FREE · ₩0 in tickets", "tip": "Chain all three free spots on one subway day — the only cost is the T-money ride. K-ETA is exempt for 22 countries through 2027.", "link": {"label": "Book Seoul tours & passes on Klook →", "href": "https://klook.tpx.lu/HrZ2tep4"}, "sponsored": true}], "comfort": [{"pill": "stay", "title": "4★ hotel in Myeongdong / Gangnam", "meta": "Est. $110–130 pp / night", "tip": "Central 4★ rooms with airport limousine bus stops nearby — compare breakfast-included rates.", "link": null, "sponsored": false}, {"pill": "spot", "title": "Naksan Park sunset walk", "meta": "FREE · open 24 hours", "tip": "The fortress-wall path is free and quiet on weekday evenings; arrive 30 minutes before sunset for the best light.", "link": {"label": "Read the Seoul guide →", "href": "posts/seoul-free-local-spots-guide-2026.html"}, "sponsored": false}, {"pill": "food", "title": "Splurge dinner in Cheongdam / Hannam", "meta": "Est. $60–100 pp", "tip": "Seoul's upscale dining districts are a short taxi ride from Gangnam — reserve ahead for weekend tables.", "link": null, "sponsored": false}, {"pill": "act", "title": "Private guide or day tour (DMZ, palaces, K-culture)", "meta": "Guided day tour via Klook", "tip": "Book a guided day tour or Seoul pass on Klook; entry to the three free spots above stays ₩0.", "link": {"label": "Compare Seoul day tours on Klook →", "href": "https://klook.tpx.lu/HrZ2tep4"}, "sponsored": true}]}}], "costs": {"budget": {"stay": 22, "food": 16, "transport": 6, "act": 6, "sim": 8}, "mid": {"stay": 55, "food": 32, "transport": 11, "act": 18, "sim": 14}, "comfort": {"stay": 120, "food": 60, "transport": 22, "act": 40, "sim": 25}}}, {"id": "taiwan", "flag": "🇹🇼", "name": "Taiwan", "sub": "Taipei", "guides": [{"label": "1 Night in Taipei: 3 Night Markets Compared", "href": "posts/taipei-night-markets-2026.html"}], "variants": [{"id": "taipei", "label": "Taipei", "note": "Raohe, Ningxia & Shilin night markets", "tax": "none", "taxNote": "No separate tourist tax — 5% VAT is usually already included in listed prices.", "tip": "Most night-market snacks cost NT$50–150; Raohe's clay-oven pepper bun is NT$60–70. Arrive at 5:00 PM to beat the queue.", "recs": {"budget": [{"pill": "stay", "title": "Hostel or budget hotel near Taipei Main / Ximen", "meta": "Est. $18–22 pp / night", "tip": "Dorm beds and budget rooms cluster around Taipei Main Station and Ximen — walkable to the MRT.", "link": null, "sponsored": false}, {"pill": "spot", "title": "Raohe Street Night Market", "meta": "Pepper bun NT$60–70 · 5:00 PM–12:00 AM", "tip": "Songshan MRT Exit 1, 2–3 min walk. Arrive right at 5:00 PM for the clay-oven Fuzhou Black Pepper Bun.", "link": {"label": "Compare Taipei's night markets →", "href": "posts/taipei-night-markets-2026.html"}, "sponsored": false}, {"pill": "food", "title": "Shilin Night Market snacks", "meta": "NT$50–150 (~$1.50–4.70) per snack", "tip": "Jiantan MRT Exit 1, 4 min walk — the biggest market for food, games and clothes. Bring small TWD bills.", "link": {"label": "Read the Taipei guide →", "href": "posts/taipei-night-markets-2026.html"}, "sponsored": false}, {"pill": "act", "title": "Ningxia Night Market foodie crawl", "meta": "Oyster omelette NT$70–85 · taro balls NT$25–30", "tip": "Zhongshan Exit 5 (8 min walk) — fried taro balls often sell out by 9:30 PM.", "link": {"label": "Add a Taipei tour on Klook →", "href": "https://klook.tpx.lu/HrZ2tep4"}, "sponsored": true}], "mid": [{"pill": "stay", "title": "3★ hotel in Ximending / Zhongshan", "meta": "Est. $40–50 pp / night", "tip": "Boutique rooms near MRT Zhongshan or Ximen — tap a contactless card or EasyCard on the MRT and buses.", "link": null, "sponsored": false}, {"pill": "spot", "title": "Ningxia Night Market (foodie pick)", "meta": "Oyster omelette NT$70–85 · 5:00–11:30 PM", "tip": "Compact, Michelin-listed stalls near Zhongshan — the easiest market to eat well at without queueing long.", "link": {"label": "Night markets compared →", "href": "posts/taipei-night-markets-2026.html"}, "sponsored": false}, {"pill": "food", "title": "Raohe + Ningxia night-market dinner", "meta": "NT$50–150 per snack", "tip": "Pepper bun at Raohe, oyster omelette at Ningxia — a full market dinner for under NT$300.", "link": {"label": "Taipei night-market guide →", "href": "posts/taipei-night-markets-2026.html"}, "sponsored": false}, {"pill": "act", "title": "Two night markets on one MRT night", "meta": "Free entry · only pay for food", "tip": "Start at Raohe when it opens at 5 PM, then ride to Zhongshan for Ningxia — compare all three markets first.", "link": {"label": "Book Taipei tours & EasyCard on Klook →", "href": "https://klook.tpx.lu/HrZ2tep4"}, "sponsored": true}], "comfort": [{"pill": "stay", "title": "5★ hotel in Da'an / Xinyi", "meta": "Est. $90–110 pp / night", "tip": "Xinyi puts you beside Taipei 101 and Da'an has tree-lined streets — book a rate that includes breakfast.", "link": null, "sponsored": false}, {"pill": "spot", "title": "Shilin Night Market", "meta": "NT$50–150 snacks · 4:00 PM–12:00 AM", "tip": "Jiantan MRT Exit 1 (4 min walk) — the biggest market, best after dark for food, games and shopping.", "link": {"label": "Read the Taipei guide →", "href": "posts/taipei-night-markets-2026.html"}, "sponsored": false}, {"pill": "food", "title": "Night-market crawl + sit-down Taiwanese dinner", "meta": "Est. $45 food / day", "tip": "Mix night-market snacks with one sit-down Taiwanese dinner — the food budget in this tier is $45 a day.", "link": null, "sponsored": false}, {"pill": "act", "title": "Private driver or Taipei day tour", "meta": "Book on Klook", "tip": "Compare Klook for a private driver, airport transfer or EasyCard pass — the night markets above stay free.", "link": {"label": "Compare Taipei tours & transfers on Klook →", "href": "https://klook.tpx.lu/HrZ2tep4"}, "sponsored": true}]}}], "costs": {"budget": {"stay": 20, "food": 12, "transport": 4, "act": 4, "sim": 5}, "mid": {"stay": 45, "food": 24, "transport": 8, "act": 12, "sim": 10}, "comfort": {"stay": 100, "food": 45, "transport": 16, "act": 30, "sim": 18}}}, {"id": "philippines", "flag": "🇵🇭", "name": "Philippines", "sub": "El Nido", "guides": [{"label": "El Nido Island Hopping: Tour A vs B vs C", "href": "posts/el-nido-island-hopping-2026.html"}], "variants": [{"id": "elnido", "label": "El Nido", "note": "Bacuit Bay island hopping · Tour A / B / C", "tax": "elnido", "tip": "Tour A lists at PHP 1,500 but the real total is ~PHP 2,400–2,450 with the PHP 400 ETDF (valid 5 days), PHP 200 Big Lagoon fee and PHP 300–350 kayak.", "recs": {"budget": [{"pill": "stay", "title": "Guesthouse or hostel in El Nido town", "meta": "Est. $10–14 pp / night", "tip": "Town-centre fan rooms and dorms keep you walking distance from the pier and the tour offices.", "link": null, "sponsored": false}, {"pill": "spot", "title": "Tour B: Snake Island & Caves", "meta": "PHP 1,600 + PHP 400 ETDF ≈ PHP 2,000", "tip": "Zero lagoon fee and by far the fewest boats on the water — the best relaxed second- or third-day route.", "link": {"label": "Compare Tour A vs B vs C →", "href": "posts/el-nido-island-hopping-2026.html"}, "sponsored": false}, {"pill": "food", "title": "Town eateries & beach barbecue", "meta": "Est. $9 food / day", "tip": "Eat at town eateries away from the pier, and keep small notes for grill dinners on the beach.", "link": {"label": "Read the El Nido guide →", "href": "posts/el-nido-island-hopping-2026.html"}, "sponsored": false}, {"pill": "act", "title": "Land day: Nacpan Beach or Las Cabanas sunset", "meta": "Free to enter · skips a boat day", "tip": "Pace your trip — avoid three back-to-back bangka days. Land days save money and your stomach.", "link": {"label": "Add an El Nido tour on Klook →", "href": "https://klook.tpx.lu/HrZ2tep4"}, "sponsored": true}], "mid": [{"pill": "stay", "title": "Beachfront mid-range hotel in El Nido town", "meta": "Est. $26–34 pp / night", "tip": "Air-conditioned beachfront rooms near the pier — book early for December–April high season.", "link": null, "sponsored": false}, {"pill": "spot", "title": "Tour C: Hidden Beach & Matinloc Shrine", "meta": "PHP 1,700 + PHP 400 ETDF ≈ PHP 2,100–2,300", "tip": "Book it on Day 1 — the Coast Guard cancels Tour C first when wind or swell picks up. Optional shrine fee PHP 200.", "link": {"label": "Tour A vs B vs C prices →", "href": "posts/el-nido-island-hopping-2026.html"}, "sponsored": false}, {"pill": "food", "title": "Café breakfast + town dinner", "meta": "Est. $20 food / day", "tip": "Tours usually include a BBQ lunch — spend the budget on a good breakfast and a town dinner.", "link": {"label": "Read the El Nido guide →", "href": "posts/el-nido-island-hopping-2026.html"}, "sponsored": false}, {"pill": "act", "title": "Tour A: Big Lagoon & Secret Lagoon", "meta": "PHP 1,500 + PHP 400 ETDF + PHP 200 Big Lagoon + PHP 300–350 kayak", "tip": "Ask in writing whether the Big Lagoon permit and lunch are included — motorboats cannot enter the lagoon, so kayak is extra.", "link": {"label": "Book El Nido island hopping on Klook →", "href": "https://klook.tpx.lu/HrZ2tep4"}, "sponsored": true}], "comfort": [{"pill": "stay", "title": "Pool resort or beachfront boutique hotel", "meta": "Est. $65–80 pp / night", "tip": "Resorts outside town have pools and arrange transfers — confirm the airport van and boat transfer are included.", "link": null, "sponsored": false}, {"pill": "spot", "title": "Tour C + Matinloc Shrine viewpoint", "meta": "PHP 1,700 + PHP 400 + PHP 200 shrine", "tip": "Hidden Beach and Secret Beach need water shoes and a dry bag — the reef goes right up to the rock gaps.", "link": {"label": "Read the El Nido guide →", "href": "posts/el-nido-island-hopping-2026.html"}, "sponsored": false}, {"pill": "food", "title": "Resort dining + town seafood dinner", "meta": "Est. $40 food / day", "tip": "Resorts charge more for meals — take a tricycle to town for seafood and bring cash.", "link": {"label": "El Nido tour guide →", "href": "posts/el-nido-island-hopping-2026.html"}, "sponsored": false}, {"pill": "act", "title": "Private island-hopping boat", "meta": "Private bangka via Klook", "tip": "A private boat lets you start before the tour crowds — keep your ETDF receipt so you don't pay twice.", "link": {"label": "Compare El Nido private tours on Klook →", "href": "https://klook.tpx.lu/HrZ2tep4"}, "sponsored": true}]}}], "costs": {"budget": {"stay": 12, "food": 9, "transport": 5, "act": 15, "sim": 7}, "mid": {"stay": 30, "food": 20, "transport": 10, "act": 28, "sim": 12}, "comfort": {"stay": 70, "food": 40, "transport": 20, "act": 45, "sim": 22}}}]};</script>
+<script>
+(function () {
+  var DATA = window.__CALC_DATA__;
+  var state = { d: 0, v: 0, nights: 3, people: 2, style: 'mid', cur: 'USD', sim: true, tours: true, tax: true };
+
+  function $(id) { return document.getElementById(id); }
+  function curObj() { for (var i = 0; i < DATA.currencies.length; i++) if (DATA.currencies[i].code === state.cur) return DATA.currencies[i]; return DATA.currencies[0]; }
+  function money(usd) {
+    var c = curObj();
+    var v = Math.round(usd * c.rate);
+    return c.symbol + v.toLocaleString('en-US');
+  }
+  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+  function dest() { return DATA.dests[state.d]; }
+  function variant() { return dest().variants[state.v]; }
+
+  function taxFor(v, c, nights, people) {
+    var JPY = DATA.fx.jpy, IDR = DATA.fx.idr, PHP = DATA.fx.php;
+    var out = { usd: 0, detail: '' };
+    var nTxt = nights + ' night' + (nights > 1 ? 's' : '');
+    var pTxt = people + ' traveler' + (people > 1 ? 's' : '');
+    if (v.tax === 'kyoto') {
+      var roomJpy = c.stay * JPY;
+      var t = roomJpy < 6000 ? 200 : roomJpy < 20000 ? 400 : roomJpy < 50000 ? 1000 : roomJpy < 100000 ? 4000 : 10000;
+      out.usd = (t / JPY) * nights * people;
+      out.detail = 'Kyoto lodging tax: ¥' + t.toLocaleString('en-US') + ' per person/night (room est. ¥' + Math.round(roomJpy).toLocaleString('en-US') + ' pp) × ' + nTxt + ' × ' + pTxt + ' = ¥' + (t * nights * people).toLocaleString('en-US') + ' (' + money(out.usd) + '). Kids pay too — only school trips are exempt.';
+    } else if (v.tax === 'tokyo') {
+      var rJ = c.stay * JPY;
+      if (rJ < 13000) {
+        out.usd = 0;
+        out.detail = 'Tokyo hotel tax (from Apr 1, 2027): ¥0 — room est. ¥' + Math.round(rJ).toLocaleString('en-US') + ' per person/night is under the ¥13,000 exemption.';
+      } else {
+        var tt = Math.round(rJ * 0.03);
+        out.usd = (tt / JPY) * nights * people;
+        out.detail = 'Tokyo hotel tax (from Apr 1, 2027): 3% × ¥' + Math.round(rJ).toLocaleString('en-US') + ' = ¥' + tt.toLocaleString('en-US') + ' per person/night × ' + nTxt + ' × ' + pTxt + ' = ¥' + (tt * nights * people).toLocaleString('en-US') + ' (' + money(out.usd) + ').';
+      }
+    } else if (v.tax === 'bali') {
+      var idr = 150000 * people;
+      out.usd = (idr / IDR) * 1;
+      out.detail = 'Bali tourist levy: IDR 150,000 per person, once per trip × ' + pTxt + ' = IDR ' + idr.toLocaleString('en-US') + ' (' + money(out.usd) + '). Paid on the official Love Bali portal. Nusa Penida adds IDR 25,000 per adult.';
+    } else if (v.tax === 'elnido') {
+      var php = 400 * people;
+      out.usd = php / PHP;
+      out.detail = 'El Nido ETDF eco fee: PHP 400 per person, valid 5 consecutive days × ' + pTxt + ' = PHP ' + php.toLocaleString('en-US') + ' (' + money(out.usd) + '). Keep the receipt — don\u2019t pay twice.';
+    } else {
+      out.usd = 0;
+      out.detail = v.taxNote || 'No separate tourist tax.';
+    }
+    return out;
+  }
+
+  function compute() {
+    var c = dest().costs[state.style];
+    var v = variant();
+    var nights = state.nights, days = nights + 1, people = state.people;
+    var stay = c.stay * nights * people;
+    var food = c.food * days * people;
+    var transport = c.transport * days * people;
+    var act = state.tours ? c.act * days * people : 0;
+    var sim = state.sim ? c.sim * people : 0;
+    var tx = taxFor(v, c, nights, people);
+    var tax = state.tax ? tx.usd : 0;
+    var total = stay + food + transport + act + sim + tax;
+    var cats = [
+      { key: 'stay', label: 'Accommodation', icon: '🛏', val: stay, color: '#0a3d43', off: false },
+      { key: 'food', label: 'Food', icon: '🍜', val: food, color: '#e85d04', off: false },
+      { key: 'transport', label: 'Transport', icon: '🚇', val: transport, color: '#0f766e', off: false },
+      { key: 'act', label: 'Activities & Tours', icon: '🎟', val: act, color: '#5b21b6', off: !state.tours },
+      { key: 'tax', label: 'Taxes & Fees', icon: '🧾', val: tax, color: '#b45309', off: !state.tax },
+      { key: 'sim', label: 'SIM & eSIM', icon: '📶', val: sim, color: '#64748b', off: !state.sim }
+    ];
+    return { stay: stay, food: food, transport: transport, act: act, sim: sim, tax: tax, total: total, cats: cats, txDetail: tx.detail, txUsd: tx.usd, nights: nights, days: days, people: people };
+  }
+
+  function renderDest() {
+    var d = dest();
+    $('destGrid').innerHTML = DATA.dests.map(function (x, i) {
+      return '<button type="button" class="dest-btn' + (i === state.d ? ' active' : '') + '" data-i="' + i + '" aria-pressed="' + (i === state.d) + '">' +
+        '<span class="flag" aria-hidden="true">' + x.flag + '</span>' +
+        '<span class="txt"><b>' + esc(x.name) + '</b><small>' + esc(x.sub) + '</small></span></button>';
+    }).join('');
+    var areaBox = $('areaBox');
+    if (d.variants.length > 1) {
+      areaBox.hidden = false;
+      $('areaRow').innerHTML = d.variants.map(function (v, i) {
+        return '<button type="button" class="area-chip' + (i === state.v ? ' active' : '') + '" data-v="' + i + '" aria-pressed="' + (i === state.v) + '">' + esc(v.label) + '</button>';
+      }).join('');
+      $('areaNote').textContent = d.variants[state.v].note || '';
+    } else {
+      areaBox.hidden = true;
+      $('areaNote').textContent = '';
+    }
+  }
+
+  function renderControls() {
+    var c = dest().costs[state.style];
+    $('nightsVal').innerHTML = state.nights + '<small>night' + (state.nights > 1 ? 's' : '') + '</small>';
+    $('nightsSlider').value = state.nights;
+    $('nightsSliderLabel').textContent = state.nights + ' night' + (state.nights > 1 ? 's' : '') + ' · ' + (state.nights + 1) + ' days';
+    $('peopleVal').innerHTML = state.people + '<small>traveler' + (state.people > 1 ? 's' : '') + '</small>';
+    $('nightsMinus').disabled = state.nights <= 1;
+    $('nightsPlus').disabled = state.nights >= 14;
+    $('peopleMinus').disabled = state.people <= 1;
+    $('peoplePlus').disabled = state.people >= 6;
+    var sbtns = document.querySelectorAll('#styleSeg .seg-btn');
+    for (var i = 0; i < sbtns.length; i++) {
+      var on = sbtns[i].getAttribute('data-style') === state.style;
+      sbtns[i].classList.toggle('active', on);
+      sbtns[i].setAttribute('aria-pressed', on ? 'true' : 'false');
+    }
+    var cbtns = document.querySelectorAll('#curRow .cur-btn');
+    for (var j = 0; j < cbtns.length; j++) {
+      var on2 = cbtns[j].getAttribute('data-cur') === state.cur;
+      cbtns[j].classList.toggle('active', on2);
+      cbtns[j].setAttribute('aria-pressed', on2 ? 'true' : 'false');
+    }
+    $('tgSim').setAttribute('aria-pressed', state.sim ? 'true' : 'false');
+    $('tgTours').setAttribute('aria-pressed', state.tours ? 'true' : 'false');
+    $('tgTax').setAttribute('aria-pressed', state.tax ? 'true' : 'false');
+    $('tgSim').querySelector('.box').textContent = state.sim ? '✓' : '';
+    $('tgTours').querySelector('.box').textContent = state.tours ? '✓' : '';
+    $('tgTax').querySelector('.box').textContent = state.tax ? '✓' : '';
+    $('styleHint').textContent = '~$' + Math.round(c.stay + c.food + c.transport + c.act) + ' per person/day before SIM & tax';
+  }
+
+  function renderResult() {
+    var r = compute();
+    var d = dest(), v = variant();
+    var cur = curObj();
+    var styleNames = { budget: 'Budget', mid: 'Mid-Range', comfort: 'Comfort' };
+    $('totalOut').textContent = money(r.total);
+    $('ppOut').textContent = money(r.total / r.people);
+    $('pdOut').textContent = money(r.total / r.people / r.days);
+    $('resMeta').textContent = v.label + ' · ' + styleNames[state.style] + ' · ' + r.people + ' traveler' + (r.people > 1 ? 's' : '') + ' · ' + r.nights + ' night' + (r.nights > 1 ? 's' : '') + ' (' + r.days + ' days)';
+    $('resRate').textContent = 'Reference rates as of Jan 2027 (1 USD = ' + cur.rate + ' ' + cur.code + ') — estimates only · actual prices vary by season and booking date.';
+    $('bdMeta').textContent = money(r.total) + ' total · ' + r.days + ' days';
+
+    var html = '';
+    for (var i = 0; i < r.cats.length; i++) {
+      var c = r.cats[i];
+      var pct = r.total > 0 ? (c.val / r.total * 100) : 0;
+      var pctTxt = c.val > 0 ? Math.round(pct) + '%' : '';
+      var tag = '';
+      if (c.off) tag = '<span class="bd-tag">off</span>';
+      else if (c.val === 0) tag = '<span class="bd-tag">no extra</span>';
+      html += '<div class="bd-row' + ((c.off || c.val === 0) ? ' off' : '') + '" data-cat="' + c.key + '">' +
+        '<div class="bd-top"><span class="bd-name"><i aria-hidden="true">' + c.icon + '</i>' + c.label + tag + '</span>' +
+        '<span><span class="bd-val">' + money(c.val) + '</span><span class="bd-pct">' + pctTxt + '</span></span></div>' +
+        '<div class="bd-track"><div class="bd-fill" style="width:' + Math.max(0, Math.min(100, pct)).toFixed(1) + '%;background:' + c.color + '"></div></div></div>';
+    }
+    $('bars').innerHTML = html;
+
+    var td = $('taxDetail');
+    if (state.tax) {
+      td.className = 'tax-detail';
+      td.textContent = '🧾 ' + r.txDetail;
+    } else {
+      td.className = 'tax-detail off';
+      td.textContent = '🧾 Taxes & fees are turned off for this estimate. ' + r.txDetail;
+    }
+
+    $('tipText').textContent = v.tip;
+    $('guideLinks').innerHTML = d.guides.map(function (g) {
+      return '<a class="guide-btn" href="' + esc(g.href) + '">' + esc(g.label) + ' →</a>';
+    }).join('');
+    renderRecs(d, v);
+  }
+
+  function renderRecs(d, v) {
+    var recs = v.recs[state.style];
+    var styleNames = { budget: 'Budget', mid: 'Mid-Range', comfort: 'Comfort' };
+    $('recSub').textContent = v.label + ' · ' + styleNames[state.style] + ' picks';
+    var html = '';
+    for (var i = 0; i < recs.length; i++) {
+      var rc = recs[i];
+      var linkHtml = '';
+      if (rc.link) {
+        var attr = rc.sponsored ? ' target="_blank" rel="noopener sponsored"' : '';
+        linkHtml = '<a class="rec-link" href="' + esc(rc.link.href) + '"' + attr + '>' + esc(rc.link.label) + '</a>';
+      }
+      html += '<article class="rec-card" data-rec="' + rc.pill.toLowerCase().replace(/[^a-z]/g, '') + '">' +
+        '<span class="rec-pill ' + rc.pill.toLowerCase() + '">' + esc(rc.pill === 'act' ? 'Activity' : rc.pill === 'stay' ? 'Stay' : rc.pill === 'spot' ? 'Verified Spot' : 'Food') + '</span>' +
+        '<h3>' + esc(rc.title) + '</h3>' +
+        '<div class="rec-meta">' + esc(rc.meta) + '</div>' +
+        '<p class="rec-tip">' + esc(rc.tip) + '</p>' + linkHtml + '</article>';
+    }
+    $('recGrid').innerHTML = html;
+  }
+
+  function render() {
+    renderDest();
+    renderControls();
+    renderResult();
+  }
+
+  function bind() {
+    $('destGrid').addEventListener('click', function (e) {
+      var b = e.target.closest('.dest-btn');
+      if (!b) return;
+      state.d = parseInt(b.getAttribute('data-i'), 10);
+      state.v = 0;
+      render();
+    });
+    $('areaRow').addEventListener('click', function (e) {
+      var b = e.target.closest('.area-chip');
+      if (!b) return;
+      state.v = parseInt(b.getAttribute('data-v'), 10);
+      render();
+    });
+    $('nightsMinus').addEventListener('click', function () { if (state.nights > 1) { state.nights--; render(); } });
+    $('nightsPlus').addEventListener('click', function () { if (state.nights < 14) { state.nights++; render(); } });
+    $('nightsSlider').addEventListener('input', function () { state.nights = parseInt(this.value, 10); render(); });
+    $('peopleMinus').addEventListener('click', function () { if (state.people > 1) { state.people--; render(); } });
+    $('peoplePlus').addEventListener('click', function () { if (state.people < 6) { state.people++; render(); } });
+    $('styleSeg').addEventListener('click', function (e) {
+      var b = e.target.closest('.seg-btn');
+      if (!b) return;
+      state.style = b.getAttribute('data-style');
+      render();
+    });
+    $('curRow').addEventListener('click', function (e) {
+      var b = e.target.closest('.cur-btn');
+      if (!b) return;
+      state.cur = b.getAttribute('data-cur');
+      render();
+    });
+    $('tgSim').addEventListener('click', function () { state.sim = !state.sim; render(); });
+    $('tgTours').addEventListener('click', function () { state.tours = !state.tours; render(); });
+    $('tgTax').addEventListener('click', function () { state.tax = !state.tax; render(); });
+    $('copyBtn').addEventListener('click', copySummary);
+  }
+
+  function summaryText() {
+    var r = compute(), d = dest(), v = variant();
+    var styleNames = { budget: 'Budget', mid: 'Mid-Range', comfort: 'Comfort' };
+    var lines = [];
+    lines.push('GOODTRIP — Trip Budget Estimate');
+    lines.push(d.flag + ' ' + v.label + ' · ' + styleNames[state.style] + ' · ' + r.nights + ' night' + (r.nights > 1 ? 's' : '') + ' (' + r.days + ' days) · ' + r.people + ' traveler' + (r.people > 1 ? 's' : ''));
+    lines.push('TOTAL: ' + money(r.total) + '  |  Per person: ' + money(r.total / r.people) + '  |  Per person/day: ' + money(r.total / r.people / r.days));
+    for (var i = 0; i < r.cats.length; i++) {
+      var c = r.cats[i];
+      if (c.off) continue;
+      var pct = r.total > 0 ? Math.round(c.val / r.total * 100) : 0;
+      lines.push('- ' + c.label + ': ' + money(c.val) + ' (' + pct + '%)');
+    }
+    lines.push('Local tip: ' + v.tip);
+    if (d.guides.length) lines.push('Guide: ' + BASE + '/' + d.guides[0].href);
+    lines.push('Calculate yours: ' + BASE + '/calculator.html');
+    lines.push('Reference rates as of Jan 2027 — estimates only.');
+    return lines.join('\n');
+  }
+
+  var BASE = 'https://goodtriplocal.github.io';
+
+  function copySummary() {
+    var txt = summaryText();
+    var done = function () {
+      var btn = $('copyBtn');
+      btn.classList.add('copied');
+      btn.textContent = '✓ Copied to clipboard';
+      var t = $('toast');
+      t.textContent = 'Budget summary + link copied!';
+      t.classList.add('show');
+      setTimeout(function () { btn.classList.remove('copied'); btn.textContent = '📋 Copy Summary + Link'; }, 2000);
+      setTimeout(function () { t.classList.remove('show'); }, 2200);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(txt).then(done, function () { fallbackCopy(txt, done); });
+    } else {
+      fallbackCopy(txt, done);
+    }
+  }
+  function fallbackCopy(txt, done) {
+    var ta = document.createElement('textarea');
+    ta.value = txt; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); done(); } catch (err) { window.prompt('Copy your budget summary:', txt); }
+    document.body.removeChild(ta);
+  }
+
+  bind();
+  render();
+  window.__calc = { state: state, compute: compute, render: render };
+})();
+</script>
+</body>
+</html>

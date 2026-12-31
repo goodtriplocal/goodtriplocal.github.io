@@ -5,6 +5,7 @@ Live at **https://goodtriplocal.github.io/** (GitHub Pages, `main` branch, root 
 
 ## What's inside
 
+- `calculator.html` — **Trip Budget Calculator**: pick one of 7 destinations (Japan Kyoto/Tokyo, Bali, Singapore, Bangkok, Seoul, Taipei, El Nido), 1–14 nights, 1–6 travelers, Budget / Mid-Range / Comfort, USD / EUR / GBP / JPY / KRW; live total + per-person + per-day, cost-bar breakdown (incl. Kyoto/Tokyo hotel tax, Bali levy, El Nido ETDF), budget-matched stay/spot/food/tour cards, copy-summary button and one clean Klook affiliate block. Built by `goodtrip-site-tools/build_calculator.py`.
 - `index.html` — main guide hub: full-width hero with live search, **36 verified spots** (photo cards with FOOD / SPOT / RULE badges, one-word category chips All · Food · Spots · Hotels · Activities · Rules plus a Free / Budget toggle; empty categories show a Coming soon card with a Klook link), 2026 urgent-rules banner, saved list, currency converter, packing checklist, affiliate partner links, and the **Guides (12 SEO Articles)** tab.
 - `posts/*.html` — 12 long-form SEO articles converted from `goodtrip-app/posts/*.md`, each with a real photo hero and a photo for every numbered section:
 | Ep. 01 | Dec 26, 2026 | Japan | [Skip Ichiran! 3 Local Eats in Fukuoka Worth the Trip (2026 Guide)](posts/fukuoka-local-eats-guide-2026.html) |
