@@ -22,8 +22,8 @@ Live at **https://goodtriplocal.github.io/** (GitHub Pages, `main` branch, root 
 | Ep. 12 | Jan 1, 2027 | SE Asia | [Singapore After Dark: 5 Insane Night Spots (3 Free, Up to S$39) — 2026 Show Times, Prices & Tips](posts/singapore-night-spots-2026.html) |
 | Ep. 13 | Jan 1, 2027 | SE Asia | [5 Bali Pool Villas Under $120 a Night (2027 Real Prices)](posts/bali-pool-villas-2027.html) |
 | Ep. 14 | Jan 2, 2027 | SE Asia | [5 Best Phuket & Krabi Day Trips Under $50 (2027 Real Prices)](posts/phuket-krabi-day-trips-2027.html) |
-| Ep. 15 | Jan 2, 2027 | SE Asia | [5 Insane Bangkok Street Food Stops Under $4 (2027 Real Prices)](posts/bangkok-street-food-under-4-2027.html) |
 | Ep. 16 | Jan 2, 2027 | Japan | [5 Tokyo Hotels Under $100 Near Train Stations (2027 Real Prices)](posts/tokyo-budget-hotels-2027.html) |
+| Ep. 17 | Jan 2, 2027 | SE Asia | [5 Iconic Bangkok Street Food Stops Under $5 (2027 Real Prices)](posts/bangkok-street-food-under-5-2027.html) |
 - `sitemap.xml`, `robots.txt`, `.nojekyll` — GitHub Pages & search-engine basics.
 - `assets/` — favicon, apple-touch-icon and Open Graph image.
 - `assets/spots/` — optimized real spot photos (16:10, <= 720 px wide, JPEG) used by the hub cards and guide sections.
